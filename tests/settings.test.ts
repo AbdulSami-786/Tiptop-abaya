@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { readSettings } from '../src/lib/settings'
-import { storeLd } from '../src/lib/seo'
+import { storeLd } from '../src/lib/seo/structuredData'
 
 describe('shop links and address', () => {
   const s = readSettings({

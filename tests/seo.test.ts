@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
-import { LANDINGS, collectionSeoText, getLanding, landingContext } from '../src/lib/seoLandings'
-import { breadcrumbLd, faqLd, itemListLd, productLd, storeLd } from '../src/lib/seo'
-import { pageMetadata } from '../src/lib/seoMeta'
+import { LANDINGS, collectionSeoText, getLanding, landingContext } from '../src/lib/seo/landings'
+import { breadcrumbLd, faqLd, itemListLd, productLd, storeLd } from '../src/lib/seo/structuredData'
+import { pageMetadata } from '../src/lib/seo/metadata'
 import { readSettings } from '../src/lib/settings'
 import { snapshotCatalog } from '../src/lib/snapshot'
 

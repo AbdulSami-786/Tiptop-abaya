@@ -1,7 +1,7 @@
 'use client'
 
 import { useMemo } from 'react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { ProductCarousel } from '@/components/ProductCarousel'
 import { SectionHeader } from '@/components/SectionHeader'
 import { NewsletterForm } from '@/components/NewsletterForm'

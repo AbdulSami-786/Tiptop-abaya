@@ -2,15 +2,15 @@
 
 import Link from 'next/link'
 import { useMemo } from 'react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Accordion } from '@/components/ui/Accordion'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { ButtonLink } from '@/components/ui/Button'
 import NotFoundPage from '@/features/pages/NotFoundPage'
 import { ProductGrid } from '@/features/collection/ProductGrid'
 import { pluralize } from '@/lib/format'
-import { getLanding, landingContext } from '@/lib/seoLandings'
-import { LANDINGS } from '@/lib/seoLandings'
+import { getLanding, landingContext } from '@/lib/seo/landings'
+import { LANDINGS } from '@/lib/seo/landings'
 
 /** A keyword page such as /abaya-in-karachi: a heading, honest intro text, the matching products and FAQs. */
 export default function LandingPage({ slug }: { slug: string }) {

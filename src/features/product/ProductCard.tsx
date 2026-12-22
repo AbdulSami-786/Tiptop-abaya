@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { Plus, X } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Badge } from '@/components/ui/Badge'
 import { badgeTone } from '@/components/ui/badgeTone'
 import { Img } from '@/components/ui/Img'

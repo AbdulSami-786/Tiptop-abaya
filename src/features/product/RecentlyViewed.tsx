@@ -1,6 +1,6 @@
 'use client'
 
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { ProductCarousel } from '@/components/ProductCarousel'
 import { SectionHeader } from '@/components/SectionHeader'
 import type { Product } from '@/lib/types'

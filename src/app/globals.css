@@ -70,9 +70,6 @@
   .field-error {
     @apply mt-1.5 text-[13px] text-sale;
   }
-  .link-underline {
-    @apply underline decoration-line underline-offset-4 hover:decoration-ink;
-  }
   .no-scrollbar {
     scrollbar-width: none;
   }

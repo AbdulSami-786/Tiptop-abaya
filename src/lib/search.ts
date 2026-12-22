@@ -1,10 +1,10 @@
 import { useMemo } from 'react'
 import Fuse from 'fuse.js'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import type { Product } from './types'
 
 /** Small fuzzy index over title, fabric, colour, category, style and SKU. */
-export function createSearch(products: Product[]) {
+function createSearch(products: Product[]) {
   const fuse = new Fuse(
     products.map((p) => ({ p, colors: p.colors.map((c) => c.name).join(' '), badges: p.badges.join(' ') })),
     {

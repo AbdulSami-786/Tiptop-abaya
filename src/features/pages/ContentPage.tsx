@@ -2,7 +2,7 @@
 
 import { useMemo } from 'react'
 import { MessageCircle } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Markdown } from '@/components/Markdown'
 import { Accordion } from '@/components/ui/Accordion'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'

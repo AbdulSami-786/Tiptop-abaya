@@ -3,9 +3,9 @@ import { notFound } from 'next/navigation'
 import { JsonLd } from '@/components/JsonLd'
 import LandingPage from '@/features/landing/LandingPage'
 import { getCatalog } from '@/lib/catalog.server'
-import { breadcrumbLd, collectionPageLd, faqLd, itemListLd } from '@/lib/seo'
-import { LANDINGS, getLanding, landingContext } from '@/lib/seoLandings'
-import { pageMetadata } from '@/lib/seoMeta'
+import { breadcrumbLd, collectionPageLd, faqLd, itemListLd } from '@/lib/seo/structuredData'
+import { LANDINGS, getLanding, landingContext } from '@/lib/seo/landings'
+import { pageMetadata } from '@/lib/seo/metadata'
 import { readSettings } from '@/lib/settings'
 
 export const revalidate = 300

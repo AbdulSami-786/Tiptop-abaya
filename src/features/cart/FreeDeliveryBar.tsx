@@ -1,7 +1,7 @@
 'use client'
 
 import { Truck } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { formatPrice } from '@/lib/format'
 import type { Totals } from '@/lib/pricing'
 

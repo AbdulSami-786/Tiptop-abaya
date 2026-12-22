@@ -1,4 +1,4 @@
-import { forwardToAppsScript } from '../../../../server/forward'
+import { forwardToAppsScript } from '../../../../server/appsScriptRelay'
 
 /**
  * The only door between the website and the Google Sheet. The browser talks to /api/store; the real Apps Script

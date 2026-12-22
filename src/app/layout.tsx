@@ -1,15 +1,15 @@
 import type { Metadata, Viewport } from 'next'
 import localFont from 'next/font/local'
 import '@fontsource/noto-nastaliq-urdu/400.css'
-import '../index.css'
+import './globals.css'
 import { JsonLd } from '@/components/JsonLd'
-import { Layout } from '@/components/layout/Layout'
+import { SiteLayout } from '@/components/layout/SiteLayout'
 import { getCatalog } from '@/lib/catalog.server'
 import { SITE_URL } from '@/lib/env'
 import { readSettings } from '@/lib/settings'
-import { storeLd, websiteLd } from '@/lib/seo'
-import { DEFAULT_OG_IMAGE, SITE_LOCALE } from '@/lib/seoMeta'
-import { AppProviders } from './Providers'
+import { storeLd, websiteLd } from '@/lib/seo/structuredData'
+import { DEFAULT_OG_IMAGE, SITE_LOCALE } from '@/lib/seo/metadata'
+import { AppProviders } from '@/providers/AppProviders'
 
 const sans = localFont({
   src: [
@@ -116,7 +116,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body>
         <JsonLd data={[store, websiteLd(s.name)]} />
         <AppProviders catalog={catalog}>
-          <Layout>{children}</Layout>
+          <SiteLayout>{children}</SiteLayout>
         </AppProviders>
       </body>
     </html>

@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import { JsonLd } from '@/components/JsonLd'
 import HomePage from '@/features/home/HomePage'
 import { getCatalog } from '@/lib/catalog.server'
-import { itemListLd } from '@/lib/seo'
-import { pageMetadata } from '@/lib/seoMeta'
+import { itemListLd } from '@/lib/seo/structuredData'
+import { pageMetadata } from '@/lib/seo/metadata'
 import { readSettings } from '@/lib/settings'
 
 export const revalidate = 300

@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { Banknote, ShoppingBag } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Drawer } from '@/components/ui/Drawer'
 import { ButtonLink } from '@/components/ui/Button'
 import { Img } from '@/components/ui/Img'

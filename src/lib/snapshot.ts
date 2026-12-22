@@ -7,7 +7,3 @@ import type { Catalog } from './types'
  * still works if the API is slow or down.
  */
 export const snapshotCatalog: { catalog: Catalog } = { catalog: parsedJson as unknown as Catalog }
-
-/** The raw (Sheet-shaped) copy, loaded only if it is ever needed. */
-export const loadSnapshotRaw = async (): Promise<unknown> =>
-  (await import('@/data/catalog.snapshot.json')).default

@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { CheckCircle2 } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { ButtonLink } from '@/components/ui/Button'
 import { OrderTotals } from '@/features/cart/OrderTotals'
 import { formatPrice } from '@/lib/format'

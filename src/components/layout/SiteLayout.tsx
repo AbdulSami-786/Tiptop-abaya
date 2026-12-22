@@ -44,7 +44,7 @@ const CartDrawer = lazy(() => import('@/features/cart/CartDrawer').then((m) => (
 const SearchOverlay = lazy(() => import('./SearchOverlay').then((m) => ({ default: m.SearchOverlay })))
 const MobileMenu = lazy(() => import('./MobileMenu').then((m) => ({ default: m.MobileMenu })))
 
-export function Layout({ children }: { children: ReactNode }) {
+export function SiteLayout({ children }: { children: ReactNode }) {
   const pathname = usePathname()
   const { cartOpen, searchOpen, menuOpen } = useUi()
   return (

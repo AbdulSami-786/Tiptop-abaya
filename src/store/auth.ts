@@ -50,5 +50,3 @@ export const useAuth = create<AuthState>()(
     },
   ),
 )
-
-export const selectIsLoggedIn = (s: AuthState) => !!s.token

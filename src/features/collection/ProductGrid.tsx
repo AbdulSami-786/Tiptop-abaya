@@ -6,7 +6,7 @@ import { cn } from '@/lib/cn'
 import type { Product } from '@/lib/types'
 import { ProductCard } from '@/features/product/ProductCard'
 
-export const PAGE_SIZE = 24
+const PAGE_SIZE = 24
 
 interface Props {
   products: Product[]

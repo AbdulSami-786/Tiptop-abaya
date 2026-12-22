@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "TipTop Abaya House online store: React + Tailwind front end, Google Sheets as the database, Google Apps Script as the API.",
+  "description": "TipTop Abaya House online store: Next.js + Tailwind front end, Google Sheets as the database, Google Apps Script as the API.",
   "scripts": {
     "predev": "npm run content && npm run snapshot:parse && npm run images",
     "dev": "next dev",
@@ -16,11 +16,11 @@
     "test": "vitest run",
     "e2e": "playwright test",
     "content": "tsx scripts/build-content.ts",
-    "sheets:csv": "tsx scripts/make-sheet-csvs.ts",
-    "snapshot": "tsx scripts/snapshot.ts",
-    "images": "tsx scripts/images.ts",
+    "sheets:csv": "tsx scripts/generate-sheet-csvs.ts",
+    "snapshot": "tsx scripts/fetch-snapshot.ts",
+    "images": "tsx scripts/optimize-images.ts",
     "snapshot:parse": "tsx scripts/parse-snapshot.ts",
-    "sheets:seed": "tsx scripts/embed-seed.ts",
+    "sheets:seed": "tsx scripts/embed-sheet-seed.ts",
     "products:split": "tsx scripts/split-products.ts"
   },
   "dependencies": {

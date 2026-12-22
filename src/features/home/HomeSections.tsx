@@ -1,11 +1,11 @@
 'use client'
 
 import { formatPrice } from '@/lib/format'
-import { LANDINGS } from '@/lib/seoLandings'
+import { LANDINGS } from '@/lib/seo/landings'
 import { useId, useState } from 'react'
 import Link from 'next/link'
 import { Banknote, MapPin, RefreshCw, Sparkles } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { SectionHeader } from '@/components/SectionHeader'
 import { ButtonLink } from '@/components/ui/Button'
 import { Img } from '@/components/ui/Img'

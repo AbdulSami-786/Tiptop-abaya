@@ -1,7 +1,7 @@
 'use client'
 
 import { Heart } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { ButtonLink } from '@/components/ui/Button'
 import { ProductCard } from '@/features/product/ProductCard'
 import { useWishlist } from '@/store/wishlist'

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { absoluteUrl } from './env'
+import { absoluteUrl } from '@/lib/env'
 
 export const DEFAULT_OG_IMAGE = '/brand/og-share-1200x630.jpg'
 export const SITE_LOCALE = 'en_PK'

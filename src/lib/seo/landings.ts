@@ -1,7 +1,7 @@
-import type { FaqItem } from './content'
-import { formatPrice } from './format'
-import type { StoreSettings } from './settings'
-import type { Catalog, Product } from './types'
+import type { FaqItem } from '@/lib/content'
+import { formatPrice } from '@/lib/format'
+import type { StoreSettings } from '@/lib/settings'
+import type { Catalog, Product } from '@/lib/types'
 
 /**
  * Keyword landing pages ("abaya in Karachi", "black abaya", "Umrah abaya" …).

@@ -1,6 +1,6 @@
 import 'server-only'
 import { cache } from 'react'
-import { isAppsScriptUrl } from '../../server/forward'
+import { isAppsScriptUrl } from '../../server/appsScriptRelay'
 import { parseCatalog } from './catalog'
 import { readSettings } from './settings'
 import { snapshotCatalog } from './snapshot'

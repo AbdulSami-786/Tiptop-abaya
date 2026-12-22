@@ -4,8 +4,8 @@ import { JsonLd } from '@/components/JsonLd'
 import ContentPage from '@/features/pages/ContentPage'
 import { CONTENT_PAGES, excerpt, fillPlaceholders, getPage, parseFaq } from '@/lib/content'
 import { getSettings } from '@/lib/catalog.server'
-import { breadcrumbLd, faqLd } from '@/lib/seo'
-import { pageMetadata } from '@/lib/seoMeta'
+import { breadcrumbLd, faqLd } from '@/lib/seo/structuredData'
+import { pageMetadata } from '@/lib/seo/metadata'
 
 export const dynamicParams = false
 export const generateStaticParams = () => CONTENT_PAGES.map((p) => ({ slug: p.slug }))

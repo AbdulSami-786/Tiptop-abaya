@@ -33,7 +33,7 @@ Tick each box as you go.
 
 ## 3. Products and photos
 
-- [ ] The 40 products already use **your real photos**, but their **names, prices, sizes, stock and colour names are drafts** (names like "Ombre Abaya 033", Rs 4,990–7,990, sizes 52–58, 6 in stock per variant). Replace them in the **Products** and **Inventory** tabs (see [MANAGE-YOUR-STORE.md](MANAGE-YOUR-STORE.md)). Check each colour name against its photo.
+- [ ] The 332 products (one per photo) already use **your real photos**, but their **names, prices, sizes, stock and colour names are drafts** (names like "Ombre Abaya 033", Rs 4,990–7,990, sizes 52–58, 6 in stock per variant). Replace them in the **Products** and **Inventory** tabs (see [manage-your-store.md](manage-your-store.md)). Check each colour name against its photo.
 - [ ] Add fabric to each product (it is blank for now), and any badges such as `Best Seller` only when true.
 - [ ] Check **prices, sizes, colours, fabric, care instructions** for every product.
 - [ ] Check the **size guide** (`content/size-guide.md`): measurements in inches and the Urdu text.

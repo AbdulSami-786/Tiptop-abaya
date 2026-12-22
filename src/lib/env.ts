@@ -1,7 +1,7 @@
 /**
  * Public configuration. Next.js only exposes variables that start with NEXT_PUBLIC_ to the browser, and it must see
  * them written out in full (process.env.NEXT_PUBLIC_X), which is why they are not read through a helper.
- * The real Google Apps Script address is NOT here: it is the server-only APPS_SCRIPT_URL (see server/forward.ts).
+ * The real Google Apps Script address is NOT here: it is the server-only APPS_SCRIPT_URL (see server/appsScriptRelay.ts).
  */
 
 /** '/api/store' = the site's own relay to the Sheet. Empty = development simulation with the sample catalogue. */

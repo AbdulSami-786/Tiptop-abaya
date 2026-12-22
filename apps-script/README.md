@@ -15,7 +15,7 @@ Website (React)  ⇄  Apps Script web app  ⇄  Google Sheet "TipTop Store"
 
 > **Easiest way, no CSV files:** skip the rest of Part 1. Do **Part 2** first (paste the script), reload the Sheet, then click
 > **TipTop → 1. Create all tabs (first time)**. It builds all nine tabs with the right headers and fills in the starter data
-> (40 products, collections, banners, settings, cities and one stock row per colour and size). Tabs that already have data are never
+> (332 products, one per photo, collections, banners, settings, cities and one stock row per colour and size). Tabs that already have data are never
 > touched, so it is safe to click again. Then edit everything right in the Sheet. When you add a new product or colour later,
 > click **TipTop → 2. Add missing Inventory rows from Products…** and it creates the stock rows for you.
 >

@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { Heart, MessageCircle, PackageSearch, User } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Accordion } from '@/components/ui/Accordion'
 import { Drawer } from '@/components/ui/Drawer'
 import { Swatch } from '@/components/ui/Swatch'

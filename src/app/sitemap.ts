@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next'
 import { getCatalog } from '@/lib/catalog.server'
 import { CONTENT_PAGES } from '@/lib/content'
 import { absoluteUrl } from '@/lib/env'
-import { LANDINGS } from '@/lib/seoLandings'
+import { LANDINGS } from '@/lib/seo/landings'
 
 export const revalidate = 300
 

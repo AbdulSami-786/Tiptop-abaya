@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { X } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Img } from '@/components/ui/Img'
 import { QuantityStepper } from '@/components/ui/QuantityStepper'
 import { formatPrice } from '@/lib/format'

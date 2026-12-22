@@ -29,17 +29,12 @@ export default {
         screens: { '2xl': '1400px' },
       },
       keyframes: {
-        'fade-up': {
-          '0%': { opacity: '0', transform: 'translateY(16px)' },
-          '100%': { opacity: '1', transform: 'translateY(0)' },
-        },
         'slide-in-right': { '0%': { transform: 'translateX(100%)' }, '100%': { transform: 'translateX(0)' } },
         'slide-in-left': { '0%': { transform: 'translateX(-100%)' }, '100%': { transform: 'translateX(0)' } },
         'slide-in-up': { '0%': { transform: 'translateY(100%)' }, '100%': { transform: 'translateY(0)' } },
         'fade-in': { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
       },
       animation: {
-        'fade-up': 'fade-up 0.5s ease-out both',
         'slide-in-right': 'slide-in-right 0.28s ease-out both',
         'slide-in-left': 'slide-in-left 0.28s ease-out both',
         'slide-in-up': 'slide-in-up 0.28s ease-out both',

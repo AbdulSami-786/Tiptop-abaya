@@ -19,7 +19,7 @@ export const isMadeToOrder = (p: Product): boolean => p.stockStatus === 'made_to
 export const isSoldOut = (p: Product): boolean => !p.variants.some(isVariantAvailable)
 
 /** Units on the shelf (ignores back-order variants). */
-export const totalStock = (p: Product): number =>
+const totalStock = (p: Product): number =>
   p.variants.reduce((sum, v) => sum + (v.allowBackorder ? 0 : v.stock), 0)
 
 export const isLowStock = (p: Product): boolean => !isMadeToOrder(p) && !isSoldOut(p) && totalStock(p) <= 3

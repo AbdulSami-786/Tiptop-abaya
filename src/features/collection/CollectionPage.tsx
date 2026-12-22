@@ -3,7 +3,7 @@
 import { Suspense, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { Grid2x2, Grid3x3, SlidersHorizontal } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Accordion } from '@/components/ui/Accordion'
 import { Breadcrumbs } from '@/components/ui/Breadcrumbs'
 import { Button } from '@/components/ui/Button'
@@ -24,7 +24,7 @@ import {
   sortProducts,
 } from '@/lib/filters'
 import { pluralize } from '@/lib/format'
-import { collectionSeoText } from '@/lib/seoLandings'
+import { collectionSeoText } from '@/lib/seo/landings'
 import type { Collection } from '@/lib/types'
 import { ActiveFilterChips } from './ActiveFilterChips'
 import { FilterPanel } from './FilterPanel'

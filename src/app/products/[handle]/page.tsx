@@ -4,8 +4,8 @@ import { JsonLd } from '@/components/JsonLd'
 import ProductPage from '@/features/product/ProductPage'
 import { getCatalog } from '@/lib/catalog.server'
 import { formatPrice } from '@/lib/format'
-import { breadcrumbLd, productLd } from '@/lib/seo'
-import { pageMetadata } from '@/lib/seoMeta'
+import { breadcrumbLd, productLd } from '@/lib/seo/structuredData'
+import { pageMetadata } from '@/lib/seo/metadata'
 import { readSettings } from '@/lib/settings'
 
 export const revalidate = 300

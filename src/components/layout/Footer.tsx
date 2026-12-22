@@ -1,8 +1,8 @@
 'use client'
 
-import { LANDINGS } from '@/lib/seoLandings'
+import { LANDINGS } from '@/lib/seo/landings'
 import Link from 'next/link'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { NewsletterForm } from '@/components/NewsletterForm'
 import { Accordion } from '@/components/ui/Accordion'
 import { Img } from '@/components/ui/Img'

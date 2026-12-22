@@ -4,7 +4,7 @@ import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactElement
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { Banknote, RefreshCw, Ruler, ShieldCheck } from 'lucide-react'
-import { useStore } from '@/app/storeContext'
+import { useStore } from '@/providers/storeContext'
 import { Markdown } from '@/components/Markdown'
 import { ProductCarousel } from '@/components/ProductCarousel'
 import { SectionHeader } from '@/components/SectionHeader'

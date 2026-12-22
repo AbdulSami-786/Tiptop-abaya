@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { forwardToAppsScript, isAppsScriptUrl } from '../server/forward'
+import { forwardToAppsScript, isAppsScriptUrl } from '../server/appsScriptRelay'
 
 const TARGET = 'https://script.google.com/macros/s/EXAMPLE_ID/exec'
 const get = (q: string) => new Request(`https://shop.test/api/store${q}`)

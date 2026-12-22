@@ -1,7 +1,7 @@
-import { absoluteUrl } from './env'
-import { discountPercent, isSoldOut } from './product'
-import type { FaqItem } from './content'
-import type { Product, Review } from './types'
+import { absoluteUrl } from '@/lib/env'
+import { discountPercent, isSoldOut } from '@/lib/product'
+import type { FaqItem } from '@/lib/content'
+import type { Product, Review } from '@/lib/types'
 
 export interface Crumb {
   name: string
