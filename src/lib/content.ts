@@ -1,0 +1,109 @@
+import { formatPrice } from './format'
+import type { StoreSettings } from './settings'
+
+import contentJson from '@/data/content.generated.json'
+
+/** Static pages are plain Markdown files in /content, collected into one JSON file by `npm run content`. */
+const rawFiles = Object.fromEntries(
+  Object.entries(contentJson as Record<string, string>).map(([name, text]) => [`/content/${name}.md`, text]),
+)
+
+/** Hidden notes for the shop owner are written as <!-- comments -->; they are removed before a page is shown. */
+const files: Record<string, string> = Object.fromEntries(
+  Object.entries(rawFiles).map(([k, v]) => [k, v.replace(/<!--[\s\S]*?-->/g, '').trimStart()]),
+)
+
+export interface ContentPage {
+  slug: string
+  file: string
+  title: string
+}
+
+/** URL slug → file name (without .md). */
+export const CONTENT_PAGES: ContentPage[] = [
+  { slug: 'about', file: 'about', title: 'About us' },
+  { slug: 'shipping', file: 'shipping', title: 'Shipping & delivery' },
+  { slug: 'returns', file: 'returns-exchange', title: 'Exchange & returns' },
+  { slug: 'faq', file: 'faq', title: 'FAQ' },
+  { slug: 'size-guide', file: 'size-guide', title: 'Size guide' },
+  { slug: 'privacy', file: 'privacy', title: 'Privacy policy' },
+  { slug: 'terms', file: 'terms', title: 'Terms of service' },
+]
+
+export function getPage(slug: string): (ContentPage & { markdown: string }) | null {
+  const page = CONTENT_PAGES.find((p) => p.slug === slug)
+  const markdown = page ? files[`/content/${page.file}.md`] : undefined
+  return page && markdown ? { ...page, markdown } : null
+}
+
+export function getMarkdown(file: string): string {
+  return files[`/content/${file}.md`] ?? ''
+}
+
+/** Page description for <meta>: the first non-heading paragraph, stripped of Markdown. */
+export function excerpt(markdown: string, max = 155): string {
+  const plain = markdown
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .split('\n')
+    .filter((l) => l.trim() && !l.startsWith('#') && !l.startsWith('|') && !l.startsWith('>'))
+    .map((l) => l.trim().replace(/^[-*]\s+/, ''))
+    .join(' ')
+    .replace(/[*_`[\]]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+  return plain.length > max ? `${plain.slice(0, max - 1).trimEnd()}…` : plain
+}
+
+export interface FaqItem {
+  question: string
+  answer: string
+}
+
+/** Reads "**Question?**\nAnswer" pairs out of faq.md. */
+export function parseFaq(markdown: string): FaqItem[] {
+  const items: FaqItem[] = []
+  const lines = markdown.split('\n')
+  let current: FaqItem | null = null
+  for (const raw of lines) {
+    const line = raw.trim()
+    const q = /^\*\*(.+?)\*\*$/.exec(line)
+    if (q) {
+      if (current) items.push(current)
+      current = { question: q[1], answer: '' }
+    } else if (current && line) {
+      current.answer += (current.answer ? ' ' : '') + line
+    }
+  }
+  if (current) items.push(current)
+  return items.filter((i) => i.answer)
+}
+
+/** size-guide.md holds English first, then a "## اردو" section. */
+export function splitSizeGuide(markdown: string): { en: string; ur: string } {
+  const idx = markdown.search(/^##\s+اردو/m)
+  if (idx === -1) return { en: markdown, ur: '' }
+  return {
+    en: markdown
+      .slice(0, idx)
+      .replace(/^> .*$/gm, '')
+      .trim(),
+    ur: markdown
+      .slice(idx)
+      .replace(/^##\s+اردو\s*/m, '')
+      .trim(),
+  }
+}
+
+/**
+ * The kit's copy has placeholders such as "[+92 3XX XXXXXXX]" and "Rs [200]". Where the Settings tab
+ * has the real value it is filled in automatically; anything else stays in brackets for you to edit in /content.
+ */
+export function fillPlaceholders(markdown: string, s: StoreSettings): string {
+  const phone = s.phoneDisplay
+  let out = markdown
+  if (phone) out = out.replace(/\[\+92 3XX XXXXXXX\]/g, phone)
+  out = out.replace(/Rs \[200\]/g, formatPrice(s.pricing.deliveryFee))
+  if (s.pricing.freeDeliveryThreshold > 0)
+    out = out.replace(/over Rs 5,000/g, `over ${formatPrice(s.pricing.freeDeliveryThreshold)}`)
+  return out
+}

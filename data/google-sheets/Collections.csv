@@ -1,0 +1,7 @@
+handle,title,description,filter_field,filter_value,tile_image,show_on_home,sort_order
+new-in,New In,The latest arrivals from TipTop Abaya House.,badge,New,,FALSE,10
+everyday-office,Everyday & Office,"Comfortable, polished abayas that move from the morning commute to the evening out.",category,"Everyday,Office",/banners/categories/everyday-office-800x1066.jpg,TRUE,20
+everyday,Everyday Abayas,"Easy abayas for university, errands and family visits.",category,Everyday,,FALSE,30
+office,Office Abayas,"Polished, structured abayas for the working day.",category,Office,,FALSE,40
+occasion,Occasion Wear,"Embroidered and statement abayas for weddings, Eid and special evenings.",category,Occasion,/banners/categories/occasion-800x1066.jpg,TRUE,50
+umrah-prayer,Umrah & Prayer,"Easy abayas and prayer sets made for Umrah, Hajj and daily prayer.",category,Umrah & Prayer,/banners/categories/umrah-prayer-800x1066.jpg,TRUE,60

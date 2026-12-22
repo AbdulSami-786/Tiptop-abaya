@@ -1,0 +1,27 @@
+[
+  {
+    "handle": "new-in",
+    "title": "New In",
+    "rule": "badge = New"
+  },
+  {
+    "handle": "everyday",
+    "title": "Everyday Abayas",
+    "rule": "category = Everyday"
+  },
+  {
+    "handle": "office",
+    "title": "Office Abayas",
+    "rule": "category = Office"
+  },
+  {
+    "handle": "occasion",
+    "title": "Occasion Wear",
+    "rule": "category = Occasion"
+  },
+  {
+    "handle": "umrah-prayer",
+    "title": "Umrah & Prayer",
+    "rule": "category = Umrah & Prayer"
+  }
+]

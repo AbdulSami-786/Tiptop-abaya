@@ -1,0 +1,48 @@
+city,province,delivery_days,cod_available
+Karachi,Sindh,2–3,TRUE
+Hyderabad,Sindh,3–4,TRUE
+Sukkur,Sindh,3–5,TRUE
+Larkana,Sindh,4–5,TRUE
+Nawabshah,Sindh,4–5,TRUE
+Mirpur Khas,Sindh,4–5,TRUE
+Lahore,Punjab,2–3,TRUE
+Faisalabad,Punjab,2–4,TRUE
+Rawalpindi,Punjab,2–3,TRUE
+Multan,Punjab,3–4,TRUE
+Gujranwala,Punjab,2–4,TRUE
+Sialkot,Punjab,2–4,TRUE
+Sargodha,Punjab,3–4,TRUE
+Bahawalpur,Punjab,3–5,TRUE
+Sheikhupura,Punjab,2–4,TRUE
+Gujrat,Punjab,2–4,TRUE
+Jhelum,Punjab,3–4,TRUE
+Sahiwal,Punjab,3–4,TRUE
+Rahim Yar Khan,Punjab,3–5,TRUE
+Okara,Punjab,3–4,TRUE
+Kasur,Punjab,2–4,TRUE
+Mandi Bahauddin,Punjab,3–4,TRUE
+Dera Ghazi Khan,Punjab,4–5,TRUE
+Wah Cantt,Punjab,3–4,TRUE
+Islamabad,Islamabad Capital Territory,2–3,TRUE
+Peshawar,Khyber Pakhtunkhwa,3–4,TRUE
+Mardan,Khyber Pakhtunkhwa,3–5,TRUE
+Abbottabad,Khyber Pakhtunkhwa,3–5,TRUE
+Mingora (Swat),Khyber Pakhtunkhwa,4–6,TRUE
+Kohat,Khyber Pakhtunkhwa,4–5,TRUE
+Bannu,Khyber Pakhtunkhwa,4–6,TRUE
+Dera Ismail Khan,Khyber Pakhtunkhwa,4–6,TRUE
+Mansehra,Khyber Pakhtunkhwa,4–5,TRUE
+Charsadda,Khyber Pakhtunkhwa,3–5,TRUE
+Nowshera,Khyber Pakhtunkhwa,3–5,TRUE
+Quetta,Balochistan,4–6,TRUE
+Gwadar,Balochistan,6–8,TRUE
+Turbat,Balochistan,6–8,TRUE
+Khuzdar,Balochistan,5–7,TRUE
+Chaman,Balochistan,5–7,TRUE
+Muzaffarabad,Azad Kashmir,4–6,TRUE
+Mirpur,Azad Kashmir,3–5,TRUE
+Kotli,Azad Kashmir,4–6,TRUE
+Rawalakot,Azad Kashmir,5–7,TRUE
+Gilgit,Gilgit-Baltistan,5–7,TRUE
+Skardu,Gilgit-Baltistan,6–8,TRUE
+Hunza,Gilgit-Baltistan,6–8,TRUE

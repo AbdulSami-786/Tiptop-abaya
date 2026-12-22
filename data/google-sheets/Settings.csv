@@ -1,0 +1,47 @@
+key,value,note
+store_name,TipTop Abaya House,Shown in the header and in emails.
+store_tagline,Premium Quality,
+store_email,,Public contact e-mail shown in the footer (optional).
+order_notify_email,,New-order e-mails go here. Leave empty to use the Google account that owns the script.
+whatsapp_number,920000000000,"Optional. Your own number, only used by the TipTop menu ""Open WhatsApp chat with customer"" (digits, e.g. 923001234567)."
+phone_display,,"Phone number shown in the footer, e.g. 0300 1234567 (optional)."
+business_hours,"Mon–Sat, 11am – 8pm",Shown in the footer.
+delivery_fee,200,Delivery charge per order in PKR.
+free_delivery_threshold,5000,Orders at or above this subtotal (PKR) ship free. Use 0 to disable free delivery.
+cod_fee,0,Extra charge for Cash on Delivery in PKR (0 = none).
+hijab_addon_price,1200,"Price of the optional matching hijab, per abaya, in PKR."
+announcement_1,"Free delivery on orders over Rs 5,000",Announcement bar rotates through announcement_1 to 3. Leave blank to skip one.
+announcement_2,Cash on Delivery available nationwide,
+announcement_3,7-day exchange on every order,
+store_address,"House # 1001, Block-8, Azizabad, F.B Area Near Moor Park, Karachi",Shop address shown in the footer and in the search-engine data (optional).
+instagram_url,https://www.instagram.com/tiptopabayahouse.pk,Your Instagram profile link. The Instagram section on the home page shows only when this is filled in.
+facebook_url,https://www.facebook.com/tiptopabaya,Optional. Icon shows in the footer when filled in.
+tiktok_url,https://www.tiktok.com/search?q=Tiptop%20abaya%20house,Optional. Icon shows in the footer when filled in. Replace with your profile link (https://www.tiktok.com/@yourname).
+youtube_url,https://www.youtube.com/@tiptopabayahouse,Optional. Icon shows in the footer when filled in.
+instagram_1_image,/products/images/abaya-006-royal-blue-1.jpg,Home-page Instagram grid. Replace with your own photo links (Cloudinary / ImgBB) or /products/images/... paths.
+instagram_2_image,/products/images/abaya-007-maroon-1.jpg,
+instagram_3_image,/products/images/abaya-033-gold-1.jpg,
+instagram_4_image,/products/images/abaya-029-emerald-1.jpg,
+instagram_5_image,/products/images/abaya-021-lilac-1.jpg,
+instagram_6_image,/products/images/abaya-015-emerald-1.jpg,
+instagram_1_link,,Link opened when the photo is tapped (a specific post). Falls back to instagram_url.
+instagram_2_link,,
+instagram_3_link,,
+instagram_4_link,,
+instagram_5_link,,
+instagram_6_link,,
+bank_name,,Bank transfer details. Leave all four blank to hide the Bank transfer option at checkout.
+bank_account_title,,
+bank_account_number,,
+bank_iban,,
+jazzcash_number,,Leave blank to hide the JazzCash option at checkout.
+jazzcash_title,,Account holder name.
+easypaisa_number,,Leave blank to hide the Easypaisa option at checkout.
+easypaisa_title,,Account holder name.
+courier_name,,Courier used (shown on the Track page).
+courier_tracking_url,,"Tracking link. Use {tracking} where the tracking number goes, e.g. https://courier.example/track?cn={tracking}"
+default_delivery_days,4–6,Delivery estimate (working days) for cities that are not in the Cities tab.
+dispatch_days,2–3,Working days to dispatch a ready-to-ship order. Added to the city delivery time for the estimate.
+made_to_order_days,10–12,Working days (including delivery) for made-to-order items.
+allow_other_cities,TRUE,"TRUE = customers can order from a city not in the Cities tab (""Other"")."
+home_seo_text,"TipTop Abaya House is a Pakistani abaya brand offering premium everyday, office, occasion and Umrah abayas. Order online with Cash on Delivery anywhere in Pakistan, enjoy easy 7-day exchanges, and get help from our chat before and after you order.",Collapsible text at the bottom of the home page (good for search engines).

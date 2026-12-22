@@ -1,0 +1,8 @@
+dist
+node_modules
+_kit
+.next
+public
+src/data/catalog.snapshot.json
+package-lock.json
+*.zip
