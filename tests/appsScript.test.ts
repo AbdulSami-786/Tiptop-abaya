@@ -3,14 +3,18 @@ import { calculateTotals } from '../src/lib/pricing'
 import { createEnv, type Cell } from './helpers/appsScriptEnv'
 
 const SKU = 'TT-ABY-001-WHI-52' // Classic Abaya 001, White, size 52: Rs 5,490 (stock set to 10 by the harness)
-const CHEAP_SKU = 'TT-ABY-016-' // Niqab Set Abaya 016 (Rs 4,990), resolved below
-
+/** The cheapest sample products cost Rs 4,990 (prayer and niqab sets). */
 function cheapSku(env: ReturnType<typeof createEnv>): string {
+  const product = env
+    .sheet('Products')
+    .records()
+    .find((r) => r.price === 4990)
+  if (!product) throw new Error('no Rs 4,990 sample product found')
   const row = env
     .sheet('Inventory')
     .records()
-    .find((r) => String(r.variant_sku).startsWith(CHEAP_SKU))
-  if (!row) throw new Error('sample Niqab Set Abaya 016 variant not found')
+    .find((r) => String(r.variant_sku).startsWith(`${String(product.sku)}-`))
+  if (!row) throw new Error('inventory for the cheap sample product not found')
   env.setStock(String(row.variant_sku), 10)
   return String(row.variant_sku)
 }
@@ -49,16 +53,16 @@ describe('catalogue', () => {
         false,
         '2026-01-02',
       ])
-    env.sheet('Products').set('handle', 'floral-embroidered-abaya-003', 'active', false)
+    env.sheet('Products').set('handle', 'classic-abaya-003', 'active', false)
 
     const catalog = env.get({ action: 'catalog' }) as {
       products: { handle: string; variants: unknown[] }[]
       reviews: { id: string }[]
       settings: Record<string, string>
     }
-    expect(catalog.products).toHaveLength(39)
-    expect(catalog.products.find((p) => p.handle === 'floral-embroidered-abaya-003')).toBeUndefined()
-    expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(24)
+    expect(catalog.products).toHaveLength(331)
+    expect(catalog.products.find((p) => p.handle === 'classic-abaya-003')).toBeUndefined()
+    expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(4)
     expect(catalog.reviews.map((r) => r.id)).toEqual(['R1'])
   })
 
@@ -486,7 +490,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
         'Users',
       ].sort(),
     ) // Sheet1 is removed
-    expect(env.sheet('Products').records()).toHaveLength(40)
+    expect(env.sheet('Products').records()).toHaveLength(332)
     expect(env.sheet('Cities').records().length).toBeGreaterThan(20)
     expect(env.sheet('Orders').values[0]).toContain('order_id')
     expect(env.alerts.join('\n')).toContain('Created:')
@@ -501,7 +505,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     expect(mine).toHaveLength(expected.length)
     expect(mine.map((r) => r.variant_sku).sort()).toEqual(expected.map((r) => r.variant_sku).sort())
     const catalog = env.get({ action: 'catalog' }) as { products: unknown[] }
-    expect(catalog.products).toHaveLength(40)
+    expect(catalog.products).toHaveLength(332)
     const res = env.order({ items: [{ variant_sku: 'TT-ABY-001-WHI-52', qty: 1, hijab: false }] }) as {
       ok: boolean
     }
@@ -548,6 +552,41 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     const again = env.sheet('Inventory').records().length
     env.call('menuBuildInventory')
     expect(env.sheet('Inventory').records()).toHaveLength(again)
+  })
+})
+
+describe('replace all products (one photo = one product)', () => {
+  it('rewrites Products and Inventory but keeps orders, and every product has one photo and one colour', () => {
+    const env = createEnv()
+    // an old-style product with several colours, plus a stock edit the owner made
+    env.sheet('Products').set('handle', 'classic-abaya-001', 'colors', 'White,Black')
+    env.sheet('Inventory').set('variant_sku', 'TT-ABY-001-WHI-52', 'stock', 99)
+    const ordersBefore = env.sheet('Orders').records().length
+    env.promptAnswer = '3'
+    env.call('menuReplaceProducts')
+    expect(env.alerts.join('\n')).toMatch(/Done\. \d+ products and \d+ Inventory rows/)
+
+    const products = env.sheet('Products').records()
+    expect(products.length).toBeGreaterThan(300)
+    for (const p of products) {
+      expect(String(p.images).split('|')).toHaveLength(1)
+      expect(String(p.colors).split(',')).toHaveLength(1)
+    }
+    expect(new Set(products.map((p) => p.handle)).size).toBe(products.length)
+    expect(new Set(products.map((p) => p.images)).size).toBe(products.length) // no photo is used twice
+
+    const inventory = env.sheet('Inventory').records()
+    expect(inventory).toHaveLength(products.length * 4)
+    expect(inventory.every((r) => r.stock === 3)).toBe(true)
+    expect(new Set(inventory.map((r) => r.variant_sku)).size).toBe(inventory.length)
+    expect(env.sheet('Orders').records()).toHaveLength(ordersBefore)
+
+    // the public catalogue now lists the single-photo products
+    const catalog = (
+      env.get({ action: 'catalog' }) as { products: { images: string[]; variants: unknown[] }[] }
+    ).products
+    expect(catalog.length).toBe(products.length)
+    expect(catalog.every((p) => p.images.length === 1 && p.variants.length === 4)).toBe(true)
   })
 })
 

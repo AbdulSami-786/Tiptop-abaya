@@ -1,4 +1,4 @@
-import { defineConfig, devices } from '@playwright/test'
+﻿import { defineConfig, devices } from '@playwright/test'
 
 // A dedicated port, so these tests never reuse a dev server you started yourself (that one talks to your real Sheet).
 const PORT = 5199
@@ -13,7 +13,7 @@ export default defineConfig({
   expect: { timeout: 10_000 },
   fullyParallel: true,
   // the dev server compiles each page the first time it is opened, so too many tests at once make it slow
-  workers: 3,
+  workers: 2,
   forbidOnly: !!process.env.CI,
   retries: process.env.CI ? 1 : 0,
   reporter: [['list']],

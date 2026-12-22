@@ -20,7 +20,8 @@
     "snapshot": "tsx scripts/snapshot.ts",
     "images": "tsx scripts/images.ts",
     "snapshot:parse": "tsx scripts/parse-snapshot.ts",
-    "sheets:seed": "tsx scripts/embed-seed.ts"
+    "sheets:seed": "tsx scripts/embed-seed.ts",
+    "products:split": "tsx scripts/split-products.ts"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",

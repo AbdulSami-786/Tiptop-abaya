@@ -25,8 +25,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const p = catalog.products.find((x) => x.handle === handle)
   if (!p) return { title: 'Product not found', robots: { index: false } }
   const settings = readSettings(catalog.settings)
+  const colourText = p.colors.length === 1 ? `in ${p.colors[0]!.name}` : `in ${p.colors.length} colours`
   const description = clip(
-    `Buy ${p.title}, a ${p.style.toLowerCase()} ${p.category.toLowerCase()} abaya, for ${formatPrice(p.price)}. Available in ${p.colors.length} colour${p.colors.length === 1 ? '' : 's'}. Cash on delivery across Pakistan, 7-day exchange.`,
+    `Buy ${p.title}, a ${p.style.toLowerCase()} ${p.category.toLowerCase()} abaya ${colourText}, for ${formatPrice(p.price)}. Cash on delivery across Pakistan, 7-day exchange.`,
     158,
   )
   return pageMetadata({

@@ -205,7 +205,13 @@ export function ProductCard({
           </Link>
         </Heading>
         <p className="mt-1 text-[13px] text-muted">
-          {[product.fabric, titleCase(product.style)].filter(Boolean).join(' · ')}
+          {[
+            product.fabric,
+            titleCase(product.style),
+            product.colors.length === 1 ? product.colors[0]?.name : '',
+          ]
+            .filter(Boolean)
+            .join(' · ')}
         </p>
         <RatingLine average={rating.average} count={rating.count} className="mt-1" />
         <Price price={product.price} compareAt={product.compareAtPrice} className="mt-1.5" />

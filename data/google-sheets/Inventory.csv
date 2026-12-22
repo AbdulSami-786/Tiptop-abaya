@@ -3,1211 +3,1327 @@ TT-ABY-001-WHI-52,classic-abaya-001,White,52,6,FALSE
 TT-ABY-001-WHI-54,classic-abaya-001,White,54,6,FALSE
 TT-ABY-001-WHI-56,classic-abaya-001,White,56,6,FALSE
 TT-ABY-001-WHI-58,classic-abaya-001,White,58,6,FALSE
-TT-ABY-001-MAR-52,classic-abaya-001,Maroon,52,6,FALSE
-TT-ABY-001-MAR-54,classic-abaya-001,Maroon,54,6,FALSE
-TT-ABY-001-MAR-56,classic-abaya-001,Maroon,56,6,FALSE
-TT-ABY-001-MAR-58,classic-abaya-001,Maroon,58,6,FALSE
-TT-ABY-001-MOC-52,classic-abaya-001,Mocha,52,6,FALSE
-TT-ABY-001-MOC-54,classic-abaya-001,Mocha,54,6,FALSE
-TT-ABY-001-MOC-56,classic-abaya-001,Mocha,56,6,FALSE
-TT-ABY-001-MOC-58,classic-abaya-001,Mocha,58,6,FALSE
-TT-ABY-001-BLA-52,classic-abaya-001,Black,52,6,FALSE
-TT-ABY-001-BLA-54,classic-abaya-001,Black,54,6,FALSE
-TT-ABY-001-BLA-56,classic-abaya-001,Black,56,6,FALSE
-TT-ABY-001-BLA-58,classic-abaya-001,Black,58,6,FALSE
-TT-ABY-001-AUB-52,classic-abaya-001,Aubergine,52,6,FALSE
-TT-ABY-001-AUB-54,classic-abaya-001,Aubergine,54,6,FALSE
-TT-ABY-001-AUB-56,classic-abaya-001,Aubergine,56,6,FALSE
-TT-ABY-001-AUB-58,classic-abaya-001,Aubergine,58,6,FALSE
-TT-ABY-001-PLU-52,classic-abaya-001,Plum,52,6,FALSE
-TT-ABY-001-PLU-54,classic-abaya-001,Plum,54,6,FALSE
-TT-ABY-001-PLU-56,classic-abaya-001,Plum,56,6,FALSE
-TT-ABY-001-PLU-58,classic-abaya-001,Plum,58,6,FALSE
-TT-ABY-002-SAG-52,button-front-abaya-002,Sage,52,6,FALSE
-TT-ABY-002-SAG-54,button-front-abaya-002,Sage,54,6,FALSE
-TT-ABY-002-SAG-56,button-front-abaya-002,Sage,56,6,FALSE
-TT-ABY-002-SAG-58,button-front-abaya-002,Sage,58,6,FALSE
-TT-ABY-002-PEA-52,button-front-abaya-002,Peach,52,6,FALSE
-TT-ABY-002-PEA-54,button-front-abaya-002,Peach,54,6,FALSE
-TT-ABY-002-PEA-56,button-front-abaya-002,Peach,56,6,FALSE
-TT-ABY-002-PEA-58,button-front-abaya-002,Peach,58,6,FALSE
-TT-ABY-002-PLU-52,button-front-abaya-002,Plum,52,6,FALSE
-TT-ABY-002-PLU-54,button-front-abaya-002,Plum,54,6,FALSE
-TT-ABY-002-PLU-56,button-front-abaya-002,Plum,56,6,FALSE
-TT-ABY-002-PLU-58,button-front-abaya-002,Plum,58,6,FALSE
-TT-ABY-002-AUB-52,button-front-abaya-002,Aubergine,52,6,FALSE
-TT-ABY-002-AUB-54,button-front-abaya-002,Aubergine,54,6,FALSE
-TT-ABY-002-AUB-56,button-front-abaya-002,Aubergine,56,6,FALSE
-TT-ABY-002-AUB-58,button-front-abaya-002,Aubergine,58,6,FALSE
-TT-ABY-002-PB-52,button-front-abaya-002,Powder Blue,52,6,FALSE
-TT-ABY-002-PB-54,button-front-abaya-002,Powder Blue,54,6,FALSE
-TT-ABY-002-PB-56,button-front-abaya-002,Powder Blue,56,6,FALSE
-TT-ABY-002-PB-58,button-front-abaya-002,Powder Blue,58,6,FALSE
-TT-ABY-002-BUR-52,button-front-abaya-002,Burgundy,52,6,FALSE
-TT-ABY-002-BUR-54,button-front-abaya-002,Burgundy,54,6,FALSE
-TT-ABY-002-BUR-56,button-front-abaya-002,Burgundy,56,6,FALSE
-TT-ABY-002-BUR-58,button-front-abaya-002,Burgundy,58,6,FALSE
-TT-ABY-002-MAR-52,button-front-abaya-002,Maroon,52,6,FALSE
-TT-ABY-002-MAR-54,button-front-abaya-002,Maroon,54,6,FALSE
-TT-ABY-002-MAR-56,button-front-abaya-002,Maroon,56,6,FALSE
-TT-ABY-002-MAR-58,button-front-abaya-002,Maroon,58,6,FALSE
-TT-ABY-003-DP-52,floral-embroidered-abaya-003,Dusty Pink,52,6,FALSE
-TT-ABY-003-DP-54,floral-embroidered-abaya-003,Dusty Pink,54,6,FALSE
-TT-ABY-003-DP-56,floral-embroidered-abaya-003,Dusty Pink,56,6,FALSE
-TT-ABY-003-DP-58,floral-embroidered-abaya-003,Dusty Pink,58,6,FALSE
-TT-ABY-003-BLA-52,floral-embroidered-abaya-003,Black,52,6,FALSE
-TT-ABY-003-BLA-54,floral-embroidered-abaya-003,Black,54,6,FALSE
-TT-ABY-003-BLA-56,floral-embroidered-abaya-003,Black,56,6,FALSE
-TT-ABY-003-BLA-58,floral-embroidered-abaya-003,Black,58,6,FALSE
-TT-ABY-003-PLU-52,floral-embroidered-abaya-003,Plum,52,6,FALSE
-TT-ABY-003-PLU-54,floral-embroidered-abaya-003,Plum,54,6,FALSE
-TT-ABY-003-PLU-56,floral-embroidered-abaya-003,Plum,56,6,FALSE
-TT-ABY-003-PLU-58,floral-embroidered-abaya-003,Plum,58,6,FALSE
-TT-ABY-003-OLI-52,floral-embroidered-abaya-003,Olive,52,6,FALSE
-TT-ABY-003-OLI-54,floral-embroidered-abaya-003,Olive,54,6,FALSE
-TT-ABY-003-OLI-56,floral-embroidered-abaya-003,Olive,56,6,FALSE
-TT-ABY-003-OLI-58,floral-embroidered-abaya-003,Olive,58,6,FALSE
-TT-ABY-003-BUR-52,floral-embroidered-abaya-003,Burgundy,52,6,FALSE
-TT-ABY-003-BUR-54,floral-embroidered-abaya-003,Burgundy,54,6,FALSE
-TT-ABY-003-BUR-56,floral-embroidered-abaya-003,Burgundy,56,6,FALSE
-TT-ABY-003-BUR-58,floral-embroidered-abaya-003,Burgundy,58,6,FALSE
-TT-ABY-003-CHO-52,floral-embroidered-abaya-003,Chocolate,52,6,FALSE
-TT-ABY-003-CHO-54,floral-embroidered-abaya-003,Chocolate,54,6,FALSE
-TT-ABY-003-CHO-56,floral-embroidered-abaya-003,Chocolate,56,6,FALSE
-TT-ABY-003-CHO-58,floral-embroidered-abaya-003,Chocolate,58,6,FALSE
-TT-ABY-003-MAU-52,floral-embroidered-abaya-003,Mauve,52,6,FALSE
-TT-ABY-003-MAU-54,floral-embroidered-abaya-003,Mauve,54,6,FALSE
-TT-ABY-003-MAU-56,floral-embroidered-abaya-003,Mauve,56,6,FALSE
-TT-ABY-003-MAU-58,floral-embroidered-abaya-003,Mauve,58,6,FALSE
-TT-ABY-003-DB-52,floral-embroidered-abaya-003,Dusty Blue,52,6,FALSE
-TT-ABY-003-DB-54,floral-embroidered-abaya-003,Dusty Blue,54,6,FALSE
-TT-ABY-003-DB-56,floral-embroidered-abaya-003,Dusty Blue,56,6,FALSE
-TT-ABY-003-DB-58,floral-embroidered-abaya-003,Dusty Blue,58,6,FALSE
-TT-ABY-004-PLU-52,open-front-abaya-004,Plum,52,6,FALSE
-TT-ABY-004-PLU-54,open-front-abaya-004,Plum,54,6,FALSE
-TT-ABY-004-PLU-56,open-front-abaya-004,Plum,56,6,FALSE
-TT-ABY-004-PLU-58,open-front-abaya-004,Plum,58,6,FALSE
-TT-ABY-004-NAV-52,open-front-abaya-004,Navy,52,6,FALSE
-TT-ABY-004-NAV-54,open-front-abaya-004,Navy,54,6,FALSE
-TT-ABY-004-NAV-56,open-front-abaya-004,Navy,56,6,FALSE
-TT-ABY-004-NAV-58,open-front-abaya-004,Navy,58,6,FALSE
-TT-ABY-004-IND-52,open-front-abaya-004,Indigo,52,6,FALSE
-TT-ABY-004-IND-54,open-front-abaya-004,Indigo,54,6,FALSE
-TT-ABY-004-IND-56,open-front-abaya-004,Indigo,56,6,FALSE
-TT-ABY-004-IND-58,open-front-abaya-004,Indigo,58,6,FALSE
-TT-ABY-004-BRO-52,open-front-abaya-004,Brown,52,6,FALSE
-TT-ABY-004-BRO-54,open-front-abaya-004,Brown,54,6,FALSE
-TT-ABY-004-BRO-56,open-front-abaya-004,Brown,56,6,FALSE
-TT-ABY-004-BRO-58,open-front-abaya-004,Brown,58,6,FALSE
-TT-ABY-004-CHA-52,open-front-abaya-004,Charcoal,52,6,FALSE
-TT-ABY-004-CHA-54,open-front-abaya-004,Charcoal,54,6,FALSE
-TT-ABY-004-CHA-56,open-front-abaya-004,Charcoal,56,6,FALSE
-TT-ABY-004-CHA-58,open-front-abaya-004,Charcoal,58,6,FALSE
-TT-ABY-004-SB-52,open-front-abaya-004,Sky Blue,52,6,FALSE
-TT-ABY-004-SB-54,open-front-abaya-004,Sky Blue,54,6,FALSE
-TT-ABY-004-SB-56,open-front-abaya-004,Sky Blue,56,6,FALSE
-TT-ABY-004-SB-58,open-front-abaya-004,Sky Blue,58,6,FALSE
-TT-ABY-004-SAG-52,open-front-abaya-004,Sage,52,6,FALSE
-TT-ABY-004-SAG-54,open-front-abaya-004,Sage,54,6,FALSE
-TT-ABY-004-SAG-56,open-front-abaya-004,Sage,56,6,FALSE
-TT-ABY-004-SAG-58,open-front-abaya-004,Sage,58,6,FALSE
-TT-ABY-005-PEA-52,textured-abaya-005,Peach,52,6,FALSE
-TT-ABY-005-PEA-54,textured-abaya-005,Peach,54,6,FALSE
-TT-ABY-005-PEA-56,textured-abaya-005,Peach,56,6,FALSE
-TT-ABY-005-PEA-58,textured-abaya-005,Peach,58,6,FALSE
-TT-ABY-005-IVO-52,textured-abaya-005,Ivory,52,6,FALSE
-TT-ABY-005-IVO-54,textured-abaya-005,Ivory,54,6,FALSE
-TT-ABY-005-IVO-56,textured-abaya-005,Ivory,56,6,FALSE
-TT-ABY-005-IVO-58,textured-abaya-005,Ivory,58,6,FALSE
-TT-ABY-005-BLU-52,textured-abaya-005,Blush,52,6,FALSE
-TT-ABY-005-BLU-54,textured-abaya-005,Blush,54,6,FALSE
-TT-ABY-005-BLU-56,textured-abaya-005,Blush,56,6,FALSE
-TT-ABY-005-BLU-58,textured-abaya-005,Blush,58,6,FALSE
-TT-ABY-005-BLA-52,textured-abaya-005,Black,52,6,FALSE
-TT-ABY-005-BLA-54,textured-abaya-005,Black,54,6,FALSE
-TT-ABY-005-BLA-56,textured-abaya-005,Black,56,6,FALSE
-TT-ABY-005-BLA-58,textured-abaya-005,Black,58,6,FALSE
-TT-ABY-005-RB-52,textured-abaya-005,Royal Blue,52,6,FALSE
-TT-ABY-005-RB-54,textured-abaya-005,Royal Blue,54,6,FALSE
-TT-ABY-005-RB-56,textured-abaya-005,Royal Blue,56,6,FALSE
-TT-ABY-005-RB-58,textured-abaya-005,Royal Blue,58,6,FALSE
-TT-ABY-005-MUS-52,textured-abaya-005,Mustard,52,6,FALSE
-TT-ABY-005-MUS-54,textured-abaya-005,Mustard,54,6,FALSE
-TT-ABY-005-MUS-56,textured-abaya-005,Mustard,56,6,FALSE
-TT-ABY-005-MUS-58,textured-abaya-005,Mustard,58,6,FALSE
-TT-ABY-005-PUR-52,textured-abaya-005,Purple,52,6,FALSE
-TT-ABY-005-PUR-54,textured-abaya-005,Purple,54,6,FALSE
-TT-ABY-005-PUR-56,textured-abaya-005,Purple,56,6,FALSE
-TT-ABY-005-PUR-58,textured-abaya-005,Purple,58,6,FALSE
-TT-ABY-005-MAR-52,textured-abaya-005,Maroon,52,6,FALSE
-TT-ABY-005-MAR-54,textured-abaya-005,Maroon,54,6,FALSE
-TT-ABY-005-MAR-56,textured-abaya-005,Maroon,56,6,FALSE
-TT-ABY-005-MAR-58,textured-abaya-005,Maroon,58,6,FALSE
-TT-ABY-005-SAG-52,textured-abaya-005,Sage,52,6,FALSE
-TT-ABY-005-SAG-54,textured-abaya-005,Sage,54,6,FALSE
-TT-ABY-005-SAG-56,textured-abaya-005,Sage,56,6,FALSE
-TT-ABY-005-SAG-58,textured-abaya-005,Sage,58,6,FALSE
-TT-ABY-005-MIN-52,textured-abaya-005,Mint,52,6,FALSE
-TT-ABY-005-MIN-54,textured-abaya-005,Mint,54,6,FALSE
-TT-ABY-005-MIN-56,textured-abaya-005,Mint,56,6,FALSE
-TT-ABY-005-MIN-58,textured-abaya-005,Mint,58,6,FALSE
-TT-ABY-006-ROS-52,flared-abaya-006,Rose,52,6,FALSE
-TT-ABY-006-ROS-54,flared-abaya-006,Rose,54,6,FALSE
-TT-ABY-006-ROS-56,flared-abaya-006,Rose,56,6,FALSE
-TT-ABY-006-ROS-58,flared-abaya-006,Rose,58,6,FALSE
-TT-ABY-006-WHI-52,flared-abaya-006,White,52,6,FALSE
-TT-ABY-006-WHI-54,flared-abaya-006,White,54,6,FALSE
-TT-ABY-006-WHI-56,flared-abaya-006,White,56,6,FALSE
-TT-ABY-006-WHI-58,flared-abaya-006,White,58,6,FALSE
-TT-ABY-006-RB-52,flared-abaya-006,Royal Blue,52,6,FALSE
-TT-ABY-006-RB-54,flared-abaya-006,Royal Blue,54,6,FALSE
-TT-ABY-006-RB-56,flared-abaya-006,Royal Blue,56,6,FALSE
-TT-ABY-006-RB-58,flared-abaya-006,Royal Blue,58,6,FALSE
-TT-ABY-006-MOC-52,flared-abaya-006,Mocha,52,6,FALSE
-TT-ABY-006-MOC-54,flared-abaya-006,Mocha,54,6,FALSE
-TT-ABY-006-MOC-56,flared-abaya-006,Mocha,56,6,FALSE
-TT-ABY-006-MOC-58,flared-abaya-006,Mocha,58,6,FALSE
-TT-ABY-006-RUS-52,flared-abaya-006,Rust,52,6,FALSE
-TT-ABY-006-RUS-54,flared-abaya-006,Rust,54,6,FALSE
-TT-ABY-006-RUS-56,flared-abaya-006,Rust,56,6,FALSE
-TT-ABY-006-RUS-58,flared-abaya-006,Rust,58,6,FALSE
-TT-ABY-006-LIM-52,flared-abaya-006,Lime,52,6,FALSE
-TT-ABY-006-LIM-54,flared-abaya-006,Lime,54,6,FALSE
-TT-ABY-006-LIM-56,flared-abaya-006,Lime,56,6,FALSE
-TT-ABY-006-LIM-58,flared-abaya-006,Lime,58,6,FALSE
-TT-ABY-006-SAL-52,flared-abaya-006,Salmon,52,6,FALSE
-TT-ABY-006-SAL-54,flared-abaya-006,Salmon,54,6,FALSE
-TT-ABY-006-SAL-56,flared-abaya-006,Salmon,56,6,FALSE
-TT-ABY-006-SAL-58,flared-abaya-006,Salmon,58,6,FALSE
-TT-ABY-006-CHO-52,flared-abaya-006,Chocolate,52,6,FALSE
-TT-ABY-006-CHO-54,flared-abaya-006,Chocolate,54,6,FALSE
-TT-ABY-006-CHO-56,flared-abaya-006,Chocolate,56,6,FALSE
-TT-ABY-006-CHO-58,flared-abaya-006,Chocolate,58,6,FALSE
-TT-ABY-006-BLA-52,flared-abaya-006,Black,52,6,FALSE
-TT-ABY-006-BLA-54,flared-abaya-006,Black,54,6,FALSE
-TT-ABY-006-BLA-56,flared-abaya-006,Black,56,6,FALSE
-TT-ABY-006-BLA-58,flared-abaya-006,Black,58,6,FALSE
-TT-ABY-006-MUS-52,flared-abaya-006,Mustard,52,6,FALSE
-TT-ABY-006-MUS-54,flared-abaya-006,Mustard,54,6,FALSE
-TT-ABY-006-MUS-56,flared-abaya-006,Mustard,56,6,FALSE
-TT-ABY-006-MUS-58,flared-abaya-006,Mustard,58,6,FALSE
-TT-ABY-006-IVO-52,flared-abaya-006,Ivory,52,6,FALSE
-TT-ABY-006-IVO-54,flared-abaya-006,Ivory,54,6,FALSE
-TT-ABY-006-IVO-56,flared-abaya-006,Ivory,56,6,FALSE
-TT-ABY-006-IVO-58,flared-abaya-006,Ivory,58,6,FALSE
-TT-ABY-006-TEA-52,flared-abaya-006,Teal,52,6,FALSE
-TT-ABY-006-TEA-54,flared-abaya-006,Teal,54,6,FALSE
-TT-ABY-006-TEA-56,flared-abaya-006,Teal,56,6,FALSE
-TT-ABY-006-TEA-58,flared-abaya-006,Teal,58,6,FALSE
-TT-ABY-007-BLA-52,beaded-sleeve-abaya-007,Black,52,6,FALSE
-TT-ABY-007-BLA-54,beaded-sleeve-abaya-007,Black,54,6,FALSE
-TT-ABY-007-BLA-56,beaded-sleeve-abaya-007,Black,56,6,FALSE
-TT-ABY-007-BLA-58,beaded-sleeve-abaya-007,Black,58,6,FALSE
-TT-ABY-007-MIN-52,beaded-sleeve-abaya-007,Mint,52,6,FALSE
-TT-ABY-007-MIN-54,beaded-sleeve-abaya-007,Mint,54,6,FALSE
-TT-ABY-007-MIN-56,beaded-sleeve-abaya-007,Mint,56,6,FALSE
-TT-ABY-007-MIN-58,beaded-sleeve-abaya-007,Mint,58,6,FALSE
-TT-ABY-007-CAM-52,beaded-sleeve-abaya-007,Camel,52,6,FALSE
-TT-ABY-007-CAM-54,beaded-sleeve-abaya-007,Camel,54,6,FALSE
-TT-ABY-007-CAM-56,beaded-sleeve-abaya-007,Camel,56,6,FALSE
-TT-ABY-007-CAM-58,beaded-sleeve-abaya-007,Camel,58,6,FALSE
-TT-ABY-007-MAR-52,beaded-sleeve-abaya-007,Maroon,52,6,FALSE
-TT-ABY-007-MAR-54,beaded-sleeve-abaya-007,Maroon,54,6,FALSE
-TT-ABY-007-MAR-56,beaded-sleeve-abaya-007,Maroon,56,6,FALSE
-TT-ABY-007-MAR-58,beaded-sleeve-abaya-007,Maroon,58,6,FALSE
-TT-ABY-007-WHI-52,beaded-sleeve-abaya-007,White,52,6,FALSE
-TT-ABY-007-WHI-54,beaded-sleeve-abaya-007,White,54,6,FALSE
-TT-ABY-007-WHI-56,beaded-sleeve-abaya-007,White,56,6,FALSE
-TT-ABY-007-WHI-58,beaded-sleeve-abaya-007,White,58,6,FALSE
-TT-ABY-007-MAU-52,beaded-sleeve-abaya-007,Mauve,52,6,FALSE
-TT-ABY-007-MAU-54,beaded-sleeve-abaya-007,Mauve,54,6,FALSE
-TT-ABY-007-MAU-56,beaded-sleeve-abaya-007,Mauve,56,6,FALSE
-TT-ABY-007-MAU-58,beaded-sleeve-abaya-007,Mauve,58,6,FALSE
-TT-ABY-007-PLU-52,beaded-sleeve-abaya-007,Plum,52,6,FALSE
-TT-ABY-007-PLU-54,beaded-sleeve-abaya-007,Plum,54,6,FALSE
-TT-ABY-007-PLU-56,beaded-sleeve-abaya-007,Plum,56,6,FALSE
-TT-ABY-007-PLU-58,beaded-sleeve-abaya-007,Plum,58,6,FALSE
-TT-ABY-007-PB-52,beaded-sleeve-abaya-007,Powder Blue,52,6,FALSE
-TT-ABY-007-PB-54,beaded-sleeve-abaya-007,Powder Blue,54,6,FALSE
-TT-ABY-007-PB-56,beaded-sleeve-abaya-007,Powder Blue,56,6,FALSE
-TT-ABY-007-PB-58,beaded-sleeve-abaya-007,Powder Blue,58,6,FALSE
-TT-ABY-007-SIL-52,beaded-sleeve-abaya-007,Silver,52,6,FALSE
-TT-ABY-007-SIL-54,beaded-sleeve-abaya-007,Silver,54,6,FALSE
-TT-ABY-007-SIL-56,beaded-sleeve-abaya-007,Silver,56,6,FALSE
-TT-ABY-007-SIL-58,beaded-sleeve-abaya-007,Silver,58,6,FALSE
-TT-ABY-008-PB-52,embroidered-sleeve-abaya-008,Powder Blue,52,6,FALSE
-TT-ABY-008-PB-54,embroidered-sleeve-abaya-008,Powder Blue,54,6,FALSE
-TT-ABY-008-PB-56,embroidered-sleeve-abaya-008,Powder Blue,56,6,FALSE
-TT-ABY-008-PB-58,embroidered-sleeve-abaya-008,Powder Blue,58,6,FALSE
-TT-ABY-008-MAR-52,embroidered-sleeve-abaya-008,Maroon,52,6,FALSE
-TT-ABY-008-MAR-54,embroidered-sleeve-abaya-008,Maroon,54,6,FALSE
-TT-ABY-008-MAR-56,embroidered-sleeve-abaya-008,Maroon,56,6,FALSE
-TT-ABY-008-MAR-58,embroidered-sleeve-abaya-008,Maroon,58,6,FALSE
-TT-ABY-008-BLA-52,embroidered-sleeve-abaya-008,Black,52,6,FALSE
-TT-ABY-008-BLA-54,embroidered-sleeve-abaya-008,Black,54,6,FALSE
-TT-ABY-008-BLA-56,embroidered-sleeve-abaya-008,Black,56,6,FALSE
-TT-ABY-008-BLA-58,embroidered-sleeve-abaya-008,Black,58,6,FALSE
-TT-ABY-008-MAU-52,embroidered-sleeve-abaya-008,Mauve,52,6,FALSE
-TT-ABY-008-MAU-54,embroidered-sleeve-abaya-008,Mauve,54,6,FALSE
-TT-ABY-008-MAU-56,embroidered-sleeve-abaya-008,Mauve,56,6,FALSE
-TT-ABY-008-MAU-58,embroidered-sleeve-abaya-008,Mauve,58,6,FALSE
-TT-ABY-009-PUR-52,relaxed-abaya-009,Purple,52,6,FALSE
-TT-ABY-009-PUR-54,relaxed-abaya-009,Purple,54,6,FALSE
-TT-ABY-009-PUR-56,relaxed-abaya-009,Purple,56,6,FALSE
-TT-ABY-009-PUR-58,relaxed-abaya-009,Purple,58,6,FALSE
-TT-ABY-009-RB-52,relaxed-abaya-009,Royal Blue,52,6,FALSE
-TT-ABY-009-RB-54,relaxed-abaya-009,Royal Blue,54,6,FALSE
-TT-ABY-009-RB-56,relaxed-abaya-009,Royal Blue,56,6,FALSE
-TT-ABY-009-RB-58,relaxed-abaya-009,Royal Blue,58,6,FALSE
-TT-ABY-009-DP-52,relaxed-abaya-009,Dusty Pink,52,6,FALSE
-TT-ABY-009-DP-54,relaxed-abaya-009,Dusty Pink,54,6,FALSE
-TT-ABY-009-DP-56,relaxed-abaya-009,Dusty Pink,56,6,FALSE
-TT-ABY-009-DP-58,relaxed-abaya-009,Dusty Pink,58,6,FALSE
-TT-ABY-009-CAR-52,relaxed-abaya-009,Caramel,52,6,FALSE
-TT-ABY-009-CAR-54,relaxed-abaya-009,Caramel,54,6,FALSE
-TT-ABY-009-CAR-56,relaxed-abaya-009,Caramel,56,6,FALSE
-TT-ABY-009-CAR-58,relaxed-abaya-009,Caramel,58,6,FALSE
-TT-ABY-009-KHA-52,relaxed-abaya-009,Khaki,52,6,FALSE
-TT-ABY-009-KHA-54,relaxed-abaya-009,Khaki,54,6,FALSE
-TT-ABY-009-KHA-56,relaxed-abaya-009,Khaki,56,6,FALSE
-TT-ABY-009-KHA-58,relaxed-abaya-009,Khaki,58,6,FALSE
-TT-ABY-009-OLI-52,relaxed-abaya-009,Olive,52,6,FALSE
-TT-ABY-009-OLI-54,relaxed-abaya-009,Olive,54,6,FALSE
-TT-ABY-009-OLI-56,relaxed-abaya-009,Olive,56,6,FALSE
-TT-ABY-009-OLI-58,relaxed-abaya-009,Olive,58,6,FALSE
-TT-ABY-009-SAG-52,relaxed-abaya-009,Sage,52,6,FALSE
-TT-ABY-009-SAG-54,relaxed-abaya-009,Sage,54,6,FALSE
-TT-ABY-009-SAG-56,relaxed-abaya-009,Sage,56,6,FALSE
-TT-ABY-009-SAG-58,relaxed-abaya-009,Sage,58,6,FALSE
-TT-ABY-009-TEA-52,relaxed-abaya-009,Teal,52,6,FALSE
-TT-ABY-009-TEA-54,relaxed-abaya-009,Teal,54,6,FALSE
-TT-ABY-009-TEA-56,relaxed-abaya-009,Teal,56,6,FALSE
-TT-ABY-009-TEA-58,relaxed-abaya-009,Teal,58,6,FALSE
-TT-ABY-009-CHO-52,relaxed-abaya-009,Chocolate,52,6,FALSE
-TT-ABY-009-CHO-54,relaxed-abaya-009,Chocolate,54,6,FALSE
-TT-ABY-009-CHO-56,relaxed-abaya-009,Chocolate,56,6,FALSE
-TT-ABY-009-CHO-58,relaxed-abaya-009,Chocolate,58,6,FALSE
-TT-ABY-009-MOS-52,relaxed-abaya-009,Moss,52,6,FALSE
-TT-ABY-009-MOS-54,relaxed-abaya-009,Moss,54,6,FALSE
-TT-ABY-009-MOS-56,relaxed-abaya-009,Moss,56,6,FALSE
-TT-ABY-009-MOS-58,relaxed-abaya-009,Moss,58,6,FALSE
-TT-ABY-009-DB-52,relaxed-abaya-009,Dusty Blue,52,6,FALSE
-TT-ABY-009-DB-54,relaxed-abaya-009,Dusty Blue,54,6,FALSE
-TT-ABY-009-DB-56,relaxed-abaya-009,Dusty Blue,56,6,FALSE
-TT-ABY-009-DB-58,relaxed-abaya-009,Dusty Blue,58,6,FALSE
-TT-ABY-010-BLA-52,piped-open-front-abaya-010,Black,52,6,FALSE
-TT-ABY-010-BLA-54,piped-open-front-abaya-010,Black,54,6,FALSE
-TT-ABY-010-BLA-56,piped-open-front-abaya-010,Black,56,6,FALSE
-TT-ABY-010-BLA-58,piped-open-front-abaya-010,Black,58,6,FALSE
-TT-ABY-011-PEA-52,soft-drape-abaya-011,Peach,52,6,FALSE
-TT-ABY-011-PEA-54,soft-drape-abaya-011,Peach,54,6,FALSE
-TT-ABY-011-PEA-56,soft-drape-abaya-011,Peach,56,6,FALSE
-TT-ABY-011-PEA-58,soft-drape-abaya-011,Peach,58,6,FALSE
-TT-ABY-011-BLU-52,soft-drape-abaya-011,Blush,52,6,FALSE
-TT-ABY-011-BLU-54,soft-drape-abaya-011,Blush,54,6,FALSE
-TT-ABY-011-BLU-56,soft-drape-abaya-011,Blush,56,6,FALSE
-TT-ABY-011-BLU-58,soft-drape-abaya-011,Blush,58,6,FALSE
-TT-ABY-011-MAR-52,soft-drape-abaya-011,Maroon,52,6,FALSE
-TT-ABY-011-MAR-54,soft-drape-abaya-011,Maroon,54,6,FALSE
-TT-ABY-011-MAR-56,soft-drape-abaya-011,Maroon,56,6,FALSE
-TT-ABY-011-MAR-58,soft-drape-abaya-011,Maroon,58,6,FALSE
-TT-ABY-011-ROS-52,soft-drape-abaya-011,Rose,52,6,FALSE
-TT-ABY-011-ROS-54,soft-drape-abaya-011,Rose,54,6,FALSE
-TT-ABY-011-ROS-56,soft-drape-abaya-011,Rose,56,6,FALSE
-TT-ABY-011-ROS-58,soft-drape-abaya-011,Rose,58,6,FALSE
-TT-ABY-012-BLA-52,zip-neck-abaya-012,Black,52,6,FALSE
-TT-ABY-012-BLA-54,zip-neck-abaya-012,Black,54,6,FALSE
-TT-ABY-012-BLA-56,zip-neck-abaya-012,Black,56,6,FALSE
-TT-ABY-012-BLA-58,zip-neck-abaya-012,Black,58,6,FALSE
-TT-ABY-012-DB-52,zip-neck-abaya-012,Dusty Blue,52,6,FALSE
-TT-ABY-012-DB-54,zip-neck-abaya-012,Dusty Blue,54,6,FALSE
-TT-ABY-012-DB-56,zip-neck-abaya-012,Dusty Blue,56,6,FALSE
-TT-ABY-012-DB-58,zip-neck-abaya-012,Dusty Blue,58,6,FALSE
-TT-ABY-012-AUB-52,zip-neck-abaya-012,Aubergine,52,6,FALSE
-TT-ABY-012-AUB-54,zip-neck-abaya-012,Aubergine,54,6,FALSE
-TT-ABY-012-AUB-56,zip-neck-abaya-012,Aubergine,56,6,FALSE
-TT-ABY-012-AUB-58,zip-neck-abaya-012,Aubergine,58,6,FALSE
-TT-ABY-012-FOR-52,zip-neck-abaya-012,Forest,52,6,FALSE
-TT-ABY-012-FOR-54,zip-neck-abaya-012,Forest,54,6,FALSE
-TT-ABY-012-FOR-56,zip-neck-abaya-012,Forest,56,6,FALSE
-TT-ABY-012-FOR-58,zip-neck-abaya-012,Forest,58,6,FALSE
-TT-ABY-012-SAG-52,zip-neck-abaya-012,Sage,52,6,FALSE
-TT-ABY-012-SAG-54,zip-neck-abaya-012,Sage,54,6,FALSE
-TT-ABY-012-SAG-56,zip-neck-abaya-012,Sage,56,6,FALSE
-TT-ABY-012-SAG-58,zip-neck-abaya-012,Sage,58,6,FALSE
-TT-ABY-012-MOC-52,zip-neck-abaya-012,Mocha,52,6,FALSE
-TT-ABY-012-MOC-54,zip-neck-abaya-012,Mocha,54,6,FALSE
-TT-ABY-012-MOC-56,zip-neck-abaya-012,Mocha,56,6,FALSE
-TT-ABY-012-MOC-58,zip-neck-abaya-012,Mocha,58,6,FALSE
-TT-ABY-013-MOC-52,butterfly-abaya-013,Mocha,52,6,FALSE
-TT-ABY-013-MOC-54,butterfly-abaya-013,Mocha,54,6,FALSE
-TT-ABY-013-MOC-56,butterfly-abaya-013,Mocha,56,6,FALSE
-TT-ABY-013-MOC-58,butterfly-abaya-013,Mocha,58,6,FALSE
-TT-ABY-013-BLA-52,butterfly-abaya-013,Black,52,6,FALSE
-TT-ABY-013-BLA-54,butterfly-abaya-013,Black,54,6,FALSE
-TT-ABY-013-BLA-56,butterfly-abaya-013,Black,56,6,FALSE
-TT-ABY-013-BLA-58,butterfly-abaya-013,Black,58,6,FALSE
-TT-ABY-013-SLA-52,butterfly-abaya-013,Slate,52,6,FALSE
-TT-ABY-013-SLA-54,butterfly-abaya-013,Slate,54,6,FALSE
-TT-ABY-013-SLA-56,butterfly-abaya-013,Slate,56,6,FALSE
-TT-ABY-013-SLA-58,butterfly-abaya-013,Slate,58,6,FALSE
-TT-ABY-013-MAU-52,butterfly-abaya-013,Mauve,52,6,FALSE
-TT-ABY-013-MAU-54,butterfly-abaya-013,Mauve,54,6,FALSE
-TT-ABY-013-MAU-56,butterfly-abaya-013,Mauve,56,6,FALSE
-TT-ABY-013-MAU-58,butterfly-abaya-013,Mauve,58,6,FALSE
-TT-ABY-013-MAR-52,butterfly-abaya-013,Maroon,52,6,FALSE
-TT-ABY-013-MAR-54,butterfly-abaya-013,Maroon,54,6,FALSE
-TT-ABY-013-MAR-56,butterfly-abaya-013,Maroon,56,6,FALSE
-TT-ABY-013-MAR-58,butterfly-abaya-013,Maroon,58,6,FALSE
-TT-ABY-014-BLA-52,embroidered-cuff-abaya-014,Black,52,6,FALSE
-TT-ABY-014-BLA-54,embroidered-cuff-abaya-014,Black,54,6,FALSE
-TT-ABY-014-BLA-56,embroidered-cuff-abaya-014,Black,56,6,FALSE
-TT-ABY-014-BLA-58,embroidered-cuff-abaya-014,Black,58,6,FALSE
-TT-ABY-014-PEA-52,embroidered-cuff-abaya-014,Peach,52,6,FALSE
-TT-ABY-014-PEA-54,embroidered-cuff-abaya-014,Peach,54,6,FALSE
-TT-ABY-014-PEA-56,embroidered-cuff-abaya-014,Peach,56,6,FALSE
-TT-ABY-014-PEA-58,embroidered-cuff-abaya-014,Peach,58,6,FALSE
-TT-ABY-014-LIM-52,embroidered-cuff-abaya-014,Lime,52,6,FALSE
-TT-ABY-014-LIM-54,embroidered-cuff-abaya-014,Lime,54,6,FALSE
-TT-ABY-014-LIM-56,embroidered-cuff-abaya-014,Lime,56,6,FALSE
-TT-ABY-014-LIM-58,embroidered-cuff-abaya-014,Lime,58,6,FALSE
-TT-ABY-014-PLU-52,embroidered-cuff-abaya-014,Plum,52,6,FALSE
-TT-ABY-014-PLU-54,embroidered-cuff-abaya-014,Plum,54,6,FALSE
-TT-ABY-014-PLU-56,embroidered-cuff-abaya-014,Plum,56,6,FALSE
-TT-ABY-014-PLU-58,embroidered-cuff-abaya-014,Plum,58,6,FALSE
-TT-ABY-014-MAR-52,embroidered-cuff-abaya-014,Maroon,52,6,FALSE
-TT-ABY-014-MAR-54,embroidered-cuff-abaya-014,Maroon,54,6,FALSE
-TT-ABY-014-MAR-56,embroidered-cuff-abaya-014,Maroon,56,6,FALSE
-TT-ABY-014-MAR-58,embroidered-cuff-abaya-014,Maroon,58,6,FALSE
-TT-ABY-014-DB-52,embroidered-cuff-abaya-014,Dusty Blue,52,6,FALSE
-TT-ABY-014-DB-54,embroidered-cuff-abaya-014,Dusty Blue,54,6,FALSE
-TT-ABY-014-DB-56,embroidered-cuff-abaya-014,Dusty Blue,56,6,FALSE
-TT-ABY-014-DB-58,embroidered-cuff-abaya-014,Dusty Blue,58,6,FALSE
-TT-ABY-014-WHI-52,embroidered-cuff-abaya-014,White,52,6,FALSE
-TT-ABY-014-WHI-54,embroidered-cuff-abaya-014,White,54,6,FALSE
-TT-ABY-014-WHI-56,embroidered-cuff-abaya-014,White,56,6,FALSE
-TT-ABY-014-WHI-58,embroidered-cuff-abaya-014,White,58,6,FALSE
-TT-ABY-014-RUS-52,embroidered-cuff-abaya-014,Rust,52,6,FALSE
-TT-ABY-014-RUS-54,embroidered-cuff-abaya-014,Rust,54,6,FALSE
-TT-ABY-014-RUS-56,embroidered-cuff-abaya-014,Rust,56,6,FALSE
-TT-ABY-014-RUS-58,embroidered-cuff-abaya-014,Rust,58,6,FALSE
-TT-ABY-014-MIN-52,embroidered-cuff-abaya-014,Mint,52,6,FALSE
-TT-ABY-014-MIN-54,embroidered-cuff-abaya-014,Mint,54,6,FALSE
-TT-ABY-014-MIN-56,embroidered-cuff-abaya-014,Mint,56,6,FALSE
-TT-ABY-014-MIN-58,embroidered-cuff-abaya-014,Mint,58,6,FALSE
-TT-ABY-014-DP-52,embroidered-cuff-abaya-014,Dusty Pink,52,6,FALSE
-TT-ABY-014-DP-54,embroidered-cuff-abaya-014,Dusty Pink,54,6,FALSE
-TT-ABY-014-DP-56,embroidered-cuff-abaya-014,Dusty Pink,56,6,FALSE
-TT-ABY-014-DP-58,embroidered-cuff-abaya-014,Dusty Pink,58,6,FALSE
-TT-ABY-015-CHA-52,embellished-butterfly-abaya-015,Charcoal,52,6,FALSE
-TT-ABY-015-CHA-54,embellished-butterfly-abaya-015,Charcoal,54,6,FALSE
-TT-ABY-015-CHA-56,embellished-butterfly-abaya-015,Charcoal,56,6,FALSE
-TT-ABY-015-CHA-58,embellished-butterfly-abaya-015,Charcoal,58,6,FALSE
-TT-ABY-015-PLU-52,embellished-butterfly-abaya-015,Plum,52,6,FALSE
-TT-ABY-015-PLU-54,embellished-butterfly-abaya-015,Plum,54,6,FALSE
-TT-ABY-015-PLU-56,embellished-butterfly-abaya-015,Plum,56,6,FALSE
-TT-ABY-015-PLU-58,embellished-butterfly-abaya-015,Plum,58,6,FALSE
-TT-ABY-015-SAN-52,embellished-butterfly-abaya-015,Sand,52,6,FALSE
-TT-ABY-015-SAN-54,embellished-butterfly-abaya-015,Sand,54,6,FALSE
-TT-ABY-015-SAN-56,embellished-butterfly-abaya-015,Sand,56,6,FALSE
-TT-ABY-015-SAN-58,embellished-butterfly-abaya-015,Sand,58,6,FALSE
-TT-ABY-015-SIL-52,embellished-butterfly-abaya-015,Silver,52,6,FALSE
-TT-ABY-015-SIL-54,embellished-butterfly-abaya-015,Silver,54,6,FALSE
-TT-ABY-015-SIL-56,embellished-butterfly-abaya-015,Silver,56,6,FALSE
-TT-ABY-015-SIL-58,embellished-butterfly-abaya-015,Silver,58,6,FALSE
-TT-ABY-015-BLA-52,embellished-butterfly-abaya-015,Black,52,6,FALSE
-TT-ABY-015-BLA-54,embellished-butterfly-abaya-015,Black,54,6,FALSE
-TT-ABY-015-BLA-56,embellished-butterfly-abaya-015,Black,56,6,FALSE
-TT-ABY-015-BLA-58,embellished-butterfly-abaya-015,Black,58,6,FALSE
-TT-ABY-015-CHO-52,embellished-butterfly-abaya-015,Chocolate,52,6,FALSE
-TT-ABY-015-CHO-54,embellished-butterfly-abaya-015,Chocolate,54,6,FALSE
-TT-ABY-015-CHO-56,embellished-butterfly-abaya-015,Chocolate,56,6,FALSE
-TT-ABY-015-CHO-58,embellished-butterfly-abaya-015,Chocolate,58,6,FALSE
-TT-ABY-015-EME-52,embellished-butterfly-abaya-015,Emerald,52,6,FALSE
-TT-ABY-015-EME-54,embellished-butterfly-abaya-015,Emerald,54,6,FALSE
-TT-ABY-015-EME-56,embellished-butterfly-abaya-015,Emerald,56,6,FALSE
-TT-ABY-015-EME-58,embellished-butterfly-abaya-015,Emerald,58,6,FALSE
-TT-ABY-015-SLA-52,embellished-butterfly-abaya-015,Slate,52,6,FALSE
-TT-ABY-015-SLA-54,embellished-butterfly-abaya-015,Slate,54,6,FALSE
-TT-ABY-015-SLA-56,embellished-butterfly-abaya-015,Slate,56,6,FALSE
-TT-ABY-015-SLA-58,embellished-butterfly-abaya-015,Slate,58,6,FALSE
-TT-ABY-016-SLA-52,niqab-set-abaya-016,Slate,52,6,FALSE
-TT-ABY-016-SLA-54,niqab-set-abaya-016,Slate,54,6,FALSE
-TT-ABY-016-SLA-56,niqab-set-abaya-016,Slate,56,6,FALSE
-TT-ABY-016-SLA-58,niqab-set-abaya-016,Slate,58,6,FALSE
-TT-ABY-016-BLA-52,niqab-set-abaya-016,Black,52,6,FALSE
-TT-ABY-016-BLA-54,niqab-set-abaya-016,Black,54,6,FALSE
-TT-ABY-016-BLA-56,niqab-set-abaya-016,Black,56,6,FALSE
-TT-ABY-016-BLA-58,niqab-set-abaya-016,Black,58,6,FALSE
-TT-ABY-016-CAM-52,niqab-set-abaya-016,Camel,52,6,FALSE
-TT-ABY-016-CAM-54,niqab-set-abaya-016,Camel,54,6,FALSE
-TT-ABY-016-CAM-56,niqab-set-abaya-016,Camel,56,6,FALSE
-TT-ABY-016-CAM-58,niqab-set-abaya-016,Camel,58,6,FALSE
-TT-ABY-016-BLU-52,niqab-set-abaya-016,Blush,52,6,FALSE
-TT-ABY-016-BLU-54,niqab-set-abaya-016,Blush,54,6,FALSE
-TT-ABY-016-BLU-56,niqab-set-abaya-016,Blush,56,6,FALSE
-TT-ABY-016-BLU-58,niqab-set-abaya-016,Blush,58,6,FALSE
-TT-ABY-016-WHI-52,niqab-set-abaya-016,White,52,6,FALSE
-TT-ABY-016-WHI-54,niqab-set-abaya-016,White,54,6,FALSE
-TT-ABY-016-WHI-56,niqab-set-abaya-016,White,56,6,FALSE
-TT-ABY-016-WHI-58,niqab-set-abaya-016,White,58,6,FALSE
-TT-ABY-016-DP-52,niqab-set-abaya-016,Dusty Pink,52,6,FALSE
-TT-ABY-016-DP-54,niqab-set-abaya-016,Dusty Pink,54,6,FALSE
-TT-ABY-016-DP-56,niqab-set-abaya-016,Dusty Pink,56,6,FALSE
-TT-ABY-016-DP-58,niqab-set-abaya-016,Dusty Pink,58,6,FALSE
-TT-ABY-016-AUB-52,niqab-set-abaya-016,Aubergine,52,6,FALSE
-TT-ABY-016-AUB-54,niqab-set-abaya-016,Aubergine,54,6,FALSE
-TT-ABY-016-AUB-56,niqab-set-abaya-016,Aubergine,56,6,FALSE
-TT-ABY-016-AUB-58,niqab-set-abaya-016,Aubergine,58,6,FALSE
-TT-ABY-017-BEI-52,everyday-abaya-017,Beige,52,6,FALSE
-TT-ABY-017-BEI-54,everyday-abaya-017,Beige,54,6,FALSE
-TT-ABY-017-BEI-56,everyday-abaya-017,Beige,56,6,FALSE
-TT-ABY-017-BEI-58,everyday-abaya-017,Beige,58,6,FALSE
-TT-ABY-017-SAG-52,everyday-abaya-017,Sage,52,6,FALSE
-TT-ABY-017-SAG-54,everyday-abaya-017,Sage,54,6,FALSE
-TT-ABY-017-SAG-56,everyday-abaya-017,Sage,56,6,FALSE
-TT-ABY-017-SAG-58,everyday-abaya-017,Sage,58,6,FALSE
-TT-ABY-017-DB-52,everyday-abaya-017,Dusty Blue,52,6,FALSE
-TT-ABY-017-DB-54,everyday-abaya-017,Dusty Blue,54,6,FALSE
-TT-ABY-017-DB-56,everyday-abaya-017,Dusty Blue,56,6,FALSE
-TT-ABY-017-DB-58,everyday-abaya-017,Dusty Blue,58,6,FALSE
-TT-ABY-017-MAR-52,everyday-abaya-017,Maroon,52,6,FALSE
-TT-ABY-017-MAR-54,everyday-abaya-017,Maroon,54,6,FALSE
-TT-ABY-017-MAR-56,everyday-abaya-017,Maroon,56,6,FALSE
-TT-ABY-017-MAR-58,everyday-abaya-017,Maroon,58,6,FALSE
-TT-ABY-017-MIN-52,everyday-abaya-017,Mint,52,6,FALSE
-TT-ABY-017-MIN-54,everyday-abaya-017,Mint,54,6,FALSE
-TT-ABY-017-MIN-56,everyday-abaya-017,Mint,56,6,FALSE
-TT-ABY-017-MIN-58,everyday-abaya-017,Mint,58,6,FALSE
-TT-ABY-017-MOS-52,everyday-abaya-017,Moss,52,6,FALSE
-TT-ABY-017-MOS-54,everyday-abaya-017,Moss,54,6,FALSE
-TT-ABY-017-MOS-56,everyday-abaya-017,Moss,56,6,FALSE
-TT-ABY-017-MOS-58,everyday-abaya-017,Moss,58,6,FALSE
-TT-ABY-018-BLA-52,flared-cuff-abaya-018,Black,52,6,FALSE
-TT-ABY-018-BLA-54,flared-cuff-abaya-018,Black,54,6,FALSE
-TT-ABY-018-BLA-56,flared-cuff-abaya-018,Black,56,6,FALSE
-TT-ABY-018-BLA-58,flared-cuff-abaya-018,Black,58,6,FALSE
-TT-ABY-018-TEA-52,flared-cuff-abaya-018,Teal,52,6,FALSE
-TT-ABY-018-TEA-54,flared-cuff-abaya-018,Teal,54,6,FALSE
-TT-ABY-018-TEA-56,flared-cuff-abaya-018,Teal,56,6,FALSE
-TT-ABY-018-TEA-58,flared-cuff-abaya-018,Teal,58,6,FALSE
-TT-ABY-018-PLU-52,flared-cuff-abaya-018,Plum,52,6,FALSE
-TT-ABY-018-PLU-54,flared-cuff-abaya-018,Plum,54,6,FALSE
-TT-ABY-018-PLU-56,flared-cuff-abaya-018,Plum,56,6,FALSE
-TT-ABY-018-PLU-58,flared-cuff-abaya-018,Plum,58,6,FALSE
-TT-ABY-018-FOR-52,flared-cuff-abaya-018,Forest,52,6,FALSE
-TT-ABY-018-FOR-54,flared-cuff-abaya-018,Forest,54,6,FALSE
-TT-ABY-018-FOR-56,flared-cuff-abaya-018,Forest,56,6,FALSE
-TT-ABY-018-FOR-58,flared-cuff-abaya-018,Forest,58,6,FALSE
-TT-ABY-018-NAV-52,flared-cuff-abaya-018,Navy,52,6,FALSE
-TT-ABY-018-NAV-54,flared-cuff-abaya-018,Navy,54,6,FALSE
-TT-ABY-018-NAV-56,flared-cuff-abaya-018,Navy,56,6,FALSE
-TT-ABY-018-NAV-58,flared-cuff-abaya-018,Navy,58,6,FALSE
-TT-ABY-018-AUB-52,flared-cuff-abaya-018,Aubergine,52,6,FALSE
-TT-ABY-018-AUB-54,flared-cuff-abaya-018,Aubergine,54,6,FALSE
-TT-ABY-018-AUB-56,flared-cuff-abaya-018,Aubergine,56,6,FALSE
-TT-ABY-018-AUB-58,flared-cuff-abaya-018,Aubergine,58,6,FALSE
-TT-ABY-019-SAG-52,floral-embroidered-abaya-019,Sage,52,6,FALSE
-TT-ABY-019-SAG-54,floral-embroidered-abaya-019,Sage,54,6,FALSE
-TT-ABY-019-SAG-56,floral-embroidered-abaya-019,Sage,56,6,FALSE
-TT-ABY-019-SAG-58,floral-embroidered-abaya-019,Sage,58,6,FALSE
-TT-ABY-019-MIN-52,floral-embroidered-abaya-019,Mint,52,6,FALSE
-TT-ABY-019-MIN-54,floral-embroidered-abaya-019,Mint,54,6,FALSE
-TT-ABY-019-MIN-56,floral-embroidered-abaya-019,Mint,56,6,FALSE
-TT-ABY-019-MIN-58,floral-embroidered-abaya-019,Mint,58,6,FALSE
-TT-ABY-019-DB-52,floral-embroidered-abaya-019,Dusty Blue,52,6,FALSE
-TT-ABY-019-DB-54,floral-embroidered-abaya-019,Dusty Blue,54,6,FALSE
-TT-ABY-019-DB-56,floral-embroidered-abaya-019,Dusty Blue,56,6,FALSE
-TT-ABY-019-DB-58,floral-embroidered-abaya-019,Dusty Blue,58,6,FALSE
-TT-ABY-019-MAU-52,floral-embroidered-abaya-019,Mauve,52,6,FALSE
-TT-ABY-019-MAU-54,floral-embroidered-abaya-019,Mauve,54,6,FALSE
-TT-ABY-019-MAU-56,floral-embroidered-abaya-019,Mauve,56,6,FALSE
-TT-ABY-019-MAU-58,floral-embroidered-abaya-019,Mauve,58,6,FALSE
-TT-ABY-019-PLU-52,floral-embroidered-abaya-019,Plum,52,6,FALSE
-TT-ABY-019-PLU-54,floral-embroidered-abaya-019,Plum,54,6,FALSE
-TT-ABY-019-PLU-56,floral-embroidered-abaya-019,Plum,56,6,FALSE
-TT-ABY-019-PLU-58,floral-embroidered-abaya-019,Plum,58,6,FALSE
-TT-ABY-019-MAR-52,floral-embroidered-abaya-019,Maroon,52,6,FALSE
-TT-ABY-019-MAR-54,floral-embroidered-abaya-019,Maroon,54,6,FALSE
-TT-ABY-019-MAR-56,floral-embroidered-abaya-019,Maroon,56,6,FALSE
-TT-ABY-019-MAR-58,floral-embroidered-abaya-019,Maroon,58,6,FALSE
-TT-ABY-019-PEA-52,floral-embroidered-abaya-019,Peach,52,6,FALSE
-TT-ABY-019-PEA-54,floral-embroidered-abaya-019,Peach,54,6,FALSE
-TT-ABY-019-PEA-56,floral-embroidered-abaya-019,Peach,56,6,FALSE
-TT-ABY-019-PEA-58,floral-embroidered-abaya-019,Peach,58,6,FALSE
-TT-ABY-020-MAR-52,niqab-cape-abaya-020,Maroon,52,6,FALSE
-TT-ABY-020-MAR-54,niqab-cape-abaya-020,Maroon,54,6,FALSE
-TT-ABY-020-MAR-56,niqab-cape-abaya-020,Maroon,56,6,FALSE
-TT-ABY-020-MAR-58,niqab-cape-abaya-020,Maroon,58,6,FALSE
-TT-ABY-020-NAV-52,niqab-cape-abaya-020,Navy,52,6,FALSE
-TT-ABY-020-NAV-54,niqab-cape-abaya-020,Navy,54,6,FALSE
-TT-ABY-020-NAV-56,niqab-cape-abaya-020,Navy,56,6,FALSE
-TT-ABY-020-NAV-58,niqab-cape-abaya-020,Navy,58,6,FALSE
-TT-ABY-020-CHO-52,niqab-cape-abaya-020,Chocolate,52,6,FALSE
-TT-ABY-020-CHO-54,niqab-cape-abaya-020,Chocolate,54,6,FALSE
-TT-ABY-020-CHO-56,niqab-cape-abaya-020,Chocolate,56,6,FALSE
-TT-ABY-020-CHO-58,niqab-cape-abaya-020,Chocolate,58,6,FALSE
-TT-ABY-020-GRE-52,niqab-cape-abaya-020,Grey,52,6,FALSE
-TT-ABY-020-GRE-54,niqab-cape-abaya-020,Grey,54,6,FALSE
-TT-ABY-020-GRE-56,niqab-cape-abaya-020,Grey,56,6,FALSE
-TT-ABY-020-GRE-58,niqab-cape-abaya-020,Grey,58,6,FALSE
-TT-ABY-020-PLU-52,niqab-cape-abaya-020,Plum,52,6,FALSE
-TT-ABY-020-PLU-54,niqab-cape-abaya-020,Plum,54,6,FALSE
-TT-ABY-020-PLU-56,niqab-cape-abaya-020,Plum,56,6,FALSE
-TT-ABY-020-PLU-58,niqab-cape-abaya-020,Plum,58,6,FALSE
-TT-ABY-020-FOR-52,niqab-cape-abaya-020,Forest,52,6,FALSE
-TT-ABY-020-FOR-54,niqab-cape-abaya-020,Forest,54,6,FALSE
-TT-ABY-020-FOR-56,niqab-cape-abaya-020,Forest,56,6,FALSE
-TT-ABY-020-FOR-58,niqab-cape-abaya-020,Forest,58,6,FALSE
-TT-ABY-020-RB-52,niqab-cape-abaya-020,Royal Blue,52,6,FALSE
-TT-ABY-020-RB-54,niqab-cape-abaya-020,Royal Blue,54,6,FALSE
-TT-ABY-020-RB-56,niqab-cape-abaya-020,Royal Blue,56,6,FALSE
-TT-ABY-020-RB-58,niqab-cape-abaya-020,Royal Blue,58,6,FALSE
-TT-ABY-020-WHI-52,niqab-cape-abaya-020,White,52,6,FALSE
-TT-ABY-020-WHI-54,niqab-cape-abaya-020,White,54,6,FALSE
-TT-ABY-020-WHI-56,niqab-cape-abaya-020,White,56,6,FALSE
-TT-ABY-020-WHI-58,niqab-cape-abaya-020,White,58,6,FALSE
-TT-ABY-020-SAN-52,niqab-cape-abaya-020,Sand,52,6,FALSE
-TT-ABY-020-SAN-54,niqab-cape-abaya-020,Sand,54,6,FALSE
-TT-ABY-020-SAN-56,niqab-cape-abaya-020,Sand,56,6,FALSE
-TT-ABY-020-SAN-58,niqab-cape-abaya-020,Sand,58,6,FALSE
-TT-ABY-020-EME-52,niqab-cape-abaya-020,Emerald,52,6,FALSE
-TT-ABY-020-EME-54,niqab-cape-abaya-020,Emerald,54,6,FALSE
-TT-ABY-020-EME-56,niqab-cape-abaya-020,Emerald,56,6,FALSE
-TT-ABY-020-EME-58,niqab-cape-abaya-020,Emerald,58,6,FALSE
-TT-ABY-020-TUR-52,niqab-cape-abaya-020,Turquoise,52,6,FALSE
-TT-ABY-020-TUR-54,niqab-cape-abaya-020,Turquoise,54,6,FALSE
-TT-ABY-020-TUR-56,niqab-cape-abaya-020,Turquoise,56,6,FALSE
-TT-ABY-020-TUR-58,niqab-cape-abaya-020,Turquoise,58,6,FALSE
-TT-ABY-021-BLA-52,hooded-abaya-021,Black,52,6,FALSE
-TT-ABY-021-BLA-54,hooded-abaya-021,Black,54,6,FALSE
-TT-ABY-021-BLA-56,hooded-abaya-021,Black,56,6,FALSE
-TT-ABY-021-BLA-58,hooded-abaya-021,Black,58,6,FALSE
-TT-ABY-021-SB-52,hooded-abaya-021,Sky Blue,52,6,FALSE
-TT-ABY-021-SB-54,hooded-abaya-021,Sky Blue,54,6,FALSE
-TT-ABY-021-SB-56,hooded-abaya-021,Sky Blue,56,6,FALSE
-TT-ABY-021-SB-58,hooded-abaya-021,Sky Blue,58,6,FALSE
-TT-ABY-021-LIL-52,hooded-abaya-021,Lilac,52,6,FALSE
-TT-ABY-021-LIL-54,hooded-abaya-021,Lilac,54,6,FALSE
-TT-ABY-021-LIL-56,hooded-abaya-021,Lilac,56,6,FALSE
-TT-ABY-021-LIL-58,hooded-abaya-021,Lilac,58,6,FALSE
-TT-ABY-021-DP-52,hooded-abaya-021,Dusty Pink,52,6,FALSE
-TT-ABY-021-DP-54,hooded-abaya-021,Dusty Pink,54,6,FALSE
-TT-ABY-021-DP-56,hooded-abaya-021,Dusty Pink,56,6,FALSE
-TT-ABY-021-DP-58,hooded-abaya-021,Dusty Pink,58,6,FALSE
-TT-ABY-021-BUR-52,hooded-abaya-021,Burgundy,52,6,FALSE
-TT-ABY-021-BUR-54,hooded-abaya-021,Burgundy,54,6,FALSE
-TT-ABY-021-BUR-56,hooded-abaya-021,Burgundy,56,6,FALSE
-TT-ABY-021-BUR-58,hooded-abaya-021,Burgundy,58,6,FALSE
-TT-ABY-021-NAV-52,hooded-abaya-021,Navy,52,6,FALSE
-TT-ABY-021-NAV-54,hooded-abaya-021,Navy,54,6,FALSE
-TT-ABY-021-NAV-56,hooded-abaya-021,Navy,56,6,FALSE
-TT-ABY-021-NAV-58,hooded-abaya-021,Navy,58,6,FALSE
-TT-ABY-021-MIN-52,hooded-abaya-021,Mint,52,6,FALSE
-TT-ABY-021-MIN-54,hooded-abaya-021,Mint,54,6,FALSE
-TT-ABY-021-MIN-56,hooded-abaya-021,Mint,56,6,FALSE
-TT-ABY-021-MIN-58,hooded-abaya-021,Mint,58,6,FALSE
-TT-ABY-021-AUB-52,hooded-abaya-021,Aubergine,52,6,FALSE
-TT-ABY-021-AUB-54,hooded-abaya-021,Aubergine,54,6,FALSE
-TT-ABY-021-AUB-56,hooded-abaya-021,Aubergine,56,6,FALSE
-TT-ABY-021-AUB-58,hooded-abaya-021,Aubergine,58,6,FALSE
-TT-ABY-022-RUS-52,contrast-cuff-abaya-022,Rust,52,6,FALSE
-TT-ABY-022-RUS-54,contrast-cuff-abaya-022,Rust,54,6,FALSE
-TT-ABY-022-RUS-56,contrast-cuff-abaya-022,Rust,56,6,FALSE
-TT-ABY-022-RUS-58,contrast-cuff-abaya-022,Rust,58,6,FALSE
-TT-ABY-022-CAM-52,contrast-cuff-abaya-022,Camel,52,6,FALSE
-TT-ABY-022-CAM-54,contrast-cuff-abaya-022,Camel,54,6,FALSE
-TT-ABY-022-CAM-56,contrast-cuff-abaya-022,Camel,56,6,FALSE
-TT-ABY-022-CAM-58,contrast-cuff-abaya-022,Camel,58,6,FALSE
-TT-ABY-022-EME-52,contrast-cuff-abaya-022,Emerald,52,6,FALSE
-TT-ABY-022-EME-54,contrast-cuff-abaya-022,Emerald,54,6,FALSE
-TT-ABY-022-EME-56,contrast-cuff-abaya-022,Emerald,56,6,FALSE
-TT-ABY-022-EME-58,contrast-cuff-abaya-022,Emerald,58,6,FALSE
-TT-ABY-022-OLI-52,contrast-cuff-abaya-022,Olive,52,6,FALSE
-TT-ABY-022-OLI-54,contrast-cuff-abaya-022,Olive,54,6,FALSE
-TT-ABY-022-OLI-56,contrast-cuff-abaya-022,Olive,56,6,FALSE
-TT-ABY-022-OLI-58,contrast-cuff-abaya-022,Olive,58,6,FALSE
-TT-ABY-022-IVO-52,contrast-cuff-abaya-022,Ivory,52,6,FALSE
-TT-ABY-022-IVO-54,contrast-cuff-abaya-022,Ivory,54,6,FALSE
-TT-ABY-022-IVO-56,contrast-cuff-abaya-022,Ivory,56,6,FALSE
-TT-ABY-022-IVO-58,contrast-cuff-abaya-022,Ivory,58,6,FALSE
-TT-ABY-022-BUR-52,contrast-cuff-abaya-022,Burgundy,52,6,FALSE
-TT-ABY-022-BUR-54,contrast-cuff-abaya-022,Burgundy,54,6,FALSE
-TT-ABY-022-BUR-56,contrast-cuff-abaya-022,Burgundy,56,6,FALSE
-TT-ABY-022-BUR-58,contrast-cuff-abaya-022,Burgundy,58,6,FALSE
-TT-ABY-022-MOS-52,contrast-cuff-abaya-022,Moss,52,6,FALSE
-TT-ABY-022-MOS-54,contrast-cuff-abaya-022,Moss,54,6,FALSE
-TT-ABY-022-MOS-56,contrast-cuff-abaya-022,Moss,56,6,FALSE
-TT-ABY-022-MOS-58,contrast-cuff-abaya-022,Moss,58,6,FALSE
-TT-ABY-022-BLA-52,contrast-cuff-abaya-022,Black,52,6,FALSE
-TT-ABY-022-BLA-54,contrast-cuff-abaya-022,Black,54,6,FALSE
-TT-ABY-022-BLA-56,contrast-cuff-abaya-022,Black,56,6,FALSE
-TT-ABY-022-BLA-58,contrast-cuff-abaya-022,Black,58,6,FALSE
-TT-ABY-022-PLU-52,contrast-cuff-abaya-022,Plum,52,6,FALSE
-TT-ABY-022-PLU-54,contrast-cuff-abaya-022,Plum,54,6,FALSE
-TT-ABY-022-PLU-56,contrast-cuff-abaya-022,Plum,56,6,FALSE
-TT-ABY-022-PLU-58,contrast-cuff-abaya-022,Plum,58,6,FALSE
-TT-ABY-023-PLU-52,embroidered-cuff-abaya-023,Plum,52,6,FALSE
-TT-ABY-023-PLU-54,embroidered-cuff-abaya-023,Plum,54,6,FALSE
-TT-ABY-023-PLU-56,embroidered-cuff-abaya-023,Plum,56,6,FALSE
-TT-ABY-023-PLU-58,embroidered-cuff-abaya-023,Plum,58,6,FALSE
-TT-ABY-023-BLU-52,embroidered-cuff-abaya-023,Blush,52,6,FALSE
-TT-ABY-023-BLU-54,embroidered-cuff-abaya-023,Blush,54,6,FALSE
-TT-ABY-023-BLU-56,embroidered-cuff-abaya-023,Blush,56,6,FALSE
-TT-ABY-023-BLU-58,embroidered-cuff-abaya-023,Blush,58,6,FALSE
-TT-ABY-023-PB-52,embroidered-cuff-abaya-023,Powder Blue,52,6,FALSE
-TT-ABY-023-PB-54,embroidered-cuff-abaya-023,Powder Blue,54,6,FALSE
-TT-ABY-023-PB-56,embroidered-cuff-abaya-023,Powder Blue,56,6,FALSE
-TT-ABY-023-PB-58,embroidered-cuff-abaya-023,Powder Blue,58,6,FALSE
-TT-ABY-023-MAU-52,embroidered-cuff-abaya-023,Mauve,52,6,FALSE
-TT-ABY-023-MAU-54,embroidered-cuff-abaya-023,Mauve,54,6,FALSE
-TT-ABY-023-MAU-56,embroidered-cuff-abaya-023,Mauve,56,6,FALSE
-TT-ABY-023-MAU-58,embroidered-cuff-abaya-023,Mauve,58,6,FALSE
-TT-ABY-023-ROS-52,embroidered-cuff-abaya-023,Rose,52,6,FALSE
-TT-ABY-023-ROS-54,embroidered-cuff-abaya-023,Rose,54,6,FALSE
-TT-ABY-023-ROS-56,embroidered-cuff-abaya-023,Rose,56,6,FALSE
-TT-ABY-023-ROS-58,embroidered-cuff-abaya-023,Rose,58,6,FALSE
-TT-ABY-023-DB-52,embroidered-cuff-abaya-023,Dusty Blue,52,6,FALSE
-TT-ABY-023-DB-54,embroidered-cuff-abaya-023,Dusty Blue,54,6,FALSE
-TT-ABY-023-DB-56,embroidered-cuff-abaya-023,Dusty Blue,56,6,FALSE
-TT-ABY-023-DB-58,embroidered-cuff-abaya-023,Dusty Blue,58,6,FALSE
-TT-ABY-023-AUB-52,embroidered-cuff-abaya-023,Aubergine,52,6,FALSE
-TT-ABY-023-AUB-54,embroidered-cuff-abaya-023,Aubergine,54,6,FALSE
-TT-ABY-023-AUB-56,embroidered-cuff-abaya-023,Aubergine,56,6,FALSE
-TT-ABY-023-AUB-58,embroidered-cuff-abaya-023,Aubergine,58,6,FALSE
-TT-ABY-023-SAN-52,embroidered-cuff-abaya-023,Sand,52,6,FALSE
-TT-ABY-023-SAN-54,embroidered-cuff-abaya-023,Sand,54,6,FALSE
-TT-ABY-023-SAN-56,embroidered-cuff-abaya-023,Sand,56,6,FALSE
-TT-ABY-023-SAN-58,embroidered-cuff-abaya-023,Sand,58,6,FALSE
-TT-ABY-023-MAR-52,embroidered-cuff-abaya-023,Maroon,52,6,FALSE
-TT-ABY-023-MAR-54,embroidered-cuff-abaya-023,Maroon,54,6,FALSE
-TT-ABY-023-MAR-56,embroidered-cuff-abaya-023,Maroon,56,6,FALSE
-TT-ABY-023-MAR-58,embroidered-cuff-abaya-023,Maroon,58,6,FALSE
-TT-ABY-023-BLA-52,embroidered-cuff-abaya-023,Black,52,6,FALSE
-TT-ABY-023-BLA-54,embroidered-cuff-abaya-023,Black,54,6,FALSE
-TT-ABY-023-BLA-56,embroidered-cuff-abaya-023,Black,56,6,FALSE
-TT-ABY-023-BLA-58,embroidered-cuff-abaya-023,Black,58,6,FALSE
-TT-ABY-024-SLA-52,butterfly-abaya-024,Slate,52,6,FALSE
-TT-ABY-024-SLA-54,butterfly-abaya-024,Slate,54,6,FALSE
-TT-ABY-024-SLA-56,butterfly-abaya-024,Slate,56,6,FALSE
-TT-ABY-024-SLA-58,butterfly-abaya-024,Slate,58,6,FALSE
-TT-ABY-024-BLA-52,butterfly-abaya-024,Black,52,6,FALSE
-TT-ABY-024-BLA-54,butterfly-abaya-024,Black,54,6,FALSE
-TT-ABY-024-BLA-56,butterfly-abaya-024,Black,56,6,FALSE
-TT-ABY-024-BLA-58,butterfly-abaya-024,Black,58,6,FALSE
-TT-ABY-024-SAN-52,butterfly-abaya-024,Sand,52,6,FALSE
-TT-ABY-024-SAN-54,butterfly-abaya-024,Sand,54,6,FALSE
-TT-ABY-024-SAN-56,butterfly-abaya-024,Sand,56,6,FALSE
-TT-ABY-024-SAN-58,butterfly-abaya-024,Sand,58,6,FALSE
-TT-ABY-024-CHO-52,butterfly-abaya-024,Chocolate,52,6,FALSE
-TT-ABY-024-CHO-54,butterfly-abaya-024,Chocolate,54,6,FALSE
-TT-ABY-024-CHO-56,butterfly-abaya-024,Chocolate,56,6,FALSE
-TT-ABY-024-CHO-58,butterfly-abaya-024,Chocolate,58,6,FALSE
-TT-ABY-024-AUB-52,butterfly-abaya-024,Aubergine,52,6,FALSE
-TT-ABY-024-AUB-54,butterfly-abaya-024,Aubergine,54,6,FALSE
-TT-ABY-024-AUB-56,butterfly-abaya-024,Aubergine,56,6,FALSE
-TT-ABY-024-AUB-58,butterfly-abaya-024,Aubergine,58,6,FALSE
-TT-ABY-024-CAM-52,butterfly-abaya-024,Camel,52,6,FALSE
-TT-ABY-024-CAM-54,butterfly-abaya-024,Camel,54,6,FALSE
-TT-ABY-024-CAM-56,butterfly-abaya-024,Camel,56,6,FALSE
-TT-ABY-024-CAM-58,butterfly-abaya-024,Camel,58,6,FALSE
-TT-ABY-024-SAG-52,butterfly-abaya-024,Sage,52,6,FALSE
-TT-ABY-024-SAG-54,butterfly-abaya-024,Sage,54,6,FALSE
-TT-ABY-024-SAG-56,butterfly-abaya-024,Sage,56,6,FALSE
-TT-ABY-024-SAG-58,butterfly-abaya-024,Sage,58,6,FALSE
-TT-ABY-024-SAL-52,butterfly-abaya-024,Salmon,52,6,FALSE
-TT-ABY-024-SAL-54,butterfly-abaya-024,Salmon,54,6,FALSE
-TT-ABY-024-SAL-56,butterfly-abaya-024,Salmon,56,6,FALSE
-TT-ABY-024-SAL-58,butterfly-abaya-024,Salmon,58,6,FALSE
-TT-ABY-024-MAR-52,butterfly-abaya-024,Maroon,52,6,FALSE
-TT-ABY-024-MAR-54,butterfly-abaya-024,Maroon,54,6,FALSE
-TT-ABY-024-MAR-56,butterfly-abaya-024,Maroon,56,6,FALSE
-TT-ABY-024-MAR-58,butterfly-abaya-024,Maroon,58,6,FALSE
-TT-ABY-024-WHI-52,butterfly-abaya-024,White,52,6,FALSE
-TT-ABY-024-WHI-54,butterfly-abaya-024,White,54,6,FALSE
-TT-ABY-024-WHI-56,butterfly-abaya-024,White,56,6,FALSE
-TT-ABY-024-WHI-58,butterfly-abaya-024,White,58,6,FALSE
-TT-ABY-025-MAG-52,embroidered-front-abaya-025,Magenta,52,6,FALSE
-TT-ABY-025-MAG-54,embroidered-front-abaya-025,Magenta,54,6,FALSE
-TT-ABY-025-MAG-56,embroidered-front-abaya-025,Magenta,56,6,FALSE
-TT-ABY-025-MAG-58,embroidered-front-abaya-025,Magenta,58,6,FALSE
-TT-ABY-025-SAN-52,embroidered-front-abaya-025,Sand,52,6,FALSE
-TT-ABY-025-SAN-54,embroidered-front-abaya-025,Sand,54,6,FALSE
-TT-ABY-025-SAN-56,embroidered-front-abaya-025,Sand,56,6,FALSE
-TT-ABY-025-SAN-58,embroidered-front-abaya-025,Sand,58,6,FALSE
-TT-ABY-025-SAG-52,embroidered-front-abaya-025,Sage,52,6,FALSE
-TT-ABY-025-SAG-54,embroidered-front-abaya-025,Sage,54,6,FALSE
-TT-ABY-025-SAG-56,embroidered-front-abaya-025,Sage,56,6,FALSE
-TT-ABY-025-SAG-58,embroidered-front-abaya-025,Sage,58,6,FALSE
-TT-ABY-025-IND-52,embroidered-front-abaya-025,Indigo,52,6,FALSE
-TT-ABY-025-IND-54,embroidered-front-abaya-025,Indigo,54,6,FALSE
-TT-ABY-025-IND-56,embroidered-front-abaya-025,Indigo,56,6,FALSE
-TT-ABY-025-IND-58,embroidered-front-abaya-025,Indigo,58,6,FALSE
-TT-ABY-025-PEA-52,embroidered-front-abaya-025,Peach,52,6,FALSE
-TT-ABY-025-PEA-54,embroidered-front-abaya-025,Peach,54,6,FALSE
-TT-ABY-025-PEA-56,embroidered-front-abaya-025,Peach,56,6,FALSE
-TT-ABY-025-PEA-58,embroidered-front-abaya-025,Peach,58,6,FALSE
-TT-ABY-025-WHI-52,embroidered-front-abaya-025,White,52,6,FALSE
-TT-ABY-025-WHI-54,embroidered-front-abaya-025,White,54,6,FALSE
-TT-ABY-025-WHI-56,embroidered-front-abaya-025,White,56,6,FALSE
-TT-ABY-025-WHI-58,embroidered-front-abaya-025,White,58,6,FALSE
-TT-ABY-025-GRE-52,embroidered-front-abaya-025,Grey,52,6,FALSE
-TT-ABY-025-GRE-54,embroidered-front-abaya-025,Grey,54,6,FALSE
-TT-ABY-025-GRE-56,embroidered-front-abaya-025,Grey,56,6,FALSE
-TT-ABY-025-GRE-58,embroidered-front-abaya-025,Grey,58,6,FALSE
-TT-ABY-025-EME-52,embroidered-front-abaya-025,Emerald,52,6,FALSE
-TT-ABY-025-EME-54,embroidered-front-abaya-025,Emerald,54,6,FALSE
-TT-ABY-025-EME-56,embroidered-front-abaya-025,Emerald,56,6,FALSE
-TT-ABY-025-EME-58,embroidered-front-abaya-025,Emerald,58,6,FALSE
-TT-ABY-025-BEI-52,embroidered-front-abaya-025,Beige,52,6,FALSE
-TT-ABY-025-BEI-54,embroidered-front-abaya-025,Beige,54,6,FALSE
-TT-ABY-025-BEI-56,embroidered-front-abaya-025,Beige,56,6,FALSE
-TT-ABY-025-BEI-58,embroidered-front-abaya-025,Beige,58,6,FALSE
-TT-ABY-025-MIN-52,embroidered-front-abaya-025,Mint,52,6,FALSE
-TT-ABY-025-MIN-54,embroidered-front-abaya-025,Mint,54,6,FALSE
-TT-ABY-025-MIN-56,embroidered-front-abaya-025,Mint,56,6,FALSE
-TT-ABY-025-MIN-58,embroidered-front-abaya-025,Mint,58,6,FALSE
-TT-ABY-025-PB-52,embroidered-front-abaya-025,Powder Blue,52,6,FALSE
-TT-ABY-025-PB-54,embroidered-front-abaya-025,Powder Blue,54,6,FALSE
-TT-ABY-025-PB-56,embroidered-front-abaya-025,Powder Blue,56,6,FALSE
-TT-ABY-025-PB-58,embroidered-front-abaya-025,Powder Blue,58,6,FALSE
-TT-ABY-025-MAR-52,embroidered-front-abaya-025,Maroon,52,6,FALSE
-TT-ABY-025-MAR-54,embroidered-front-abaya-025,Maroon,54,6,FALSE
-TT-ABY-025-MAR-56,embroidered-front-abaya-025,Maroon,56,6,FALSE
-TT-ABY-025-MAR-58,embroidered-front-abaya-025,Maroon,58,6,FALSE
-TT-ABY-026-DP-52,contrast-cuff-abaya-026,Dusty Pink,52,6,FALSE
-TT-ABY-026-DP-54,contrast-cuff-abaya-026,Dusty Pink,54,6,FALSE
-TT-ABY-026-DP-56,contrast-cuff-abaya-026,Dusty Pink,56,6,FALSE
-TT-ABY-026-DP-58,contrast-cuff-abaya-026,Dusty Pink,58,6,FALSE
-TT-ABY-026-MAU-52,contrast-cuff-abaya-026,Mauve,52,6,FALSE
-TT-ABY-026-MAU-54,contrast-cuff-abaya-026,Mauve,54,6,FALSE
-TT-ABY-026-MAU-56,contrast-cuff-abaya-026,Mauve,56,6,FALSE
-TT-ABY-026-MAU-58,contrast-cuff-abaya-026,Mauve,58,6,FALSE
-TT-ABY-026-DB-52,contrast-cuff-abaya-026,Dusty Blue,52,6,FALSE
-TT-ABY-026-DB-54,contrast-cuff-abaya-026,Dusty Blue,54,6,FALSE
-TT-ABY-026-DB-56,contrast-cuff-abaya-026,Dusty Blue,56,6,FALSE
-TT-ABY-026-DB-58,contrast-cuff-abaya-026,Dusty Blue,58,6,FALSE
-TT-ABY-026-MAR-52,contrast-cuff-abaya-026,Maroon,52,6,FALSE
-TT-ABY-026-MAR-54,contrast-cuff-abaya-026,Maroon,54,6,FALSE
-TT-ABY-026-MAR-56,contrast-cuff-abaya-026,Maroon,56,6,FALSE
-TT-ABY-026-MAR-58,contrast-cuff-abaya-026,Maroon,58,6,FALSE
-TT-ABY-026-NAV-52,contrast-cuff-abaya-026,Navy,52,6,FALSE
-TT-ABY-026-NAV-54,contrast-cuff-abaya-026,Navy,54,6,FALSE
-TT-ABY-026-NAV-56,contrast-cuff-abaya-026,Navy,56,6,FALSE
-TT-ABY-026-NAV-58,contrast-cuff-abaya-026,Navy,58,6,FALSE
-TT-ABY-026-BEI-52,contrast-cuff-abaya-026,Beige,52,6,FALSE
-TT-ABY-026-BEI-54,contrast-cuff-abaya-026,Beige,54,6,FALSE
-TT-ABY-026-BEI-56,contrast-cuff-abaya-026,Beige,56,6,FALSE
-TT-ABY-026-BEI-58,contrast-cuff-abaya-026,Beige,58,6,FALSE
-TT-ABY-026-FOR-52,contrast-cuff-abaya-026,Forest,52,6,FALSE
-TT-ABY-026-FOR-54,contrast-cuff-abaya-026,Forest,54,6,FALSE
-TT-ABY-026-FOR-56,contrast-cuff-abaya-026,Forest,56,6,FALSE
-TT-ABY-026-FOR-58,contrast-cuff-abaya-026,Forest,58,6,FALSE
-TT-ABY-026-LIL-52,contrast-cuff-abaya-026,Lilac,52,6,FALSE
-TT-ABY-026-LIL-54,contrast-cuff-abaya-026,Lilac,54,6,FALSE
-TT-ABY-026-LIL-56,contrast-cuff-abaya-026,Lilac,56,6,FALSE
-TT-ABY-026-LIL-58,contrast-cuff-abaya-026,Lilac,58,6,FALSE
-TT-ABY-027-MAU-52,embroidered-cuff-abaya-027,Mauve,52,6,FALSE
-TT-ABY-027-MAU-54,embroidered-cuff-abaya-027,Mauve,54,6,FALSE
-TT-ABY-027-MAU-56,embroidered-cuff-abaya-027,Mauve,56,6,FALSE
-TT-ABY-027-MAU-58,embroidered-cuff-abaya-027,Mauve,58,6,FALSE
-TT-ABY-027-BLU-52,embroidered-cuff-abaya-027,Blush,52,6,FALSE
-TT-ABY-027-BLU-54,embroidered-cuff-abaya-027,Blush,54,6,FALSE
-TT-ABY-027-BLU-56,embroidered-cuff-abaya-027,Blush,56,6,FALSE
-TT-ABY-027-BLU-58,embroidered-cuff-abaya-027,Blush,58,6,FALSE
-TT-ABY-027-IND-52,embroidered-cuff-abaya-027,Indigo,52,6,FALSE
-TT-ABY-027-IND-54,embroidered-cuff-abaya-027,Indigo,54,6,FALSE
-TT-ABY-027-IND-56,embroidered-cuff-abaya-027,Indigo,56,6,FALSE
-TT-ABY-027-IND-58,embroidered-cuff-abaya-027,Indigo,58,6,FALSE
-TT-ABY-027-FOR-52,embroidered-cuff-abaya-027,Forest,52,6,FALSE
-TT-ABY-027-FOR-54,embroidered-cuff-abaya-027,Forest,54,6,FALSE
-TT-ABY-027-FOR-56,embroidered-cuff-abaya-027,Forest,56,6,FALSE
-TT-ABY-027-FOR-58,embroidered-cuff-abaya-027,Forest,58,6,FALSE
-TT-ABY-027-PIS-52,embroidered-cuff-abaya-027,Pistachio,52,6,FALSE
-TT-ABY-027-PIS-54,embroidered-cuff-abaya-027,Pistachio,54,6,FALSE
-TT-ABY-027-PIS-56,embroidered-cuff-abaya-027,Pistachio,56,6,FALSE
-TT-ABY-027-PIS-58,embroidered-cuff-abaya-027,Pistachio,58,6,FALSE
-TT-ABY-028-MAU-52,embroidered-cuff-abaya-028,Mauve,52,6,FALSE
-TT-ABY-028-MAU-54,embroidered-cuff-abaya-028,Mauve,54,6,FALSE
-TT-ABY-028-MAU-56,embroidered-cuff-abaya-028,Mauve,56,6,FALSE
-TT-ABY-028-MAU-58,embroidered-cuff-abaya-028,Mauve,58,6,FALSE
-TT-ABY-028-SB-52,embroidered-cuff-abaya-028,Sky Blue,52,6,FALSE
-TT-ABY-028-SB-54,embroidered-cuff-abaya-028,Sky Blue,54,6,FALSE
-TT-ABY-028-SB-56,embroidered-cuff-abaya-028,Sky Blue,56,6,FALSE
-TT-ABY-028-SB-58,embroidered-cuff-abaya-028,Sky Blue,58,6,FALSE
-TT-ABY-028-SAG-52,embroidered-cuff-abaya-028,Sage,52,6,FALSE
-TT-ABY-028-SAG-54,embroidered-cuff-abaya-028,Sage,54,6,FALSE
-TT-ABY-028-SAG-56,embroidered-cuff-abaya-028,Sage,56,6,FALSE
-TT-ABY-028-SAG-58,embroidered-cuff-abaya-028,Sage,58,6,FALSE
-TT-ABY-028-BLA-52,embroidered-cuff-abaya-028,Black,52,6,FALSE
-TT-ABY-028-BLA-54,embroidered-cuff-abaya-028,Black,54,6,FALSE
-TT-ABY-028-BLA-56,embroidered-cuff-abaya-028,Black,56,6,FALSE
-TT-ABY-028-BLA-58,embroidered-cuff-abaya-028,Black,58,6,FALSE
-TT-ABY-028-RED-52,embroidered-cuff-abaya-028,Red,52,6,FALSE
-TT-ABY-028-RED-54,embroidered-cuff-abaya-028,Red,54,6,FALSE
-TT-ABY-028-RED-56,embroidered-cuff-abaya-028,Red,56,6,FALSE
-TT-ABY-028-RED-58,embroidered-cuff-abaya-028,Red,58,6,FALSE
-TT-ABY-028-MAG-52,embroidered-cuff-abaya-028,Magenta,52,6,FALSE
-TT-ABY-028-MAG-54,embroidered-cuff-abaya-028,Magenta,54,6,FALSE
-TT-ABY-028-MAG-56,embroidered-cuff-abaya-028,Magenta,56,6,FALSE
-TT-ABY-028-MAG-58,embroidered-cuff-abaya-028,Magenta,58,6,FALSE
-TT-ABY-028-BEI-52,embroidered-cuff-abaya-028,Beige,52,6,FALSE
-TT-ABY-028-BEI-54,embroidered-cuff-abaya-028,Beige,54,6,FALSE
-TT-ABY-028-BEI-56,embroidered-cuff-abaya-028,Beige,56,6,FALSE
-TT-ABY-028-BEI-58,embroidered-cuff-abaya-028,Beige,58,6,FALSE
-TT-ABY-028-PLU-52,embroidered-cuff-abaya-028,Plum,52,6,FALSE
-TT-ABY-028-PLU-54,embroidered-cuff-abaya-028,Plum,54,6,FALSE
-TT-ABY-028-PLU-56,embroidered-cuff-abaya-028,Plum,56,6,FALSE
-TT-ABY-028-PLU-58,embroidered-cuff-abaya-028,Plum,58,6,FALSE
-TT-ABY-029-BLA-52,prayer-set-abaya-029,Black,52,6,FALSE
-TT-ABY-029-BLA-54,prayer-set-abaya-029,Black,54,6,FALSE
-TT-ABY-029-BLA-56,prayer-set-abaya-029,Black,56,6,FALSE
-TT-ABY-029-BLA-58,prayer-set-abaya-029,Black,58,6,FALSE
-TT-ABY-029-BRO-52,prayer-set-abaya-029,Brown,52,6,FALSE
-TT-ABY-029-BRO-54,prayer-set-abaya-029,Brown,54,6,FALSE
-TT-ABY-029-BRO-56,prayer-set-abaya-029,Brown,56,6,FALSE
-TT-ABY-029-BRO-58,prayer-set-abaya-029,Brown,58,6,FALSE
-TT-ABY-029-EME-52,prayer-set-abaya-029,Emerald,52,6,FALSE
-TT-ABY-029-EME-54,prayer-set-abaya-029,Emerald,54,6,FALSE
-TT-ABY-029-EME-56,prayer-set-abaya-029,Emerald,56,6,FALSE
-TT-ABY-029-EME-58,prayer-set-abaya-029,Emerald,58,6,FALSE
-TT-ABY-029-BUR-52,prayer-set-abaya-029,Burgundy,52,6,FALSE
-TT-ABY-029-BUR-54,prayer-set-abaya-029,Burgundy,54,6,FALSE
-TT-ABY-029-BUR-56,prayer-set-abaya-029,Burgundy,56,6,FALSE
-TT-ABY-029-BUR-58,prayer-set-abaya-029,Burgundy,58,6,FALSE
-TT-ABY-029-NAV-52,prayer-set-abaya-029,Navy,52,6,FALSE
-TT-ABY-029-NAV-54,prayer-set-abaya-029,Navy,54,6,FALSE
-TT-ABY-029-NAV-56,prayer-set-abaya-029,Navy,56,6,FALSE
-TT-ABY-029-NAV-58,prayer-set-abaya-029,Navy,58,6,FALSE
-TT-ABY-029-TEA-52,prayer-set-abaya-029,Teal,52,6,FALSE
-TT-ABY-029-TEA-54,prayer-set-abaya-029,Teal,54,6,FALSE
-TT-ABY-029-TEA-56,prayer-set-abaya-029,Teal,56,6,FALSE
-TT-ABY-029-TEA-58,prayer-set-abaya-029,Teal,58,6,FALSE
-TT-ABY-030-BEI-52,button-front-abaya-030,Beige,52,6,FALSE
-TT-ABY-030-BEI-54,button-front-abaya-030,Beige,54,6,FALSE
-TT-ABY-030-BEI-56,button-front-abaya-030,Beige,56,6,FALSE
-TT-ABY-030-BEI-58,button-front-abaya-030,Beige,58,6,FALSE
-TT-ABY-030-DP-52,button-front-abaya-030,Dusty Pink,52,6,FALSE
-TT-ABY-030-DP-54,button-front-abaya-030,Dusty Pink,54,6,FALSE
-TT-ABY-030-DP-56,button-front-abaya-030,Dusty Pink,56,6,FALSE
-TT-ABY-030-DP-58,button-front-abaya-030,Dusty Pink,58,6,FALSE
-TT-ABY-030-MAU-52,button-front-abaya-030,Mauve,52,6,FALSE
-TT-ABY-030-MAU-54,button-front-abaya-030,Mauve,54,6,FALSE
-TT-ABY-030-MAU-56,button-front-abaya-030,Mauve,56,6,FALSE
-TT-ABY-030-MAU-58,button-front-abaya-030,Mauve,58,6,FALSE
-TT-ABY-030-MAR-52,button-front-abaya-030,Maroon,52,6,FALSE
-TT-ABY-030-MAR-54,button-front-abaya-030,Maroon,54,6,FALSE
-TT-ABY-030-MAR-56,button-front-abaya-030,Maroon,56,6,FALSE
-TT-ABY-030-MAR-58,button-front-abaya-030,Maroon,58,6,FALSE
-TT-ABY-030-PLU-52,button-front-abaya-030,Plum,52,6,FALSE
-TT-ABY-030-PLU-54,button-front-abaya-030,Plum,54,6,FALSE
-TT-ABY-030-PLU-56,button-front-abaya-030,Plum,56,6,FALSE
-TT-ABY-030-PLU-58,button-front-abaya-030,Plum,58,6,FALSE
-TT-ABY-030-DB-52,button-front-abaya-030,Dusty Blue,52,6,FALSE
-TT-ABY-030-DB-54,button-front-abaya-030,Dusty Blue,54,6,FALSE
-TT-ABY-030-DB-56,button-front-abaya-030,Dusty Blue,56,6,FALSE
-TT-ABY-030-DB-58,button-front-abaya-030,Dusty Blue,58,6,FALSE
-TT-ABY-030-RB-52,button-front-abaya-030,Royal Blue,52,6,FALSE
-TT-ABY-030-RB-54,button-front-abaya-030,Royal Blue,54,6,FALSE
-TT-ABY-030-RB-56,button-front-abaya-030,Royal Blue,56,6,FALSE
-TT-ABY-030-RB-58,button-front-abaya-030,Royal Blue,58,6,FALSE
-TT-ABY-030-BLA-52,button-front-abaya-030,Black,52,6,FALSE
-TT-ABY-030-BLA-54,button-front-abaya-030,Black,54,6,FALSE
-TT-ABY-030-BLA-56,button-front-abaya-030,Black,56,6,FALSE
-TT-ABY-030-BLA-58,button-front-abaya-030,Black,58,6,FALSE
-TT-ABY-031-OLI-52,scarf-abaya-031,Olive,52,6,FALSE
-TT-ABY-031-OLI-54,scarf-abaya-031,Olive,54,6,FALSE
-TT-ABY-031-OLI-56,scarf-abaya-031,Olive,56,6,FALSE
-TT-ABY-031-OLI-58,scarf-abaya-031,Olive,58,6,FALSE
-TT-ABY-031-PUR-52,scarf-abaya-031,Purple,52,6,FALSE
-TT-ABY-031-PUR-54,scarf-abaya-031,Purple,54,6,FALSE
-TT-ABY-031-PUR-56,scarf-abaya-031,Purple,56,6,FALSE
-TT-ABY-031-PUR-58,scarf-abaya-031,Purple,58,6,FALSE
-TT-ABY-031-MUS-52,scarf-abaya-031,Mustard,52,6,FALSE
-TT-ABY-031-MUS-54,scarf-abaya-031,Mustard,54,6,FALSE
-TT-ABY-031-MUS-56,scarf-abaya-031,Mustard,56,6,FALSE
-TT-ABY-031-MUS-58,scarf-abaya-031,Mustard,58,6,FALSE
-TT-ABY-031-CAR-52,scarf-abaya-031,Caramel,52,6,FALSE
-TT-ABY-031-CAR-54,scarf-abaya-031,Caramel,54,6,FALSE
-TT-ABY-031-CAR-56,scarf-abaya-031,Caramel,56,6,FALSE
-TT-ABY-031-CAR-58,scarf-abaya-031,Caramel,58,6,FALSE
-TT-ABY-031-TEA-52,scarf-abaya-031,Teal,52,6,FALSE
-TT-ABY-031-TEA-54,scarf-abaya-031,Teal,54,6,FALSE
-TT-ABY-031-TEA-56,scarf-abaya-031,Teal,56,6,FALSE
-TT-ABY-031-TEA-58,scarf-abaya-031,Teal,58,6,FALSE
-TT-ABY-031-KHA-52,scarf-abaya-031,Khaki,52,6,FALSE
-TT-ABY-031-KHA-54,scarf-abaya-031,Khaki,54,6,FALSE
-TT-ABY-031-KHA-56,scarf-abaya-031,Khaki,56,6,FALSE
-TT-ABY-031-KHA-58,scarf-abaya-031,Khaki,58,6,FALSE
-TT-ABY-031-MAU-52,scarf-abaya-031,Mauve,52,6,FALSE
-TT-ABY-031-MAU-54,scarf-abaya-031,Mauve,54,6,FALSE
-TT-ABY-031-MAU-56,scarf-abaya-031,Mauve,56,6,FALSE
-TT-ABY-031-MAU-58,scarf-abaya-031,Mauve,58,6,FALSE
-TT-ABY-032-MAU-52,embroidered-abaya-032,Mauve,52,6,FALSE
-TT-ABY-032-MAU-54,embroidered-abaya-032,Mauve,54,6,FALSE
-TT-ABY-032-MAU-56,embroidered-abaya-032,Mauve,56,6,FALSE
-TT-ABY-032-MAU-58,embroidered-abaya-032,Mauve,58,6,FALSE
-TT-ABY-032-AUB-52,embroidered-abaya-032,Aubergine,52,6,FALSE
-TT-ABY-032-AUB-54,embroidered-abaya-032,Aubergine,54,6,FALSE
-TT-ABY-032-AUB-56,embroidered-abaya-032,Aubergine,56,6,FALSE
-TT-ABY-032-AUB-58,embroidered-abaya-032,Aubergine,58,6,FALSE
-TT-ABY-032-PEA-52,embroidered-abaya-032,Peach,52,6,FALSE
-TT-ABY-032-PEA-54,embroidered-abaya-032,Peach,54,6,FALSE
-TT-ABY-032-PEA-56,embroidered-abaya-032,Peach,56,6,FALSE
-TT-ABY-032-PEA-58,embroidered-abaya-032,Peach,58,6,FALSE
-TT-ABY-032-BLU-52,embroidered-abaya-032,Blush,52,6,FALSE
-TT-ABY-032-BLU-54,embroidered-abaya-032,Blush,54,6,FALSE
-TT-ABY-032-BLU-56,embroidered-abaya-032,Blush,56,6,FALSE
-TT-ABY-032-BLU-58,embroidered-abaya-032,Blush,58,6,FALSE
-TT-ABY-032-MAG-52,embroidered-abaya-032,Magenta,52,6,FALSE
-TT-ABY-032-MAG-54,embroidered-abaya-032,Magenta,54,6,FALSE
-TT-ABY-032-MAG-56,embroidered-abaya-032,Magenta,56,6,FALSE
-TT-ABY-032-MAG-58,embroidered-abaya-032,Magenta,58,6,FALSE
-TT-ABY-032-MIN-52,embroidered-abaya-032,Mint,52,6,FALSE
-TT-ABY-032-MIN-54,embroidered-abaya-032,Mint,54,6,FALSE
-TT-ABY-032-MIN-56,embroidered-abaya-032,Mint,56,6,FALSE
-TT-ABY-032-MIN-58,embroidered-abaya-032,Mint,58,6,FALSE
-TT-ABY-032-BLA-52,embroidered-abaya-032,Black,52,6,FALSE
-TT-ABY-032-BLA-54,embroidered-abaya-032,Black,54,6,FALSE
-TT-ABY-032-BLA-56,embroidered-abaya-032,Black,56,6,FALSE
-TT-ABY-032-BLA-58,embroidered-abaya-032,Black,58,6,FALSE
-TT-ABY-033-GOL-52,ombre-abaya-033,Gold,52,6,FALSE
-TT-ABY-033-GOL-54,ombre-abaya-033,Gold,54,6,FALSE
-TT-ABY-033-GOL-56,ombre-abaya-033,Gold,56,6,FALSE
-TT-ABY-033-GOL-58,ombre-abaya-033,Gold,58,6,FALSE
-TT-ABY-033-SLA-52,ombre-abaya-033,Slate,52,6,FALSE
-TT-ABY-033-SLA-54,ombre-abaya-033,Slate,54,6,FALSE
-TT-ABY-033-SLA-56,ombre-abaya-033,Slate,56,6,FALSE
-TT-ABY-033-SLA-58,ombre-abaya-033,Slate,58,6,FALSE
-TT-ABY-033-PB-52,ombre-abaya-033,Powder Blue,52,6,FALSE
-TT-ABY-033-PB-54,ombre-abaya-033,Powder Blue,54,6,FALSE
-TT-ABY-033-PB-56,ombre-abaya-033,Powder Blue,56,6,FALSE
-TT-ABY-033-PB-58,ombre-abaya-033,Powder Blue,58,6,FALSE
-TT-ABY-033-DB-52,ombre-abaya-033,Dusty Blue,52,6,FALSE
-TT-ABY-033-DB-54,ombre-abaya-033,Dusty Blue,54,6,FALSE
-TT-ABY-033-DB-56,ombre-abaya-033,Dusty Blue,56,6,FALSE
-TT-ABY-033-DB-58,ombre-abaya-033,Dusty Blue,58,6,FALSE
-TT-ABY-033-SAG-52,ombre-abaya-033,Sage,52,6,FALSE
-TT-ABY-033-SAG-54,ombre-abaya-033,Sage,54,6,FALSE
-TT-ABY-033-SAG-56,ombre-abaya-033,Sage,56,6,FALSE
-TT-ABY-033-SAG-58,ombre-abaya-033,Sage,58,6,FALSE
-TT-ABY-033-BLA-52,ombre-abaya-033,Black,52,6,FALSE
-TT-ABY-033-BLA-54,ombre-abaya-033,Black,54,6,FALSE
-TT-ABY-033-BLA-56,ombre-abaya-033,Black,56,6,FALSE
-TT-ABY-033-BLA-58,ombre-abaya-033,Black,58,6,FALSE
-TT-ABY-033-COP-52,ombre-abaya-033,Copper,52,6,FALSE
-TT-ABY-033-COP-54,ombre-abaya-033,Copper,54,6,FALSE
-TT-ABY-033-COP-56,ombre-abaya-033,Copper,56,6,FALSE
-TT-ABY-033-COP-58,ombre-abaya-033,Copper,58,6,FALSE
-TT-ABY-033-SAN-52,ombre-abaya-033,Sand,52,6,FALSE
-TT-ABY-033-SAN-54,ombre-abaya-033,Sand,54,6,FALSE
-TT-ABY-033-SAN-56,ombre-abaya-033,Sand,56,6,FALSE
-TT-ABY-033-SAN-58,ombre-abaya-033,Sand,58,6,FALSE
-TT-ABY-033-MAU-52,ombre-abaya-033,Mauve,52,6,FALSE
-TT-ABY-033-MAU-54,ombre-abaya-033,Mauve,54,6,FALSE
-TT-ABY-033-MAU-56,ombre-abaya-033,Mauve,56,6,FALSE
-TT-ABY-033-MAU-58,ombre-abaya-033,Mauve,58,6,FALSE
-TT-ABY-033-BUR-52,ombre-abaya-033,Burgundy,52,6,FALSE
-TT-ABY-033-BUR-54,ombre-abaya-033,Burgundy,54,6,FALSE
-TT-ABY-033-BUR-56,ombre-abaya-033,Burgundy,56,6,FALSE
-TT-ABY-033-BUR-58,ombre-abaya-033,Burgundy,58,6,FALSE
-TT-ABY-033-ROS-52,ombre-abaya-033,Rose,52,6,FALSE
-TT-ABY-033-ROS-54,ombre-abaya-033,Rose,54,6,FALSE
-TT-ABY-033-ROS-56,ombre-abaya-033,Rose,56,6,FALSE
-TT-ABY-033-ROS-58,ombre-abaya-033,Rose,58,6,FALSE
-TT-ABY-033-MIN-52,ombre-abaya-033,Mint,52,6,FALSE
-TT-ABY-033-MIN-54,ombre-abaya-033,Mint,54,6,FALSE
-TT-ABY-033-MIN-56,ombre-abaya-033,Mint,56,6,FALSE
-TT-ABY-033-MIN-58,ombre-abaya-033,Mint,58,6,FALSE
-TT-ABY-033-BLU-52,ombre-abaya-033,Blush,52,6,FALSE
-TT-ABY-033-BLU-54,ombre-abaya-033,Blush,54,6,FALSE
-TT-ABY-033-BLU-56,ombre-abaya-033,Blush,56,6,FALSE
-TT-ABY-033-BLU-58,ombre-abaya-033,Blush,58,6,FALSE
-TT-ABY-033-TAU-52,ombre-abaya-033,Taupe,52,6,FALSE
-TT-ABY-033-TAU-54,ombre-abaya-033,Taupe,54,6,FALSE
-TT-ABY-033-TAU-56,ombre-abaya-033,Taupe,56,6,FALSE
-TT-ABY-033-TAU-58,ombre-abaya-033,Taupe,58,6,FALSE
-TT-ABY-033-EME-52,ombre-abaya-033,Emerald,52,6,FALSE
-TT-ABY-033-EME-54,ombre-abaya-033,Emerald,54,6,FALSE
-TT-ABY-033-EME-56,ombre-abaya-033,Emerald,56,6,FALSE
-TT-ABY-033-EME-58,ombre-abaya-033,Emerald,58,6,FALSE
-TT-ABY-033-FOR-52,ombre-abaya-033,Forest,52,6,FALSE
-TT-ABY-033-FOR-54,ombre-abaya-033,Forest,54,6,FALSE
-TT-ABY-033-FOR-56,ombre-abaya-033,Forest,56,6,FALSE
-TT-ABY-033-FOR-58,ombre-abaya-033,Forest,58,6,FALSE
-TT-ABY-033-DP-52,ombre-abaya-033,Dusty Pink,52,6,FALSE
-TT-ABY-033-DP-54,ombre-abaya-033,Dusty Pink,54,6,FALSE
-TT-ABY-033-DP-56,ombre-abaya-033,Dusty Pink,56,6,FALSE
-TT-ABY-033-DP-58,ombre-abaya-033,Dusty Pink,58,6,FALSE
-TT-ABY-033-COR-52,ombre-abaya-033,Coral,52,6,FALSE
-TT-ABY-033-COR-54,ombre-abaya-033,Coral,54,6,FALSE
-TT-ABY-033-COR-56,ombre-abaya-033,Coral,56,6,FALSE
-TT-ABY-033-COR-58,ombre-abaya-033,Coral,58,6,FALSE
-TT-ABY-033-OLI-52,ombre-abaya-033,Olive,52,6,FALSE
-TT-ABY-033-OLI-54,ombre-abaya-033,Olive,54,6,FALSE
-TT-ABY-033-OLI-56,ombre-abaya-033,Olive,56,6,FALSE
-TT-ABY-033-OLI-58,ombre-abaya-033,Olive,58,6,FALSE
-TT-ABY-033-BEI-52,ombre-abaya-033,Beige,52,6,FALSE
-TT-ABY-033-BEI-54,ombre-abaya-033,Beige,54,6,FALSE
-TT-ABY-033-BEI-56,ombre-abaya-033,Beige,56,6,FALSE
-TT-ABY-033-BEI-58,ombre-abaya-033,Beige,58,6,FALSE
-TT-ABY-033-MAG-52,ombre-abaya-033,Magenta,52,6,FALSE
-TT-ABY-033-MAG-54,ombre-abaya-033,Magenta,54,6,FALSE
-TT-ABY-033-MAG-56,ombre-abaya-033,Magenta,56,6,FALSE
-TT-ABY-033-MAG-58,ombre-abaya-033,Magenta,58,6,FALSE
-TT-ABY-033-LIL-52,ombre-abaya-033,Lilac,52,6,FALSE
-TT-ABY-033-LIL-54,ombre-abaya-033,Lilac,54,6,FALSE
-TT-ABY-033-LIL-56,ombre-abaya-033,Lilac,56,6,FALSE
-TT-ABY-033-LIL-58,ombre-abaya-033,Lilac,58,6,FALSE
-TT-ABY-033-MOS-52,ombre-abaya-033,Moss,52,6,FALSE
-TT-ABY-033-MOS-54,ombre-abaya-033,Moss,54,6,FALSE
-TT-ABY-033-MOS-56,ombre-abaya-033,Moss,56,6,FALSE
-TT-ABY-033-MOS-58,ombre-abaya-033,Moss,58,6,FALSE
-TT-ABY-033-RED-52,ombre-abaya-033,Red,52,6,FALSE
-TT-ABY-033-RED-54,ombre-abaya-033,Red,54,6,FALSE
-TT-ABY-033-RED-56,ombre-abaya-033,Red,56,6,FALSE
-TT-ABY-033-RED-58,ombre-abaya-033,Red,58,6,FALSE
-TT-ABY-034-COR-52,ombre-abaya-034,Coral,52,6,FALSE
-TT-ABY-034-COR-54,ombre-abaya-034,Coral,54,6,FALSE
-TT-ABY-034-COR-56,ombre-abaya-034,Coral,56,6,FALSE
-TT-ABY-034-COR-58,ombre-abaya-034,Coral,58,6,FALSE
-TT-ABY-034-RED-52,ombre-abaya-034,Red,52,6,FALSE
-TT-ABY-034-RED-54,ombre-abaya-034,Red,54,6,FALSE
-TT-ABY-034-RED-56,ombre-abaya-034,Red,56,6,FALSE
-TT-ABY-034-RED-58,ombre-abaya-034,Red,58,6,FALSE
-TT-ABY-034-RB-52,ombre-abaya-034,Royal Blue,52,6,FALSE
-TT-ABY-034-RB-54,ombre-abaya-034,Royal Blue,54,6,FALSE
-TT-ABY-034-RB-56,ombre-abaya-034,Royal Blue,56,6,FALSE
-TT-ABY-034-RB-58,ombre-abaya-034,Royal Blue,58,6,FALSE
-TT-ABY-034-LIL-52,ombre-abaya-034,Lilac,52,6,FALSE
-TT-ABY-034-LIL-54,ombre-abaya-034,Lilac,54,6,FALSE
-TT-ABY-034-LIL-56,ombre-abaya-034,Lilac,56,6,FALSE
-TT-ABY-034-LIL-58,ombre-abaya-034,Lilac,58,6,FALSE
-TT-ABY-034-LAV-52,ombre-abaya-034,Lavender,52,6,FALSE
-TT-ABY-034-LAV-54,ombre-abaya-034,Lavender,54,6,FALSE
-TT-ABY-034-LAV-56,ombre-abaya-034,Lavender,56,6,FALSE
-TT-ABY-034-LAV-58,ombre-abaya-034,Lavender,58,6,FALSE
-TT-ABY-034-BLU-52,ombre-abaya-034,Blush,52,6,FALSE
-TT-ABY-034-BLU-54,ombre-abaya-034,Blush,54,6,FALSE
-TT-ABY-034-BLU-56,ombre-abaya-034,Blush,56,6,FALSE
-TT-ABY-034-BLU-58,ombre-abaya-034,Blush,58,6,FALSE
-TT-ABY-034-SB-52,ombre-abaya-034,Sky Blue,52,6,FALSE
-TT-ABY-034-SB-54,ombre-abaya-034,Sky Blue,54,6,FALSE
-TT-ABY-034-SB-56,ombre-abaya-034,Sky Blue,56,6,FALSE
-TT-ABY-034-SB-58,ombre-abaya-034,Sky Blue,58,6,FALSE
-TT-ABY-035-NAV-52,niqab-set-abaya-035,Navy,52,6,FALSE
-TT-ABY-035-NAV-54,niqab-set-abaya-035,Navy,54,6,FALSE
-TT-ABY-035-NAV-56,niqab-set-abaya-035,Navy,56,6,FALSE
-TT-ABY-035-NAV-58,niqab-set-abaya-035,Navy,58,6,FALSE
-TT-ABY-035-MAG-52,niqab-set-abaya-035,Magenta,52,6,FALSE
-TT-ABY-035-MAG-54,niqab-set-abaya-035,Magenta,54,6,FALSE
-TT-ABY-035-MAG-56,niqab-set-abaya-035,Magenta,56,6,FALSE
-TT-ABY-035-MAG-58,niqab-set-abaya-035,Magenta,58,6,FALSE
-TT-ABY-035-MAU-52,niqab-set-abaya-035,Mauve,52,6,FALSE
-TT-ABY-035-MAU-54,niqab-set-abaya-035,Mauve,54,6,FALSE
-TT-ABY-035-MAU-56,niqab-set-abaya-035,Mauve,56,6,FALSE
-TT-ABY-035-MAU-58,niqab-set-abaya-035,Mauve,58,6,FALSE
-TT-ABY-035-BLA-52,niqab-set-abaya-035,Black,52,6,FALSE
-TT-ABY-035-BLA-54,niqab-set-abaya-035,Black,54,6,FALSE
-TT-ABY-035-BLA-56,niqab-set-abaya-035,Black,56,6,FALSE
-TT-ABY-035-BLA-58,niqab-set-abaya-035,Black,58,6,FALSE
-TT-ABY-035-SLA-52,niqab-set-abaya-035,Slate,52,6,FALSE
-TT-ABY-035-SLA-54,niqab-set-abaya-035,Slate,54,6,FALSE
-TT-ABY-035-SLA-56,niqab-set-abaya-035,Slate,56,6,FALSE
-TT-ABY-035-SLA-58,niqab-set-abaya-035,Slate,58,6,FALSE
-TT-ABY-035-SAG-52,niqab-set-abaya-035,Sage,52,6,FALSE
-TT-ABY-035-SAG-54,niqab-set-abaya-035,Sage,54,6,FALSE
-TT-ABY-035-SAG-56,niqab-set-abaya-035,Sage,56,6,FALSE
-TT-ABY-035-SAG-58,niqab-set-abaya-035,Sage,58,6,FALSE
-TT-ABY-035-SAN-52,niqab-set-abaya-035,Sand,52,6,FALSE
-TT-ABY-035-SAN-54,niqab-set-abaya-035,Sand,54,6,FALSE
-TT-ABY-035-SAN-56,niqab-set-abaya-035,Sand,56,6,FALSE
-TT-ABY-035-SAN-58,niqab-set-abaya-035,Sand,58,6,FALSE
-TT-ABY-035-PEA-52,niqab-set-abaya-035,Peach,52,6,FALSE
-TT-ABY-035-PEA-54,niqab-set-abaya-035,Peach,54,6,FALSE
-TT-ABY-035-PEA-56,niqab-set-abaya-035,Peach,56,6,FALSE
-TT-ABY-035-PEA-58,niqab-set-abaya-035,Peach,58,6,FALSE
-TT-ABY-035-CHO-52,niqab-set-abaya-035,Chocolate,52,6,FALSE
-TT-ABY-035-CHO-54,niqab-set-abaya-035,Chocolate,54,6,FALSE
-TT-ABY-035-CHO-56,niqab-set-abaya-035,Chocolate,56,6,FALSE
-TT-ABY-035-CHO-58,niqab-set-abaya-035,Chocolate,58,6,FALSE
-TT-ABY-036-BLA-52,embroidered-abaya-036,Black,52,6,FALSE
-TT-ABY-036-BLA-54,embroidered-abaya-036,Black,54,6,FALSE
-TT-ABY-036-BLA-56,embroidered-abaya-036,Black,56,6,FALSE
-TT-ABY-036-BLA-58,embroidered-abaya-036,Black,58,6,FALSE
-TT-ABY-036-CHO-52,embroidered-abaya-036,Chocolate,52,6,FALSE
-TT-ABY-036-CHO-54,embroidered-abaya-036,Chocolate,54,6,FALSE
-TT-ABY-036-CHO-56,embroidered-abaya-036,Chocolate,56,6,FALSE
-TT-ABY-036-CHO-58,embroidered-abaya-036,Chocolate,58,6,FALSE
-TT-ABY-036-DB-52,embroidered-abaya-036,Dusty Blue,52,6,FALSE
-TT-ABY-036-DB-54,embroidered-abaya-036,Dusty Blue,54,6,FALSE
-TT-ABY-036-DB-56,embroidered-abaya-036,Dusty Blue,56,6,FALSE
-TT-ABY-036-DB-58,embroidered-abaya-036,Dusty Blue,58,6,FALSE
-TT-ABY-036-MAG-52,embroidered-abaya-036,Magenta,52,6,FALSE
-TT-ABY-036-MAG-54,embroidered-abaya-036,Magenta,54,6,FALSE
-TT-ABY-036-MAG-56,embroidered-abaya-036,Magenta,56,6,FALSE
-TT-ABY-036-MAG-58,embroidered-abaya-036,Magenta,58,6,FALSE
-TT-ABY-036-CAM-52,embroidered-abaya-036,Camel,52,6,FALSE
-TT-ABY-036-CAM-54,embroidered-abaya-036,Camel,54,6,FALSE
-TT-ABY-036-CAM-56,embroidered-abaya-036,Camel,56,6,FALSE
-TT-ABY-036-CAM-58,embroidered-abaya-036,Camel,58,6,FALSE
-TT-ABY-036-PLU-52,embroidered-abaya-036,Plum,52,6,FALSE
-TT-ABY-036-PLU-54,embroidered-abaya-036,Plum,54,6,FALSE
-TT-ABY-036-PLU-56,embroidered-abaya-036,Plum,56,6,FALSE
-TT-ABY-036-PLU-58,embroidered-abaya-036,Plum,58,6,FALSE
-TT-ABY-037-WHI-52,double-button-abaya-037,White,52,6,FALSE
-TT-ABY-037-WHI-54,double-button-abaya-037,White,54,6,FALSE
-TT-ABY-037-WHI-56,double-button-abaya-037,White,56,6,FALSE
-TT-ABY-037-WHI-58,double-button-abaya-037,White,58,6,FALSE
-TT-ABY-037-PUR-52,double-button-abaya-037,Purple,52,6,FALSE
-TT-ABY-037-PUR-54,double-button-abaya-037,Purple,54,6,FALSE
-TT-ABY-037-PUR-56,double-button-abaya-037,Purple,56,6,FALSE
-TT-ABY-037-PUR-58,double-button-abaya-037,Purple,58,6,FALSE
-TT-ABY-037-TAU-52,double-button-abaya-037,Taupe,52,6,FALSE
-TT-ABY-037-TAU-54,double-button-abaya-037,Taupe,54,6,FALSE
-TT-ABY-037-TAU-56,double-button-abaya-037,Taupe,56,6,FALSE
-TT-ABY-037-TAU-58,double-button-abaya-037,Taupe,58,6,FALSE
-TT-ABY-037-PER-52,double-button-abaya-037,Periwinkle,52,6,FALSE
-TT-ABY-037-PER-54,double-button-abaya-037,Periwinkle,54,6,FALSE
-TT-ABY-037-PER-56,double-button-abaya-037,Periwinkle,56,6,FALSE
-TT-ABY-037-PER-58,double-button-abaya-037,Periwinkle,58,6,FALSE
-TT-ABY-037-MAR-52,double-button-abaya-037,Maroon,52,6,FALSE
-TT-ABY-037-MAR-54,double-button-abaya-037,Maroon,54,6,FALSE
-TT-ABY-037-MAR-56,double-button-abaya-037,Maroon,56,6,FALSE
-TT-ABY-037-MAR-58,double-button-abaya-037,Maroon,58,6,FALSE
-TT-ABY-037-MIN-52,double-button-abaya-037,Mint,52,6,FALSE
-TT-ABY-037-MIN-54,double-button-abaya-037,Mint,54,6,FALSE
-TT-ABY-037-MIN-56,double-button-abaya-037,Mint,56,6,FALSE
-TT-ABY-037-MIN-58,double-button-abaya-037,Mint,58,6,FALSE
-TT-ABY-037-BLA-52,double-button-abaya-037,Black,52,6,FALSE
-TT-ABY-037-BLA-54,double-button-abaya-037,Black,54,6,FALSE
-TT-ABY-037-BLA-56,double-button-abaya-037,Black,56,6,FALSE
-TT-ABY-037-BLA-58,double-button-abaya-037,Black,58,6,FALSE
-TT-ABY-038-BLA-52,embellished-black-abaya-038,Black,52,6,FALSE
-TT-ABY-038-BLA-54,embellished-black-abaya-038,Black,54,6,FALSE
-TT-ABY-038-BLA-56,embellished-black-abaya-038,Black,56,6,FALSE
-TT-ABY-038-BLA-58,embellished-black-abaya-038,Black,58,6,FALSE
-TT-ABY-039-BLA-52,black-abaya-039,Black,52,6,FALSE
-TT-ABY-039-BLA-54,black-abaya-039,Black,54,6,FALSE
-TT-ABY-039-BLA-56,black-abaya-039,Black,56,6,FALSE
-TT-ABY-039-BLA-58,black-abaya-039,Black,58,6,FALSE
-TT-ABY-040-GRE-52,textured-v-neck-abaya-040,Grey,52,6,FALSE
-TT-ABY-040-GRE-54,textured-v-neck-abaya-040,Grey,54,6,FALSE
-TT-ABY-040-GRE-56,textured-v-neck-abaya-040,Grey,56,6,FALSE
-TT-ABY-040-GRE-58,textured-v-neck-abaya-040,Grey,58,6,FALSE
-TT-ABY-040-TEA-52,textured-v-neck-abaya-040,Teal,52,6,FALSE
-TT-ABY-040-TEA-54,textured-v-neck-abaya-040,Teal,54,6,FALSE
-TT-ABY-040-TEA-56,textured-v-neck-abaya-040,Teal,56,6,FALSE
-TT-ABY-040-TEA-58,textured-v-neck-abaya-040,Teal,58,6,FALSE
-TT-ABY-040-MOC-52,textured-v-neck-abaya-040,Mocha,52,6,FALSE
-TT-ABY-040-MOC-54,textured-v-neck-abaya-040,Mocha,54,6,FALSE
-TT-ABY-040-MOC-56,textured-v-neck-abaya-040,Mocha,56,6,FALSE
-TT-ABY-040-MOC-58,textured-v-neck-abaya-040,Mocha,58,6,FALSE
-TT-ABY-040-SAN-52,textured-v-neck-abaya-040,Sand,52,6,FALSE
-TT-ABY-040-SAN-54,textured-v-neck-abaya-040,Sand,54,6,FALSE
-TT-ABY-040-SAN-56,textured-v-neck-abaya-040,Sand,56,6,FALSE
-TT-ABY-040-SAN-58,textured-v-neck-abaya-040,Sand,58,6,FALSE
-TT-ABY-040-MAU-52,textured-v-neck-abaya-040,Mauve,52,6,FALSE
-TT-ABY-040-MAU-54,textured-v-neck-abaya-040,Mauve,54,6,FALSE
-TT-ABY-040-MAU-56,textured-v-neck-abaya-040,Mauve,56,6,FALSE
-TT-ABY-040-MAU-58,textured-v-neck-abaya-040,Mauve,58,6,FALSE
+TT-ABY-002-MAR-52,classic-abaya-002,Maroon,52,6,FALSE
+TT-ABY-002-MAR-54,classic-abaya-002,Maroon,54,6,FALSE
+TT-ABY-002-MAR-56,classic-abaya-002,Maroon,56,6,FALSE
+TT-ABY-002-MAR-58,classic-abaya-002,Maroon,58,6,FALSE
+TT-ABY-003-MOC-52,classic-abaya-003,Mocha,52,6,FALSE
+TT-ABY-003-MOC-54,classic-abaya-003,Mocha,54,6,FALSE
+TT-ABY-003-MOC-56,classic-abaya-003,Mocha,56,6,FALSE
+TT-ABY-003-MOC-58,classic-abaya-003,Mocha,58,6,FALSE
+TT-ABY-004-BLA-52,classic-abaya-004,Black,52,6,FALSE
+TT-ABY-004-BLA-54,classic-abaya-004,Black,54,6,FALSE
+TT-ABY-004-BLA-56,classic-abaya-004,Black,56,6,FALSE
+TT-ABY-004-BLA-58,classic-abaya-004,Black,58,6,FALSE
+TT-ABY-005-AUB-52,classic-abaya-005,Aubergine,52,6,FALSE
+TT-ABY-005-AUB-54,classic-abaya-005,Aubergine,54,6,FALSE
+TT-ABY-005-AUB-56,classic-abaya-005,Aubergine,56,6,FALSE
+TT-ABY-005-AUB-58,classic-abaya-005,Aubergine,58,6,FALSE
+TT-ABY-006-PLU-52,classic-abaya-006,Plum,52,6,FALSE
+TT-ABY-006-PLU-54,classic-abaya-006,Plum,54,6,FALSE
+TT-ABY-006-PLU-56,classic-abaya-006,Plum,56,6,FALSE
+TT-ABY-006-PLU-58,classic-abaya-006,Plum,58,6,FALSE
+TT-ABY-007-SAG-52,button-front-abaya-007,Sage,52,6,FALSE
+TT-ABY-007-SAG-54,button-front-abaya-007,Sage,54,6,FALSE
+TT-ABY-007-SAG-56,button-front-abaya-007,Sage,56,6,FALSE
+TT-ABY-007-SAG-58,button-front-abaya-007,Sage,58,6,FALSE
+TT-ABY-008-PEA-52,button-front-abaya-008,Peach,52,6,FALSE
+TT-ABY-008-PEA-54,button-front-abaya-008,Peach,54,6,FALSE
+TT-ABY-008-PEA-56,button-front-abaya-008,Peach,56,6,FALSE
+TT-ABY-008-PEA-58,button-front-abaya-008,Peach,58,6,FALSE
+TT-ABY-009-PLU-52,button-front-abaya-009,Plum,52,6,FALSE
+TT-ABY-009-PLU-54,button-front-abaya-009,Plum,54,6,FALSE
+TT-ABY-009-PLU-56,button-front-abaya-009,Plum,56,6,FALSE
+TT-ABY-009-PLU-58,button-front-abaya-009,Plum,58,6,FALSE
+TT-ABY-010-AUB-52,button-front-abaya-010,Aubergine,52,6,FALSE
+TT-ABY-010-AUB-54,button-front-abaya-010,Aubergine,54,6,FALSE
+TT-ABY-010-AUB-56,button-front-abaya-010,Aubergine,56,6,FALSE
+TT-ABY-010-AUB-58,button-front-abaya-010,Aubergine,58,6,FALSE
+TT-ABY-011-PB-52,button-front-abaya-011,Powder Blue,52,6,FALSE
+TT-ABY-011-PB-54,button-front-abaya-011,Powder Blue,54,6,FALSE
+TT-ABY-011-PB-56,button-front-abaya-011,Powder Blue,56,6,FALSE
+TT-ABY-011-PB-58,button-front-abaya-011,Powder Blue,58,6,FALSE
+TT-ABY-012-BUR-52,button-front-abaya-012,Burgundy,52,6,FALSE
+TT-ABY-012-BUR-54,button-front-abaya-012,Burgundy,54,6,FALSE
+TT-ABY-012-BUR-56,button-front-abaya-012,Burgundy,56,6,FALSE
+TT-ABY-012-BUR-58,button-front-abaya-012,Burgundy,58,6,FALSE
+TT-ABY-013-MAR-52,button-front-abaya-013,Maroon,52,6,FALSE
+TT-ABY-013-MAR-54,button-front-abaya-013,Maroon,54,6,FALSE
+TT-ABY-013-MAR-56,button-front-abaya-013,Maroon,56,6,FALSE
+TT-ABY-013-MAR-58,button-front-abaya-013,Maroon,58,6,FALSE
+TT-ABY-014-DP-52,floral-embroidered-abaya-014,Dusty Pink,52,6,FALSE
+TT-ABY-014-DP-54,floral-embroidered-abaya-014,Dusty Pink,54,6,FALSE
+TT-ABY-014-DP-56,floral-embroidered-abaya-014,Dusty Pink,56,6,FALSE
+TT-ABY-014-DP-58,floral-embroidered-abaya-014,Dusty Pink,58,6,FALSE
+TT-ABY-015-BLA-52,floral-embroidered-abaya-015,Black,52,6,FALSE
+TT-ABY-015-BLA-54,floral-embroidered-abaya-015,Black,54,6,FALSE
+TT-ABY-015-BLA-56,floral-embroidered-abaya-015,Black,56,6,FALSE
+TT-ABY-015-BLA-58,floral-embroidered-abaya-015,Black,58,6,FALSE
+TT-ABY-016-PLU-52,floral-embroidered-abaya-016,Plum,52,6,FALSE
+TT-ABY-016-PLU-54,floral-embroidered-abaya-016,Plum,54,6,FALSE
+TT-ABY-016-PLU-56,floral-embroidered-abaya-016,Plum,56,6,FALSE
+TT-ABY-016-PLU-58,floral-embroidered-abaya-016,Plum,58,6,FALSE
+TT-ABY-017-OLI-52,floral-embroidered-abaya-017,Olive,52,6,FALSE
+TT-ABY-017-OLI-54,floral-embroidered-abaya-017,Olive,54,6,FALSE
+TT-ABY-017-OLI-56,floral-embroidered-abaya-017,Olive,56,6,FALSE
+TT-ABY-017-OLI-58,floral-embroidered-abaya-017,Olive,58,6,FALSE
+TT-ABY-018-BUR-52,floral-embroidered-abaya-018,Burgundy,52,6,FALSE
+TT-ABY-018-BUR-54,floral-embroidered-abaya-018,Burgundy,54,6,FALSE
+TT-ABY-018-BUR-56,floral-embroidered-abaya-018,Burgundy,56,6,FALSE
+TT-ABY-018-BUR-58,floral-embroidered-abaya-018,Burgundy,58,6,FALSE
+TT-ABY-019-CHO-52,floral-embroidered-abaya-019,Chocolate,52,6,FALSE
+TT-ABY-019-CHO-54,floral-embroidered-abaya-019,Chocolate,54,6,FALSE
+TT-ABY-019-CHO-56,floral-embroidered-abaya-019,Chocolate,56,6,FALSE
+TT-ABY-019-CHO-58,floral-embroidered-abaya-019,Chocolate,58,6,FALSE
+TT-ABY-020-MAU-52,floral-embroidered-abaya-020,Mauve,52,6,FALSE
+TT-ABY-020-MAU-54,floral-embroidered-abaya-020,Mauve,54,6,FALSE
+TT-ABY-020-MAU-56,floral-embroidered-abaya-020,Mauve,56,6,FALSE
+TT-ABY-020-MAU-58,floral-embroidered-abaya-020,Mauve,58,6,FALSE
+TT-ABY-021-DB-52,floral-embroidered-abaya-021,Dusty Blue,52,6,FALSE
+TT-ABY-021-DB-54,floral-embroidered-abaya-021,Dusty Blue,54,6,FALSE
+TT-ABY-021-DB-56,floral-embroidered-abaya-021,Dusty Blue,56,6,FALSE
+TT-ABY-021-DB-58,floral-embroidered-abaya-021,Dusty Blue,58,6,FALSE
+TT-ABY-022-PLU-52,open-front-abaya-022,Plum,52,6,FALSE
+TT-ABY-022-PLU-54,open-front-abaya-022,Plum,54,6,FALSE
+TT-ABY-022-PLU-56,open-front-abaya-022,Plum,56,6,FALSE
+TT-ABY-022-PLU-58,open-front-abaya-022,Plum,58,6,FALSE
+TT-ABY-023-NAV-52,open-front-abaya-023,Navy,52,6,FALSE
+TT-ABY-023-NAV-54,open-front-abaya-023,Navy,54,6,FALSE
+TT-ABY-023-NAV-56,open-front-abaya-023,Navy,56,6,FALSE
+TT-ABY-023-NAV-58,open-front-abaya-023,Navy,58,6,FALSE
+TT-ABY-024-IND-52,open-front-abaya-024,Indigo,52,6,FALSE
+TT-ABY-024-IND-54,open-front-abaya-024,Indigo,54,6,FALSE
+TT-ABY-024-IND-56,open-front-abaya-024,Indigo,56,6,FALSE
+TT-ABY-024-IND-58,open-front-abaya-024,Indigo,58,6,FALSE
+TT-ABY-025-BRO-52,open-front-abaya-025,Brown,52,6,FALSE
+TT-ABY-025-BRO-54,open-front-abaya-025,Brown,54,6,FALSE
+TT-ABY-025-BRO-56,open-front-abaya-025,Brown,56,6,FALSE
+TT-ABY-025-BRO-58,open-front-abaya-025,Brown,58,6,FALSE
+TT-ABY-026-CHA-52,open-front-abaya-026,Charcoal,52,6,FALSE
+TT-ABY-026-CHA-54,open-front-abaya-026,Charcoal,54,6,FALSE
+TT-ABY-026-CHA-56,open-front-abaya-026,Charcoal,56,6,FALSE
+TT-ABY-026-CHA-58,open-front-abaya-026,Charcoal,58,6,FALSE
+TT-ABY-027-SB-52,open-front-abaya-027,Sky Blue,52,6,FALSE
+TT-ABY-027-SB-54,open-front-abaya-027,Sky Blue,54,6,FALSE
+TT-ABY-027-SB-56,open-front-abaya-027,Sky Blue,56,6,FALSE
+TT-ABY-027-SB-58,open-front-abaya-027,Sky Blue,58,6,FALSE
+TT-ABY-028-SAG-52,open-front-abaya-028,Sage,52,6,FALSE
+TT-ABY-028-SAG-54,open-front-abaya-028,Sage,54,6,FALSE
+TT-ABY-028-SAG-56,open-front-abaya-028,Sage,56,6,FALSE
+TT-ABY-028-SAG-58,open-front-abaya-028,Sage,58,6,FALSE
+TT-ABY-029-PEA-52,textured-abaya-029,Peach,52,6,FALSE
+TT-ABY-029-PEA-54,textured-abaya-029,Peach,54,6,FALSE
+TT-ABY-029-PEA-56,textured-abaya-029,Peach,56,6,FALSE
+TT-ABY-029-PEA-58,textured-abaya-029,Peach,58,6,FALSE
+TT-ABY-030-IVO-52,textured-abaya-030,Ivory,52,6,FALSE
+TT-ABY-030-IVO-54,textured-abaya-030,Ivory,54,6,FALSE
+TT-ABY-030-IVO-56,textured-abaya-030,Ivory,56,6,FALSE
+TT-ABY-030-IVO-58,textured-abaya-030,Ivory,58,6,FALSE
+TT-ABY-031-BLU-52,textured-abaya-031,Blush,52,6,FALSE
+TT-ABY-031-BLU-54,textured-abaya-031,Blush,54,6,FALSE
+TT-ABY-031-BLU-56,textured-abaya-031,Blush,56,6,FALSE
+TT-ABY-031-BLU-58,textured-abaya-031,Blush,58,6,FALSE
+TT-ABY-032-BLA-52,textured-abaya-032,Black,52,6,FALSE
+TT-ABY-032-BLA-54,textured-abaya-032,Black,54,6,FALSE
+TT-ABY-032-BLA-56,textured-abaya-032,Black,56,6,FALSE
+TT-ABY-032-BLA-58,textured-abaya-032,Black,58,6,FALSE
+TT-ABY-033-RB-52,textured-abaya-033,Royal Blue,52,6,FALSE
+TT-ABY-033-RB-54,textured-abaya-033,Royal Blue,54,6,FALSE
+TT-ABY-033-RB-56,textured-abaya-033,Royal Blue,56,6,FALSE
+TT-ABY-033-RB-58,textured-abaya-033,Royal Blue,58,6,FALSE
+TT-ABY-034-MUS-52,textured-abaya-034,Mustard,52,6,FALSE
+TT-ABY-034-MUS-54,textured-abaya-034,Mustard,54,6,FALSE
+TT-ABY-034-MUS-56,textured-abaya-034,Mustard,56,6,FALSE
+TT-ABY-034-MUS-58,textured-abaya-034,Mustard,58,6,FALSE
+TT-ABY-035-PUR-52,textured-abaya-035,Purple,52,6,FALSE
+TT-ABY-035-PUR-54,textured-abaya-035,Purple,54,6,FALSE
+TT-ABY-035-PUR-56,textured-abaya-035,Purple,56,6,FALSE
+TT-ABY-035-PUR-58,textured-abaya-035,Purple,58,6,FALSE
+TT-ABY-036-MAR-52,textured-abaya-036,Maroon,52,6,FALSE
+TT-ABY-036-MAR-54,textured-abaya-036,Maroon,54,6,FALSE
+TT-ABY-036-MAR-56,textured-abaya-036,Maroon,56,6,FALSE
+TT-ABY-036-MAR-58,textured-abaya-036,Maroon,58,6,FALSE
+TT-ABY-037-SAG-52,textured-abaya-037,Sage,52,6,FALSE
+TT-ABY-037-SAG-54,textured-abaya-037,Sage,54,6,FALSE
+TT-ABY-037-SAG-56,textured-abaya-037,Sage,56,6,FALSE
+TT-ABY-037-SAG-58,textured-abaya-037,Sage,58,6,FALSE
+TT-ABY-038-MIN-52,textured-abaya-038,Mint,52,6,FALSE
+TT-ABY-038-MIN-54,textured-abaya-038,Mint,54,6,FALSE
+TT-ABY-038-MIN-56,textured-abaya-038,Mint,56,6,FALSE
+TT-ABY-038-MIN-58,textured-abaya-038,Mint,58,6,FALSE
+TT-ABY-039-ROS-52,flared-abaya-039,Rose,52,6,FALSE
+TT-ABY-039-ROS-54,flared-abaya-039,Rose,54,6,FALSE
+TT-ABY-039-ROS-56,flared-abaya-039,Rose,56,6,FALSE
+TT-ABY-039-ROS-58,flared-abaya-039,Rose,58,6,FALSE
+TT-ABY-040-WHI-52,flared-abaya-040,White,52,6,FALSE
+TT-ABY-040-WHI-54,flared-abaya-040,White,54,6,FALSE
+TT-ABY-040-WHI-56,flared-abaya-040,White,56,6,FALSE
+TT-ABY-040-WHI-58,flared-abaya-040,White,58,6,FALSE
+TT-ABY-041-RB-52,flared-abaya-041,Royal Blue,52,6,FALSE
+TT-ABY-041-RB-54,flared-abaya-041,Royal Blue,54,6,FALSE
+TT-ABY-041-RB-56,flared-abaya-041,Royal Blue,56,6,FALSE
+TT-ABY-041-RB-58,flared-abaya-041,Royal Blue,58,6,FALSE
+TT-ABY-042-MOC-52,flared-abaya-042,Mocha,52,6,FALSE
+TT-ABY-042-MOC-54,flared-abaya-042,Mocha,54,6,FALSE
+TT-ABY-042-MOC-56,flared-abaya-042,Mocha,56,6,FALSE
+TT-ABY-042-MOC-58,flared-abaya-042,Mocha,58,6,FALSE
+TT-ABY-043-RB-52,flared-abaya-043,Royal Blue,52,6,FALSE
+TT-ABY-043-RB-54,flared-abaya-043,Royal Blue,54,6,FALSE
+TT-ABY-043-RB-56,flared-abaya-043,Royal Blue,56,6,FALSE
+TT-ABY-043-RB-58,flared-abaya-043,Royal Blue,58,6,FALSE
+TT-ABY-044-RUS-52,flared-abaya-044,Rust,52,6,FALSE
+TT-ABY-044-RUS-54,flared-abaya-044,Rust,54,6,FALSE
+TT-ABY-044-RUS-56,flared-abaya-044,Rust,56,6,FALSE
+TT-ABY-044-RUS-58,flared-abaya-044,Rust,58,6,FALSE
+TT-ABY-045-LIM-52,flared-abaya-045,Lime,52,6,FALSE
+TT-ABY-045-LIM-54,flared-abaya-045,Lime,54,6,FALSE
+TT-ABY-045-LIM-56,flared-abaya-045,Lime,56,6,FALSE
+TT-ABY-045-LIM-58,flared-abaya-045,Lime,58,6,FALSE
+TT-ABY-046-SAL-52,flared-abaya-046,Salmon,52,6,FALSE
+TT-ABY-046-SAL-54,flared-abaya-046,Salmon,54,6,FALSE
+TT-ABY-046-SAL-56,flared-abaya-046,Salmon,56,6,FALSE
+TT-ABY-046-SAL-58,flared-abaya-046,Salmon,58,6,FALSE
+TT-ABY-047-CHO-52,flared-abaya-047,Chocolate,52,6,FALSE
+TT-ABY-047-CHO-54,flared-abaya-047,Chocolate,54,6,FALSE
+TT-ABY-047-CHO-56,flared-abaya-047,Chocolate,56,6,FALSE
+TT-ABY-047-CHO-58,flared-abaya-047,Chocolate,58,6,FALSE
+TT-ABY-048-BLA-52,flared-abaya-048,Black,52,6,FALSE
+TT-ABY-048-BLA-54,flared-abaya-048,Black,54,6,FALSE
+TT-ABY-048-BLA-56,flared-abaya-048,Black,56,6,FALSE
+TT-ABY-048-BLA-58,flared-abaya-048,Black,58,6,FALSE
+TT-ABY-049-MUS-52,flared-abaya-049,Mustard,52,6,FALSE
+TT-ABY-049-MUS-54,flared-abaya-049,Mustard,54,6,FALSE
+TT-ABY-049-MUS-56,flared-abaya-049,Mustard,56,6,FALSE
+TT-ABY-049-MUS-58,flared-abaya-049,Mustard,58,6,FALSE
+TT-ABY-050-IVO-52,flared-abaya-050,Ivory,52,6,FALSE
+TT-ABY-050-IVO-54,flared-abaya-050,Ivory,54,6,FALSE
+TT-ABY-050-IVO-56,flared-abaya-050,Ivory,56,6,FALSE
+TT-ABY-050-IVO-58,flared-abaya-050,Ivory,58,6,FALSE
+TT-ABY-051-TEA-52,flared-abaya-051,Teal,52,6,FALSE
+TT-ABY-051-TEA-54,flared-abaya-051,Teal,54,6,FALSE
+TT-ABY-051-TEA-56,flared-abaya-051,Teal,56,6,FALSE
+TT-ABY-051-TEA-58,flared-abaya-051,Teal,58,6,FALSE
+TT-ABY-052-BLA-52,beaded-sleeve-abaya-052,Black,52,6,FALSE
+TT-ABY-052-BLA-54,beaded-sleeve-abaya-052,Black,54,6,FALSE
+TT-ABY-052-BLA-56,beaded-sleeve-abaya-052,Black,56,6,FALSE
+TT-ABY-052-BLA-58,beaded-sleeve-abaya-052,Black,58,6,FALSE
+TT-ABY-053-MIN-52,beaded-sleeve-abaya-053,Mint,52,6,FALSE
+TT-ABY-053-MIN-54,beaded-sleeve-abaya-053,Mint,54,6,FALSE
+TT-ABY-053-MIN-56,beaded-sleeve-abaya-053,Mint,56,6,FALSE
+TT-ABY-053-MIN-58,beaded-sleeve-abaya-053,Mint,58,6,FALSE
+TT-ABY-054-CAM-52,beaded-sleeve-abaya-054,Camel,52,6,FALSE
+TT-ABY-054-CAM-54,beaded-sleeve-abaya-054,Camel,54,6,FALSE
+TT-ABY-054-CAM-56,beaded-sleeve-abaya-054,Camel,56,6,FALSE
+TT-ABY-054-CAM-58,beaded-sleeve-abaya-054,Camel,58,6,FALSE
+TT-ABY-055-MAR-52,beaded-sleeve-abaya-055,Maroon,52,6,FALSE
+TT-ABY-055-MAR-54,beaded-sleeve-abaya-055,Maroon,54,6,FALSE
+TT-ABY-055-MAR-56,beaded-sleeve-abaya-055,Maroon,56,6,FALSE
+TT-ABY-055-MAR-58,beaded-sleeve-abaya-055,Maroon,58,6,FALSE
+TT-ABY-056-WHI-52,beaded-sleeve-abaya-056,White,52,6,FALSE
+TT-ABY-056-WHI-54,beaded-sleeve-abaya-056,White,54,6,FALSE
+TT-ABY-056-WHI-56,beaded-sleeve-abaya-056,White,56,6,FALSE
+TT-ABY-056-WHI-58,beaded-sleeve-abaya-056,White,58,6,FALSE
+TT-ABY-057-MAU-52,beaded-sleeve-abaya-057,Mauve,52,6,FALSE
+TT-ABY-057-MAU-54,beaded-sleeve-abaya-057,Mauve,54,6,FALSE
+TT-ABY-057-MAU-56,beaded-sleeve-abaya-057,Mauve,56,6,FALSE
+TT-ABY-057-MAU-58,beaded-sleeve-abaya-057,Mauve,58,6,FALSE
+TT-ABY-058-PLU-52,beaded-sleeve-abaya-058,Plum,52,6,FALSE
+TT-ABY-058-PLU-54,beaded-sleeve-abaya-058,Plum,54,6,FALSE
+TT-ABY-058-PLU-56,beaded-sleeve-abaya-058,Plum,56,6,FALSE
+TT-ABY-058-PLU-58,beaded-sleeve-abaya-058,Plum,58,6,FALSE
+TT-ABY-059-PB-52,beaded-sleeve-abaya-059,Powder Blue,52,6,FALSE
+TT-ABY-059-PB-54,beaded-sleeve-abaya-059,Powder Blue,54,6,FALSE
+TT-ABY-059-PB-56,beaded-sleeve-abaya-059,Powder Blue,56,6,FALSE
+TT-ABY-059-PB-58,beaded-sleeve-abaya-059,Powder Blue,58,6,FALSE
+TT-ABY-060-SIL-52,beaded-sleeve-abaya-060,Silver,52,6,FALSE
+TT-ABY-060-SIL-54,beaded-sleeve-abaya-060,Silver,54,6,FALSE
+TT-ABY-060-SIL-56,beaded-sleeve-abaya-060,Silver,56,6,FALSE
+TT-ABY-060-SIL-58,beaded-sleeve-abaya-060,Silver,58,6,FALSE
+TT-ABY-061-PB-52,embroidered-sleeve-abaya-061,Powder Blue,52,6,FALSE
+TT-ABY-061-PB-54,embroidered-sleeve-abaya-061,Powder Blue,54,6,FALSE
+TT-ABY-061-PB-56,embroidered-sleeve-abaya-061,Powder Blue,56,6,FALSE
+TT-ABY-061-PB-58,embroidered-sleeve-abaya-061,Powder Blue,58,6,FALSE
+TT-ABY-062-MAR-52,embroidered-sleeve-abaya-062,Maroon,52,6,FALSE
+TT-ABY-062-MAR-54,embroidered-sleeve-abaya-062,Maroon,54,6,FALSE
+TT-ABY-062-MAR-56,embroidered-sleeve-abaya-062,Maroon,56,6,FALSE
+TT-ABY-062-MAR-58,embroidered-sleeve-abaya-062,Maroon,58,6,FALSE
+TT-ABY-063-BLA-52,embroidered-sleeve-abaya-063,Black,52,6,FALSE
+TT-ABY-063-BLA-54,embroidered-sleeve-abaya-063,Black,54,6,FALSE
+TT-ABY-063-BLA-56,embroidered-sleeve-abaya-063,Black,56,6,FALSE
+TT-ABY-063-BLA-58,embroidered-sleeve-abaya-063,Black,58,6,FALSE
+TT-ABY-064-PB-52,embroidered-sleeve-abaya-064,Powder Blue,52,6,FALSE
+TT-ABY-064-PB-54,embroidered-sleeve-abaya-064,Powder Blue,54,6,FALSE
+TT-ABY-064-PB-56,embroidered-sleeve-abaya-064,Powder Blue,56,6,FALSE
+TT-ABY-064-PB-58,embroidered-sleeve-abaya-064,Powder Blue,58,6,FALSE
+TT-ABY-065-MAU-52,embroidered-sleeve-abaya-065,Mauve,52,6,FALSE
+TT-ABY-065-MAU-54,embroidered-sleeve-abaya-065,Mauve,54,6,FALSE
+TT-ABY-065-MAU-56,embroidered-sleeve-abaya-065,Mauve,56,6,FALSE
+TT-ABY-065-MAU-58,embroidered-sleeve-abaya-065,Mauve,58,6,FALSE
+TT-ABY-066-PUR-52,relaxed-abaya-066,Purple,52,6,FALSE
+TT-ABY-066-PUR-54,relaxed-abaya-066,Purple,54,6,FALSE
+TT-ABY-066-PUR-56,relaxed-abaya-066,Purple,56,6,FALSE
+TT-ABY-066-PUR-58,relaxed-abaya-066,Purple,58,6,FALSE
+TT-ABY-067-RB-52,relaxed-abaya-067,Royal Blue,52,6,FALSE
+TT-ABY-067-RB-54,relaxed-abaya-067,Royal Blue,54,6,FALSE
+TT-ABY-067-RB-56,relaxed-abaya-067,Royal Blue,56,6,FALSE
+TT-ABY-067-RB-58,relaxed-abaya-067,Royal Blue,58,6,FALSE
+TT-ABY-068-DP-52,relaxed-abaya-068,Dusty Pink,52,6,FALSE
+TT-ABY-068-DP-54,relaxed-abaya-068,Dusty Pink,54,6,FALSE
+TT-ABY-068-DP-56,relaxed-abaya-068,Dusty Pink,56,6,FALSE
+TT-ABY-068-DP-58,relaxed-abaya-068,Dusty Pink,58,6,FALSE
+TT-ABY-069-CAR-52,relaxed-abaya-069,Caramel,52,6,FALSE
+TT-ABY-069-CAR-54,relaxed-abaya-069,Caramel,54,6,FALSE
+TT-ABY-069-CAR-56,relaxed-abaya-069,Caramel,56,6,FALSE
+TT-ABY-069-CAR-58,relaxed-abaya-069,Caramel,58,6,FALSE
+TT-ABY-070-KHA-52,relaxed-abaya-070,Khaki,52,6,FALSE
+TT-ABY-070-KHA-54,relaxed-abaya-070,Khaki,54,6,FALSE
+TT-ABY-070-KHA-56,relaxed-abaya-070,Khaki,56,6,FALSE
+TT-ABY-070-KHA-58,relaxed-abaya-070,Khaki,58,6,FALSE
+TT-ABY-071-OLI-52,relaxed-abaya-071,Olive,52,6,FALSE
+TT-ABY-071-OLI-54,relaxed-abaya-071,Olive,54,6,FALSE
+TT-ABY-071-OLI-56,relaxed-abaya-071,Olive,56,6,FALSE
+TT-ABY-071-OLI-58,relaxed-abaya-071,Olive,58,6,FALSE
+TT-ABY-072-SAG-52,relaxed-abaya-072,Sage,52,6,FALSE
+TT-ABY-072-SAG-54,relaxed-abaya-072,Sage,54,6,FALSE
+TT-ABY-072-SAG-56,relaxed-abaya-072,Sage,56,6,FALSE
+TT-ABY-072-SAG-58,relaxed-abaya-072,Sage,58,6,FALSE
+TT-ABY-073-TEA-52,relaxed-abaya-073,Teal,52,6,FALSE
+TT-ABY-073-TEA-54,relaxed-abaya-073,Teal,54,6,FALSE
+TT-ABY-073-TEA-56,relaxed-abaya-073,Teal,56,6,FALSE
+TT-ABY-073-TEA-58,relaxed-abaya-073,Teal,58,6,FALSE
+TT-ABY-074-CHO-52,relaxed-abaya-074,Chocolate,52,6,FALSE
+TT-ABY-074-CHO-54,relaxed-abaya-074,Chocolate,54,6,FALSE
+TT-ABY-074-CHO-56,relaxed-abaya-074,Chocolate,56,6,FALSE
+TT-ABY-074-CHO-58,relaxed-abaya-074,Chocolate,58,6,FALSE
+TT-ABY-075-MOS-52,relaxed-abaya-075,Moss,52,6,FALSE
+TT-ABY-075-MOS-54,relaxed-abaya-075,Moss,54,6,FALSE
+TT-ABY-075-MOS-56,relaxed-abaya-075,Moss,56,6,FALSE
+TT-ABY-075-MOS-58,relaxed-abaya-075,Moss,58,6,FALSE
+TT-ABY-076-DB-52,relaxed-abaya-076,Dusty Blue,52,6,FALSE
+TT-ABY-076-DB-54,relaxed-abaya-076,Dusty Blue,54,6,FALSE
+TT-ABY-076-DB-56,relaxed-abaya-076,Dusty Blue,56,6,FALSE
+TT-ABY-076-DB-58,relaxed-abaya-076,Dusty Blue,58,6,FALSE
+TT-ABY-077-BLA-52,piped-open-front-abaya-077,Black,52,6,FALSE
+TT-ABY-077-BLA-54,piped-open-front-abaya-077,Black,54,6,FALSE
+TT-ABY-077-BLA-56,piped-open-front-abaya-077,Black,56,6,FALSE
+TT-ABY-077-BLA-58,piped-open-front-abaya-077,Black,58,6,FALSE
+TT-ABY-078-BLA-52,piped-open-front-abaya-078,Black,52,6,FALSE
+TT-ABY-078-BLA-54,piped-open-front-abaya-078,Black,54,6,FALSE
+TT-ABY-078-BLA-56,piped-open-front-abaya-078,Black,56,6,FALSE
+TT-ABY-078-BLA-58,piped-open-front-abaya-078,Black,58,6,FALSE
+TT-ABY-079-BLA-52,piped-open-front-abaya-079,Black,52,6,FALSE
+TT-ABY-079-BLA-54,piped-open-front-abaya-079,Black,54,6,FALSE
+TT-ABY-079-BLA-56,piped-open-front-abaya-079,Black,56,6,FALSE
+TT-ABY-079-BLA-58,piped-open-front-abaya-079,Black,58,6,FALSE
+TT-ABY-080-BLA-52,piped-open-front-abaya-080,Black,52,6,FALSE
+TT-ABY-080-BLA-54,piped-open-front-abaya-080,Black,54,6,FALSE
+TT-ABY-080-BLA-56,piped-open-front-abaya-080,Black,56,6,FALSE
+TT-ABY-080-BLA-58,piped-open-front-abaya-080,Black,58,6,FALSE
+TT-ABY-081-BLA-52,piped-open-front-abaya-081,Black,52,6,FALSE
+TT-ABY-081-BLA-54,piped-open-front-abaya-081,Black,54,6,FALSE
+TT-ABY-081-BLA-56,piped-open-front-abaya-081,Black,56,6,FALSE
+TT-ABY-081-BLA-58,piped-open-front-abaya-081,Black,58,6,FALSE
+TT-ABY-082-PEA-52,soft-drape-abaya-082,Peach,52,6,FALSE
+TT-ABY-082-PEA-54,soft-drape-abaya-082,Peach,54,6,FALSE
+TT-ABY-082-PEA-56,soft-drape-abaya-082,Peach,56,6,FALSE
+TT-ABY-082-PEA-58,soft-drape-abaya-082,Peach,58,6,FALSE
+TT-ABY-083-BLU-52,soft-drape-abaya-083,Blush,52,6,FALSE
+TT-ABY-083-BLU-54,soft-drape-abaya-083,Blush,54,6,FALSE
+TT-ABY-083-BLU-56,soft-drape-abaya-083,Blush,56,6,FALSE
+TT-ABY-083-BLU-58,soft-drape-abaya-083,Blush,58,6,FALSE
+TT-ABY-084-MAR-52,soft-drape-abaya-084,Maroon,52,6,FALSE
+TT-ABY-084-MAR-54,soft-drape-abaya-084,Maroon,54,6,FALSE
+TT-ABY-084-MAR-56,soft-drape-abaya-084,Maroon,56,6,FALSE
+TT-ABY-084-MAR-58,soft-drape-abaya-084,Maroon,58,6,FALSE
+TT-ABY-085-ROS-52,soft-drape-abaya-085,Rose,52,6,FALSE
+TT-ABY-085-ROS-54,soft-drape-abaya-085,Rose,54,6,FALSE
+TT-ABY-085-ROS-56,soft-drape-abaya-085,Rose,56,6,FALSE
+TT-ABY-085-ROS-58,soft-drape-abaya-085,Rose,58,6,FALSE
+TT-ABY-086-BLA-52,zip-neck-abaya-086,Black,52,6,FALSE
+TT-ABY-086-BLA-54,zip-neck-abaya-086,Black,54,6,FALSE
+TT-ABY-086-BLA-56,zip-neck-abaya-086,Black,56,6,FALSE
+TT-ABY-086-BLA-58,zip-neck-abaya-086,Black,58,6,FALSE
+TT-ABY-087-DB-52,zip-neck-abaya-087,Dusty Blue,52,6,FALSE
+TT-ABY-087-DB-54,zip-neck-abaya-087,Dusty Blue,54,6,FALSE
+TT-ABY-087-DB-56,zip-neck-abaya-087,Dusty Blue,56,6,FALSE
+TT-ABY-087-DB-58,zip-neck-abaya-087,Dusty Blue,58,6,FALSE
+TT-ABY-088-AUB-52,zip-neck-abaya-088,Aubergine,52,6,FALSE
+TT-ABY-088-AUB-54,zip-neck-abaya-088,Aubergine,54,6,FALSE
+TT-ABY-088-AUB-56,zip-neck-abaya-088,Aubergine,56,6,FALSE
+TT-ABY-088-AUB-58,zip-neck-abaya-088,Aubergine,58,6,FALSE
+TT-ABY-089-FOR-52,zip-neck-abaya-089,Forest,52,6,FALSE
+TT-ABY-089-FOR-54,zip-neck-abaya-089,Forest,54,6,FALSE
+TT-ABY-089-FOR-56,zip-neck-abaya-089,Forest,56,6,FALSE
+TT-ABY-089-FOR-58,zip-neck-abaya-089,Forest,58,6,FALSE
+TT-ABY-090-SAG-52,zip-neck-abaya-090,Sage,52,6,FALSE
+TT-ABY-090-SAG-54,zip-neck-abaya-090,Sage,54,6,FALSE
+TT-ABY-090-SAG-56,zip-neck-abaya-090,Sage,56,6,FALSE
+TT-ABY-090-SAG-58,zip-neck-abaya-090,Sage,58,6,FALSE
+TT-ABY-091-MOC-52,zip-neck-abaya-091,Mocha,52,6,FALSE
+TT-ABY-091-MOC-54,zip-neck-abaya-091,Mocha,54,6,FALSE
+TT-ABY-091-MOC-56,zip-neck-abaya-091,Mocha,56,6,FALSE
+TT-ABY-091-MOC-58,zip-neck-abaya-091,Mocha,58,6,FALSE
+TT-ABY-092-MOC-52,butterfly-abaya-092,Mocha,52,6,FALSE
+TT-ABY-092-MOC-54,butterfly-abaya-092,Mocha,54,6,FALSE
+TT-ABY-092-MOC-56,butterfly-abaya-092,Mocha,56,6,FALSE
+TT-ABY-092-MOC-58,butterfly-abaya-092,Mocha,58,6,FALSE
+TT-ABY-093-BLA-52,butterfly-abaya-093,Black,52,6,FALSE
+TT-ABY-093-BLA-54,butterfly-abaya-093,Black,54,6,FALSE
+TT-ABY-093-BLA-56,butterfly-abaya-093,Black,56,6,FALSE
+TT-ABY-093-BLA-58,butterfly-abaya-093,Black,58,6,FALSE
+TT-ABY-094-SLA-52,butterfly-abaya-094,Slate,52,6,FALSE
+TT-ABY-094-SLA-54,butterfly-abaya-094,Slate,54,6,FALSE
+TT-ABY-094-SLA-56,butterfly-abaya-094,Slate,56,6,FALSE
+TT-ABY-094-SLA-58,butterfly-abaya-094,Slate,58,6,FALSE
+TT-ABY-095-SLA-52,butterfly-abaya-095,Slate,52,6,FALSE
+TT-ABY-095-SLA-54,butterfly-abaya-095,Slate,54,6,FALSE
+TT-ABY-095-SLA-56,butterfly-abaya-095,Slate,56,6,FALSE
+TT-ABY-095-SLA-58,butterfly-abaya-095,Slate,58,6,FALSE
+TT-ABY-096-MAU-52,butterfly-abaya-096,Mauve,52,6,FALSE
+TT-ABY-096-MAU-54,butterfly-abaya-096,Mauve,54,6,FALSE
+TT-ABY-096-MAU-56,butterfly-abaya-096,Mauve,56,6,FALSE
+TT-ABY-096-MAU-58,butterfly-abaya-096,Mauve,58,6,FALSE
+TT-ABY-097-MAR-52,butterfly-abaya-097,Maroon,52,6,FALSE
+TT-ABY-097-MAR-54,butterfly-abaya-097,Maroon,54,6,FALSE
+TT-ABY-097-MAR-56,butterfly-abaya-097,Maroon,56,6,FALSE
+TT-ABY-097-MAR-58,butterfly-abaya-097,Maroon,58,6,FALSE
+TT-ABY-098-BLA-52,embroidered-cuff-abaya-098,Black,52,6,FALSE
+TT-ABY-098-BLA-54,embroidered-cuff-abaya-098,Black,54,6,FALSE
+TT-ABY-098-BLA-56,embroidered-cuff-abaya-098,Black,56,6,FALSE
+TT-ABY-098-BLA-58,embroidered-cuff-abaya-098,Black,58,6,FALSE
+TT-ABY-099-PEA-52,embroidered-cuff-abaya-099,Peach,52,6,FALSE
+TT-ABY-099-PEA-54,embroidered-cuff-abaya-099,Peach,54,6,FALSE
+TT-ABY-099-PEA-56,embroidered-cuff-abaya-099,Peach,56,6,FALSE
+TT-ABY-099-PEA-58,embroidered-cuff-abaya-099,Peach,58,6,FALSE
+TT-ABY-100-LIM-52,embroidered-cuff-abaya-100,Lime,52,6,FALSE
+TT-ABY-100-LIM-54,embroidered-cuff-abaya-100,Lime,54,6,FALSE
+TT-ABY-100-LIM-56,embroidered-cuff-abaya-100,Lime,56,6,FALSE
+TT-ABY-100-LIM-58,embroidered-cuff-abaya-100,Lime,58,6,FALSE
+TT-ABY-101-PLU-52,embroidered-cuff-abaya-101,Plum,52,6,FALSE
+TT-ABY-101-PLU-54,embroidered-cuff-abaya-101,Plum,54,6,FALSE
+TT-ABY-101-PLU-56,embroidered-cuff-abaya-101,Plum,56,6,FALSE
+TT-ABY-101-PLU-58,embroidered-cuff-abaya-101,Plum,58,6,FALSE
+TT-ABY-102-MAR-52,embroidered-cuff-abaya-102,Maroon,52,6,FALSE
+TT-ABY-102-MAR-54,embroidered-cuff-abaya-102,Maroon,54,6,FALSE
+TT-ABY-102-MAR-56,embroidered-cuff-abaya-102,Maroon,56,6,FALSE
+TT-ABY-102-MAR-58,embroidered-cuff-abaya-102,Maroon,58,6,FALSE
+TT-ABY-103-DB-52,embroidered-cuff-abaya-103,Dusty Blue,52,6,FALSE
+TT-ABY-103-DB-54,embroidered-cuff-abaya-103,Dusty Blue,54,6,FALSE
+TT-ABY-103-DB-56,embroidered-cuff-abaya-103,Dusty Blue,56,6,FALSE
+TT-ABY-103-DB-58,embroidered-cuff-abaya-103,Dusty Blue,58,6,FALSE
+TT-ABY-104-WHI-52,embroidered-cuff-abaya-104,White,52,6,FALSE
+TT-ABY-104-WHI-54,embroidered-cuff-abaya-104,White,54,6,FALSE
+TT-ABY-104-WHI-56,embroidered-cuff-abaya-104,White,56,6,FALSE
+TT-ABY-104-WHI-58,embroidered-cuff-abaya-104,White,58,6,FALSE
+TT-ABY-105-WHI-52,embroidered-cuff-abaya-105,White,52,6,FALSE
+TT-ABY-105-WHI-54,embroidered-cuff-abaya-105,White,54,6,FALSE
+TT-ABY-105-WHI-56,embroidered-cuff-abaya-105,White,56,6,FALSE
+TT-ABY-105-WHI-58,embroidered-cuff-abaya-105,White,58,6,FALSE
+TT-ABY-106-RUS-52,embroidered-cuff-abaya-106,Rust,52,6,FALSE
+TT-ABY-106-RUS-54,embroidered-cuff-abaya-106,Rust,54,6,FALSE
+TT-ABY-106-RUS-56,embroidered-cuff-abaya-106,Rust,56,6,FALSE
+TT-ABY-106-RUS-58,embroidered-cuff-abaya-106,Rust,58,6,FALSE
+TT-ABY-107-MIN-52,embroidered-cuff-abaya-107,Mint,52,6,FALSE
+TT-ABY-107-MIN-54,embroidered-cuff-abaya-107,Mint,54,6,FALSE
+TT-ABY-107-MIN-56,embroidered-cuff-abaya-107,Mint,56,6,FALSE
+TT-ABY-107-MIN-58,embroidered-cuff-abaya-107,Mint,58,6,FALSE
+TT-ABY-108-DP-52,embroidered-cuff-abaya-108,Dusty Pink,52,6,FALSE
+TT-ABY-108-DP-54,embroidered-cuff-abaya-108,Dusty Pink,54,6,FALSE
+TT-ABY-108-DP-56,embroidered-cuff-abaya-108,Dusty Pink,56,6,FALSE
+TT-ABY-108-DP-58,embroidered-cuff-abaya-108,Dusty Pink,58,6,FALSE
+TT-ABY-109-CHA-52,embellished-butterfly-abaya-109,Charcoal,52,6,FALSE
+TT-ABY-109-CHA-54,embellished-butterfly-abaya-109,Charcoal,54,6,FALSE
+TT-ABY-109-CHA-56,embellished-butterfly-abaya-109,Charcoal,56,6,FALSE
+TT-ABY-109-CHA-58,embellished-butterfly-abaya-109,Charcoal,58,6,FALSE
+TT-ABY-110-PLU-52,embellished-butterfly-abaya-110,Plum,52,6,FALSE
+TT-ABY-110-PLU-54,embellished-butterfly-abaya-110,Plum,54,6,FALSE
+TT-ABY-110-PLU-56,embellished-butterfly-abaya-110,Plum,56,6,FALSE
+TT-ABY-110-PLU-58,embellished-butterfly-abaya-110,Plum,58,6,FALSE
+TT-ABY-111-SAN-52,embellished-butterfly-abaya-111,Sand,52,6,FALSE
+TT-ABY-111-SAN-54,embellished-butterfly-abaya-111,Sand,54,6,FALSE
+TT-ABY-111-SAN-56,embellished-butterfly-abaya-111,Sand,56,6,FALSE
+TT-ABY-111-SAN-58,embellished-butterfly-abaya-111,Sand,58,6,FALSE
+TT-ABY-112-SIL-52,embellished-butterfly-abaya-112,Silver,52,6,FALSE
+TT-ABY-112-SIL-54,embellished-butterfly-abaya-112,Silver,54,6,FALSE
+TT-ABY-112-SIL-56,embellished-butterfly-abaya-112,Silver,56,6,FALSE
+TT-ABY-112-SIL-58,embellished-butterfly-abaya-112,Silver,58,6,FALSE
+TT-ABY-113-BLA-52,embellished-butterfly-abaya-113,Black,52,6,FALSE
+TT-ABY-113-BLA-54,embellished-butterfly-abaya-113,Black,54,6,FALSE
+TT-ABY-113-BLA-56,embellished-butterfly-abaya-113,Black,56,6,FALSE
+TT-ABY-113-BLA-58,embellished-butterfly-abaya-113,Black,58,6,FALSE
+TT-ABY-114-SIL-52,embellished-butterfly-abaya-114,Silver,52,6,FALSE
+TT-ABY-114-SIL-54,embellished-butterfly-abaya-114,Silver,54,6,FALSE
+TT-ABY-114-SIL-56,embellished-butterfly-abaya-114,Silver,56,6,FALSE
+TT-ABY-114-SIL-58,embellished-butterfly-abaya-114,Silver,58,6,FALSE
+TT-ABY-115-CHO-52,embellished-butterfly-abaya-115,Chocolate,52,6,FALSE
+TT-ABY-115-CHO-54,embellished-butterfly-abaya-115,Chocolate,54,6,FALSE
+TT-ABY-115-CHO-56,embellished-butterfly-abaya-115,Chocolate,56,6,FALSE
+TT-ABY-115-CHO-58,embellished-butterfly-abaya-115,Chocolate,58,6,FALSE
+TT-ABY-116-BLA-52,embellished-butterfly-abaya-116,Black,52,6,FALSE
+TT-ABY-116-BLA-54,embellished-butterfly-abaya-116,Black,54,6,FALSE
+TT-ABY-116-BLA-56,embellished-butterfly-abaya-116,Black,56,6,FALSE
+TT-ABY-116-BLA-58,embellished-butterfly-abaya-116,Black,58,6,FALSE
+TT-ABY-117-EME-52,embellished-butterfly-abaya-117,Emerald,52,6,FALSE
+TT-ABY-117-EME-54,embellished-butterfly-abaya-117,Emerald,54,6,FALSE
+TT-ABY-117-EME-56,embellished-butterfly-abaya-117,Emerald,56,6,FALSE
+TT-ABY-117-EME-58,embellished-butterfly-abaya-117,Emerald,58,6,FALSE
+TT-ABY-118-SLA-52,embellished-butterfly-abaya-118,Slate,52,6,FALSE
+TT-ABY-118-SLA-54,embellished-butterfly-abaya-118,Slate,54,6,FALSE
+TT-ABY-118-SLA-56,embellished-butterfly-abaya-118,Slate,56,6,FALSE
+TT-ABY-118-SLA-58,embellished-butterfly-abaya-118,Slate,58,6,FALSE
+TT-ABY-119-SLA-52,niqab-set-abaya-119,Slate,52,6,FALSE
+TT-ABY-119-SLA-54,niqab-set-abaya-119,Slate,54,6,FALSE
+TT-ABY-119-SLA-56,niqab-set-abaya-119,Slate,56,6,FALSE
+TT-ABY-119-SLA-58,niqab-set-abaya-119,Slate,58,6,FALSE
+TT-ABY-120-BLA-52,niqab-set-abaya-120,Black,52,6,FALSE
+TT-ABY-120-BLA-54,niqab-set-abaya-120,Black,54,6,FALSE
+TT-ABY-120-BLA-56,niqab-set-abaya-120,Black,56,6,FALSE
+TT-ABY-120-BLA-58,niqab-set-abaya-120,Black,58,6,FALSE
+TT-ABY-121-CAM-52,niqab-set-abaya-121,Camel,52,6,FALSE
+TT-ABY-121-CAM-54,niqab-set-abaya-121,Camel,54,6,FALSE
+TT-ABY-121-CAM-56,niqab-set-abaya-121,Camel,56,6,FALSE
+TT-ABY-121-CAM-58,niqab-set-abaya-121,Camel,58,6,FALSE
+TT-ABY-122-BLU-52,niqab-set-abaya-122,Blush,52,6,FALSE
+TT-ABY-122-BLU-54,niqab-set-abaya-122,Blush,54,6,FALSE
+TT-ABY-122-BLU-56,niqab-set-abaya-122,Blush,56,6,FALSE
+TT-ABY-122-BLU-58,niqab-set-abaya-122,Blush,58,6,FALSE
+TT-ABY-123-WHI-52,niqab-set-abaya-123,White,52,6,FALSE
+TT-ABY-123-WHI-54,niqab-set-abaya-123,White,54,6,FALSE
+TT-ABY-123-WHI-56,niqab-set-abaya-123,White,56,6,FALSE
+TT-ABY-123-WHI-58,niqab-set-abaya-123,White,58,6,FALSE
+TT-ABY-124-BLA-52,niqab-set-abaya-124,Black,52,6,FALSE
+TT-ABY-124-BLA-54,niqab-set-abaya-124,Black,54,6,FALSE
+TT-ABY-124-BLA-56,niqab-set-abaya-124,Black,56,6,FALSE
+TT-ABY-124-BLA-58,niqab-set-abaya-124,Black,58,6,FALSE
+TT-ABY-125-DP-52,niqab-set-abaya-125,Dusty Pink,52,6,FALSE
+TT-ABY-125-DP-54,niqab-set-abaya-125,Dusty Pink,54,6,FALSE
+TT-ABY-125-DP-56,niqab-set-abaya-125,Dusty Pink,56,6,FALSE
+TT-ABY-125-DP-58,niqab-set-abaya-125,Dusty Pink,58,6,FALSE
+TT-ABY-126-AUB-52,niqab-set-abaya-126,Aubergine,52,6,FALSE
+TT-ABY-126-AUB-54,niqab-set-abaya-126,Aubergine,54,6,FALSE
+TT-ABY-126-AUB-56,niqab-set-abaya-126,Aubergine,56,6,FALSE
+TT-ABY-126-AUB-58,niqab-set-abaya-126,Aubergine,58,6,FALSE
+TT-ABY-127-BEI-52,everyday-abaya-127,Beige,52,6,FALSE
+TT-ABY-127-BEI-54,everyday-abaya-127,Beige,54,6,FALSE
+TT-ABY-127-BEI-56,everyday-abaya-127,Beige,56,6,FALSE
+TT-ABY-127-BEI-58,everyday-abaya-127,Beige,58,6,FALSE
+TT-ABY-128-SAG-52,everyday-abaya-128,Sage,52,6,FALSE
+TT-ABY-128-SAG-54,everyday-abaya-128,Sage,54,6,FALSE
+TT-ABY-128-SAG-56,everyday-abaya-128,Sage,56,6,FALSE
+TT-ABY-128-SAG-58,everyday-abaya-128,Sage,58,6,FALSE
+TT-ABY-129-DB-52,everyday-abaya-129,Dusty Blue,52,6,FALSE
+TT-ABY-129-DB-54,everyday-abaya-129,Dusty Blue,54,6,FALSE
+TT-ABY-129-DB-56,everyday-abaya-129,Dusty Blue,56,6,FALSE
+TT-ABY-129-DB-58,everyday-abaya-129,Dusty Blue,58,6,FALSE
+TT-ABY-130-MAR-52,everyday-abaya-130,Maroon,52,6,FALSE
+TT-ABY-130-MAR-54,everyday-abaya-130,Maroon,54,6,FALSE
+TT-ABY-130-MAR-56,everyday-abaya-130,Maroon,56,6,FALSE
+TT-ABY-130-MAR-58,everyday-abaya-130,Maroon,58,6,FALSE
+TT-ABY-131-MIN-52,everyday-abaya-131,Mint,52,6,FALSE
+TT-ABY-131-MIN-54,everyday-abaya-131,Mint,54,6,FALSE
+TT-ABY-131-MIN-56,everyday-abaya-131,Mint,56,6,FALSE
+TT-ABY-131-MIN-58,everyday-abaya-131,Mint,58,6,FALSE
+TT-ABY-132-MOS-52,everyday-abaya-132,Moss,52,6,FALSE
+TT-ABY-132-MOS-54,everyday-abaya-132,Moss,54,6,FALSE
+TT-ABY-132-MOS-56,everyday-abaya-132,Moss,56,6,FALSE
+TT-ABY-132-MOS-58,everyday-abaya-132,Moss,58,6,FALSE
+TT-ABY-133-BLA-52,flared-cuff-abaya-133,Black,52,6,FALSE
+TT-ABY-133-BLA-54,flared-cuff-abaya-133,Black,54,6,FALSE
+TT-ABY-133-BLA-56,flared-cuff-abaya-133,Black,56,6,FALSE
+TT-ABY-133-BLA-58,flared-cuff-abaya-133,Black,58,6,FALSE
+TT-ABY-134-TEA-52,flared-cuff-abaya-134,Teal,52,6,FALSE
+TT-ABY-134-TEA-54,flared-cuff-abaya-134,Teal,54,6,FALSE
+TT-ABY-134-TEA-56,flared-cuff-abaya-134,Teal,56,6,FALSE
+TT-ABY-134-TEA-58,flared-cuff-abaya-134,Teal,58,6,FALSE
+TT-ABY-135-PLU-52,flared-cuff-abaya-135,Plum,52,6,FALSE
+TT-ABY-135-PLU-54,flared-cuff-abaya-135,Plum,54,6,FALSE
+TT-ABY-135-PLU-56,flared-cuff-abaya-135,Plum,56,6,FALSE
+TT-ABY-135-PLU-58,flared-cuff-abaya-135,Plum,58,6,FALSE
+TT-ABY-136-FOR-52,flared-cuff-abaya-136,Forest,52,6,FALSE
+TT-ABY-136-FOR-54,flared-cuff-abaya-136,Forest,54,6,FALSE
+TT-ABY-136-FOR-56,flared-cuff-abaya-136,Forest,56,6,FALSE
+TT-ABY-136-FOR-58,flared-cuff-abaya-136,Forest,58,6,FALSE
+TT-ABY-137-NAV-52,flared-cuff-abaya-137,Navy,52,6,FALSE
+TT-ABY-137-NAV-54,flared-cuff-abaya-137,Navy,54,6,FALSE
+TT-ABY-137-NAV-56,flared-cuff-abaya-137,Navy,56,6,FALSE
+TT-ABY-137-NAV-58,flared-cuff-abaya-137,Navy,58,6,FALSE
+TT-ABY-138-AUB-52,flared-cuff-abaya-138,Aubergine,52,6,FALSE
+TT-ABY-138-AUB-54,flared-cuff-abaya-138,Aubergine,54,6,FALSE
+TT-ABY-138-AUB-56,flared-cuff-abaya-138,Aubergine,56,6,FALSE
+TT-ABY-138-AUB-58,flared-cuff-abaya-138,Aubergine,58,6,FALSE
+TT-ABY-139-SAG-52,floral-embroidered-abaya-139,Sage,52,6,FALSE
+TT-ABY-139-SAG-54,floral-embroidered-abaya-139,Sage,54,6,FALSE
+TT-ABY-139-SAG-56,floral-embroidered-abaya-139,Sage,56,6,FALSE
+TT-ABY-139-SAG-58,floral-embroidered-abaya-139,Sage,58,6,FALSE
+TT-ABY-140-MIN-52,floral-embroidered-abaya-140,Mint,52,6,FALSE
+TT-ABY-140-MIN-54,floral-embroidered-abaya-140,Mint,54,6,FALSE
+TT-ABY-140-MIN-56,floral-embroidered-abaya-140,Mint,56,6,FALSE
+TT-ABY-140-MIN-58,floral-embroidered-abaya-140,Mint,58,6,FALSE
+TT-ABY-141-DB-52,floral-embroidered-abaya-141,Dusty Blue,52,6,FALSE
+TT-ABY-141-DB-54,floral-embroidered-abaya-141,Dusty Blue,54,6,FALSE
+TT-ABY-141-DB-56,floral-embroidered-abaya-141,Dusty Blue,56,6,FALSE
+TT-ABY-141-DB-58,floral-embroidered-abaya-141,Dusty Blue,58,6,FALSE
+TT-ABY-142-MAU-52,floral-embroidered-abaya-142,Mauve,52,6,FALSE
+TT-ABY-142-MAU-54,floral-embroidered-abaya-142,Mauve,54,6,FALSE
+TT-ABY-142-MAU-56,floral-embroidered-abaya-142,Mauve,56,6,FALSE
+TT-ABY-142-MAU-58,floral-embroidered-abaya-142,Mauve,58,6,FALSE
+TT-ABY-143-PLU-52,floral-embroidered-abaya-143,Plum,52,6,FALSE
+TT-ABY-143-PLU-54,floral-embroidered-abaya-143,Plum,54,6,FALSE
+TT-ABY-143-PLU-56,floral-embroidered-abaya-143,Plum,56,6,FALSE
+TT-ABY-143-PLU-58,floral-embroidered-abaya-143,Plum,58,6,FALSE
+TT-ABY-144-MAR-52,floral-embroidered-abaya-144,Maroon,52,6,FALSE
+TT-ABY-144-MAR-54,floral-embroidered-abaya-144,Maroon,54,6,FALSE
+TT-ABY-144-MAR-56,floral-embroidered-abaya-144,Maroon,56,6,FALSE
+TT-ABY-144-MAR-58,floral-embroidered-abaya-144,Maroon,58,6,FALSE
+TT-ABY-145-PEA-52,floral-embroidered-abaya-145,Peach,52,6,FALSE
+TT-ABY-145-PEA-54,floral-embroidered-abaya-145,Peach,54,6,FALSE
+TT-ABY-145-PEA-56,floral-embroidered-abaya-145,Peach,56,6,FALSE
+TT-ABY-145-PEA-58,floral-embroidered-abaya-145,Peach,58,6,FALSE
+TT-ABY-146-MAR-52,niqab-cape-abaya-146,Maroon,52,6,FALSE
+TT-ABY-146-MAR-54,niqab-cape-abaya-146,Maroon,54,6,FALSE
+TT-ABY-146-MAR-56,niqab-cape-abaya-146,Maroon,56,6,FALSE
+TT-ABY-146-MAR-58,niqab-cape-abaya-146,Maroon,58,6,FALSE
+TT-ABY-147-NAV-52,niqab-cape-abaya-147,Navy,52,6,FALSE
+TT-ABY-147-NAV-54,niqab-cape-abaya-147,Navy,54,6,FALSE
+TT-ABY-147-NAV-56,niqab-cape-abaya-147,Navy,56,6,FALSE
+TT-ABY-147-NAV-58,niqab-cape-abaya-147,Navy,58,6,FALSE
+TT-ABY-148-CHO-52,niqab-cape-abaya-148,Chocolate,52,6,FALSE
+TT-ABY-148-CHO-54,niqab-cape-abaya-148,Chocolate,54,6,FALSE
+TT-ABY-148-CHO-56,niqab-cape-abaya-148,Chocolate,56,6,FALSE
+TT-ABY-148-CHO-58,niqab-cape-abaya-148,Chocolate,58,6,FALSE
+TT-ABY-149-GRE-52,niqab-cape-abaya-149,Grey,52,6,FALSE
+TT-ABY-149-GRE-54,niqab-cape-abaya-149,Grey,54,6,FALSE
+TT-ABY-149-GRE-56,niqab-cape-abaya-149,Grey,56,6,FALSE
+TT-ABY-149-GRE-58,niqab-cape-abaya-149,Grey,58,6,FALSE
+TT-ABY-150-PLU-52,niqab-cape-abaya-150,Plum,52,6,FALSE
+TT-ABY-150-PLU-54,niqab-cape-abaya-150,Plum,54,6,FALSE
+TT-ABY-150-PLU-56,niqab-cape-abaya-150,Plum,56,6,FALSE
+TT-ABY-150-PLU-58,niqab-cape-abaya-150,Plum,58,6,FALSE
+TT-ABY-151-FOR-52,niqab-cape-abaya-151,Forest,52,6,FALSE
+TT-ABY-151-FOR-54,niqab-cape-abaya-151,Forest,54,6,FALSE
+TT-ABY-151-FOR-56,niqab-cape-abaya-151,Forest,56,6,FALSE
+TT-ABY-151-FOR-58,niqab-cape-abaya-151,Forest,58,6,FALSE
+TT-ABY-152-GRE-52,niqab-cape-abaya-152,Grey,52,6,FALSE
+TT-ABY-152-GRE-54,niqab-cape-abaya-152,Grey,54,6,FALSE
+TT-ABY-152-GRE-56,niqab-cape-abaya-152,Grey,56,6,FALSE
+TT-ABY-152-GRE-58,niqab-cape-abaya-152,Grey,58,6,FALSE
+TT-ABY-153-RB-52,niqab-cape-abaya-153,Royal Blue,52,6,FALSE
+TT-ABY-153-RB-54,niqab-cape-abaya-153,Royal Blue,54,6,FALSE
+TT-ABY-153-RB-56,niqab-cape-abaya-153,Royal Blue,56,6,FALSE
+TT-ABY-153-RB-58,niqab-cape-abaya-153,Royal Blue,58,6,FALSE
+TT-ABY-154-WHI-52,niqab-cape-abaya-154,White,52,6,FALSE
+TT-ABY-154-WHI-54,niqab-cape-abaya-154,White,54,6,FALSE
+TT-ABY-154-WHI-56,niqab-cape-abaya-154,White,56,6,FALSE
+TT-ABY-154-WHI-58,niqab-cape-abaya-154,White,58,6,FALSE
+TT-ABY-155-SAN-52,niqab-cape-abaya-155,Sand,52,6,FALSE
+TT-ABY-155-SAN-54,niqab-cape-abaya-155,Sand,54,6,FALSE
+TT-ABY-155-SAN-56,niqab-cape-abaya-155,Sand,56,6,FALSE
+TT-ABY-155-SAN-58,niqab-cape-abaya-155,Sand,58,6,FALSE
+TT-ABY-156-EME-52,niqab-cape-abaya-156,Emerald,52,6,FALSE
+TT-ABY-156-EME-54,niqab-cape-abaya-156,Emerald,54,6,FALSE
+TT-ABY-156-EME-56,niqab-cape-abaya-156,Emerald,56,6,FALSE
+TT-ABY-156-EME-58,niqab-cape-abaya-156,Emerald,58,6,FALSE
+TT-ABY-157-RB-52,niqab-cape-abaya-157,Royal Blue,52,6,FALSE
+TT-ABY-157-RB-54,niqab-cape-abaya-157,Royal Blue,54,6,FALSE
+TT-ABY-157-RB-56,niqab-cape-abaya-157,Royal Blue,56,6,FALSE
+TT-ABY-157-RB-58,niqab-cape-abaya-157,Royal Blue,58,6,FALSE
+TT-ABY-158-TUR-52,niqab-cape-abaya-158,Turquoise,52,6,FALSE
+TT-ABY-158-TUR-54,niqab-cape-abaya-158,Turquoise,54,6,FALSE
+TT-ABY-158-TUR-56,niqab-cape-abaya-158,Turquoise,56,6,FALSE
+TT-ABY-158-TUR-58,niqab-cape-abaya-158,Turquoise,58,6,FALSE
+TT-ABY-159-MAR-52,niqab-cape-abaya-159,Maroon,52,6,FALSE
+TT-ABY-159-MAR-54,niqab-cape-abaya-159,Maroon,54,6,FALSE
+TT-ABY-159-MAR-56,niqab-cape-abaya-159,Maroon,56,6,FALSE
+TT-ABY-159-MAR-58,niqab-cape-abaya-159,Maroon,58,6,FALSE
+TT-ABY-160-FOR-52,niqab-cape-abaya-160,Forest,52,6,FALSE
+TT-ABY-160-FOR-54,niqab-cape-abaya-160,Forest,54,6,FALSE
+TT-ABY-160-FOR-56,niqab-cape-abaya-160,Forest,56,6,FALSE
+TT-ABY-160-FOR-58,niqab-cape-abaya-160,Forest,58,6,FALSE
+TT-ABY-161-CHO-52,niqab-cape-abaya-161,Chocolate,52,6,FALSE
+TT-ABY-161-CHO-54,niqab-cape-abaya-161,Chocolate,54,6,FALSE
+TT-ABY-161-CHO-56,niqab-cape-abaya-161,Chocolate,56,6,FALSE
+TT-ABY-161-CHO-58,niqab-cape-abaya-161,Chocolate,58,6,FALSE
+TT-ABY-162-PLU-52,niqab-cape-abaya-162,Plum,52,6,FALSE
+TT-ABY-162-PLU-54,niqab-cape-abaya-162,Plum,54,6,FALSE
+TT-ABY-162-PLU-56,niqab-cape-abaya-162,Plum,56,6,FALSE
+TT-ABY-162-PLU-58,niqab-cape-abaya-162,Plum,58,6,FALSE
+TT-ABY-163-BLA-52,hooded-abaya-163,Black,52,6,FALSE
+TT-ABY-163-BLA-54,hooded-abaya-163,Black,54,6,FALSE
+TT-ABY-163-BLA-56,hooded-abaya-163,Black,56,6,FALSE
+TT-ABY-163-BLA-58,hooded-abaya-163,Black,58,6,FALSE
+TT-ABY-164-SB-52,hooded-abaya-164,Sky Blue,52,6,FALSE
+TT-ABY-164-SB-54,hooded-abaya-164,Sky Blue,54,6,FALSE
+TT-ABY-164-SB-56,hooded-abaya-164,Sky Blue,56,6,FALSE
+TT-ABY-164-SB-58,hooded-abaya-164,Sky Blue,58,6,FALSE
+TT-ABY-165-LIL-52,hooded-abaya-165,Lilac,52,6,FALSE
+TT-ABY-165-LIL-54,hooded-abaya-165,Lilac,54,6,FALSE
+TT-ABY-165-LIL-56,hooded-abaya-165,Lilac,56,6,FALSE
+TT-ABY-165-LIL-58,hooded-abaya-165,Lilac,58,6,FALSE
+TT-ABY-166-DP-52,hooded-abaya-166,Dusty Pink,52,6,FALSE
+TT-ABY-166-DP-54,hooded-abaya-166,Dusty Pink,54,6,FALSE
+TT-ABY-166-DP-56,hooded-abaya-166,Dusty Pink,56,6,FALSE
+TT-ABY-166-DP-58,hooded-abaya-166,Dusty Pink,58,6,FALSE
+TT-ABY-167-BUR-52,hooded-abaya-167,Burgundy,52,6,FALSE
+TT-ABY-167-BUR-54,hooded-abaya-167,Burgundy,54,6,FALSE
+TT-ABY-167-BUR-56,hooded-abaya-167,Burgundy,56,6,FALSE
+TT-ABY-167-BUR-58,hooded-abaya-167,Burgundy,58,6,FALSE
+TT-ABY-168-NAV-52,hooded-abaya-168,Navy,52,6,FALSE
+TT-ABY-168-NAV-54,hooded-abaya-168,Navy,54,6,FALSE
+TT-ABY-168-NAV-56,hooded-abaya-168,Navy,56,6,FALSE
+TT-ABY-168-NAV-58,hooded-abaya-168,Navy,58,6,FALSE
+TT-ABY-169-MIN-52,hooded-abaya-169,Mint,52,6,FALSE
+TT-ABY-169-MIN-54,hooded-abaya-169,Mint,54,6,FALSE
+TT-ABY-169-MIN-56,hooded-abaya-169,Mint,56,6,FALSE
+TT-ABY-169-MIN-58,hooded-abaya-169,Mint,58,6,FALSE
+TT-ABY-170-AUB-52,hooded-abaya-170,Aubergine,52,6,FALSE
+TT-ABY-170-AUB-54,hooded-abaya-170,Aubergine,54,6,FALSE
+TT-ABY-170-AUB-56,hooded-abaya-170,Aubergine,56,6,FALSE
+TT-ABY-170-AUB-58,hooded-abaya-170,Aubergine,58,6,FALSE
+TT-ABY-171-RUS-52,contrast-cuff-abaya-171,Rust,52,6,FALSE
+TT-ABY-171-RUS-54,contrast-cuff-abaya-171,Rust,54,6,FALSE
+TT-ABY-171-RUS-56,contrast-cuff-abaya-171,Rust,56,6,FALSE
+TT-ABY-171-RUS-58,contrast-cuff-abaya-171,Rust,58,6,FALSE
+TT-ABY-172-CAM-52,contrast-cuff-abaya-172,Camel,52,6,FALSE
+TT-ABY-172-CAM-54,contrast-cuff-abaya-172,Camel,54,6,FALSE
+TT-ABY-172-CAM-56,contrast-cuff-abaya-172,Camel,56,6,FALSE
+TT-ABY-172-CAM-58,contrast-cuff-abaya-172,Camel,58,6,FALSE
+TT-ABY-173-EME-52,contrast-cuff-abaya-173,Emerald,52,6,FALSE
+TT-ABY-173-EME-54,contrast-cuff-abaya-173,Emerald,54,6,FALSE
+TT-ABY-173-EME-56,contrast-cuff-abaya-173,Emerald,56,6,FALSE
+TT-ABY-173-EME-58,contrast-cuff-abaya-173,Emerald,58,6,FALSE
+TT-ABY-174-OLI-52,contrast-cuff-abaya-174,Olive,52,6,FALSE
+TT-ABY-174-OLI-54,contrast-cuff-abaya-174,Olive,54,6,FALSE
+TT-ABY-174-OLI-56,contrast-cuff-abaya-174,Olive,56,6,FALSE
+TT-ABY-174-OLI-58,contrast-cuff-abaya-174,Olive,58,6,FALSE
+TT-ABY-175-IVO-52,contrast-cuff-abaya-175,Ivory,52,6,FALSE
+TT-ABY-175-IVO-54,contrast-cuff-abaya-175,Ivory,54,6,FALSE
+TT-ABY-175-IVO-56,contrast-cuff-abaya-175,Ivory,56,6,FALSE
+TT-ABY-175-IVO-58,contrast-cuff-abaya-175,Ivory,58,6,FALSE
+TT-ABY-176-BUR-52,contrast-cuff-abaya-176,Burgundy,52,6,FALSE
+TT-ABY-176-BUR-54,contrast-cuff-abaya-176,Burgundy,54,6,FALSE
+TT-ABY-176-BUR-56,contrast-cuff-abaya-176,Burgundy,56,6,FALSE
+TT-ABY-176-BUR-58,contrast-cuff-abaya-176,Burgundy,58,6,FALSE
+TT-ABY-177-MOS-52,contrast-cuff-abaya-177,Moss,52,6,FALSE
+TT-ABY-177-MOS-54,contrast-cuff-abaya-177,Moss,54,6,FALSE
+TT-ABY-177-MOS-56,contrast-cuff-abaya-177,Moss,56,6,FALSE
+TT-ABY-177-MOS-58,contrast-cuff-abaya-177,Moss,58,6,FALSE
+TT-ABY-178-BLA-52,contrast-cuff-abaya-178,Black,52,6,FALSE
+TT-ABY-178-BLA-54,contrast-cuff-abaya-178,Black,54,6,FALSE
+TT-ABY-178-BLA-56,contrast-cuff-abaya-178,Black,56,6,FALSE
+TT-ABY-178-BLA-58,contrast-cuff-abaya-178,Black,58,6,FALSE
+TT-ABY-179-PLU-52,contrast-cuff-abaya-179,Plum,52,6,FALSE
+TT-ABY-179-PLU-54,contrast-cuff-abaya-179,Plum,54,6,FALSE
+TT-ABY-179-PLU-56,contrast-cuff-abaya-179,Plum,56,6,FALSE
+TT-ABY-179-PLU-58,contrast-cuff-abaya-179,Plum,58,6,FALSE
+TT-ABY-180-PLU-52,embroidered-cuff-abaya-180,Plum,52,6,FALSE
+TT-ABY-180-PLU-54,embroidered-cuff-abaya-180,Plum,54,6,FALSE
+TT-ABY-180-PLU-56,embroidered-cuff-abaya-180,Plum,56,6,FALSE
+TT-ABY-180-PLU-58,embroidered-cuff-abaya-180,Plum,58,6,FALSE
+TT-ABY-181-BLU-52,embroidered-cuff-abaya-181,Blush,52,6,FALSE
+TT-ABY-181-BLU-54,embroidered-cuff-abaya-181,Blush,54,6,FALSE
+TT-ABY-181-BLU-56,embroidered-cuff-abaya-181,Blush,56,6,FALSE
+TT-ABY-181-BLU-58,embroidered-cuff-abaya-181,Blush,58,6,FALSE
+TT-ABY-182-PB-52,embroidered-cuff-abaya-182,Powder Blue,52,6,FALSE
+TT-ABY-182-PB-54,embroidered-cuff-abaya-182,Powder Blue,54,6,FALSE
+TT-ABY-182-PB-56,embroidered-cuff-abaya-182,Powder Blue,56,6,FALSE
+TT-ABY-182-PB-58,embroidered-cuff-abaya-182,Powder Blue,58,6,FALSE
+TT-ABY-183-MAU-52,embroidered-cuff-abaya-183,Mauve,52,6,FALSE
+TT-ABY-183-MAU-54,embroidered-cuff-abaya-183,Mauve,54,6,FALSE
+TT-ABY-183-MAU-56,embroidered-cuff-abaya-183,Mauve,56,6,FALSE
+TT-ABY-183-MAU-58,embroidered-cuff-abaya-183,Mauve,58,6,FALSE
+TT-ABY-184-ROS-52,embroidered-cuff-abaya-184,Rose,52,6,FALSE
+TT-ABY-184-ROS-54,embroidered-cuff-abaya-184,Rose,54,6,FALSE
+TT-ABY-184-ROS-56,embroidered-cuff-abaya-184,Rose,56,6,FALSE
+TT-ABY-184-ROS-58,embroidered-cuff-abaya-184,Rose,58,6,FALSE
+TT-ABY-185-DB-52,embroidered-cuff-abaya-185,Dusty Blue,52,6,FALSE
+TT-ABY-185-DB-54,embroidered-cuff-abaya-185,Dusty Blue,54,6,FALSE
+TT-ABY-185-DB-56,embroidered-cuff-abaya-185,Dusty Blue,56,6,FALSE
+TT-ABY-185-DB-58,embroidered-cuff-abaya-185,Dusty Blue,58,6,FALSE
+TT-ABY-186-AUB-52,embroidered-cuff-abaya-186,Aubergine,52,6,FALSE
+TT-ABY-186-AUB-54,embroidered-cuff-abaya-186,Aubergine,54,6,FALSE
+TT-ABY-186-AUB-56,embroidered-cuff-abaya-186,Aubergine,56,6,FALSE
+TT-ABY-186-AUB-58,embroidered-cuff-abaya-186,Aubergine,58,6,FALSE
+TT-ABY-187-SAN-52,embroidered-cuff-abaya-187,Sand,52,6,FALSE
+TT-ABY-187-SAN-54,embroidered-cuff-abaya-187,Sand,54,6,FALSE
+TT-ABY-187-SAN-56,embroidered-cuff-abaya-187,Sand,56,6,FALSE
+TT-ABY-187-SAN-58,embroidered-cuff-abaya-187,Sand,58,6,FALSE
+TT-ABY-188-MAR-52,embroidered-cuff-abaya-188,Maroon,52,6,FALSE
+TT-ABY-188-MAR-54,embroidered-cuff-abaya-188,Maroon,54,6,FALSE
+TT-ABY-188-MAR-56,embroidered-cuff-abaya-188,Maroon,56,6,FALSE
+TT-ABY-188-MAR-58,embroidered-cuff-abaya-188,Maroon,58,6,FALSE
+TT-ABY-189-BLA-52,embroidered-cuff-abaya-189,Black,52,6,FALSE
+TT-ABY-189-BLA-54,embroidered-cuff-abaya-189,Black,54,6,FALSE
+TT-ABY-189-BLA-56,embroidered-cuff-abaya-189,Black,56,6,FALSE
+TT-ABY-189-BLA-58,embroidered-cuff-abaya-189,Black,58,6,FALSE
+TT-ABY-190-SLA-52,butterfly-abaya-190,Slate,52,6,FALSE
+TT-ABY-190-SLA-54,butterfly-abaya-190,Slate,54,6,FALSE
+TT-ABY-190-SLA-56,butterfly-abaya-190,Slate,56,6,FALSE
+TT-ABY-190-SLA-58,butterfly-abaya-190,Slate,58,6,FALSE
+TT-ABY-191-BLA-52,butterfly-abaya-191,Black,52,6,FALSE
+TT-ABY-191-BLA-54,butterfly-abaya-191,Black,54,6,FALSE
+TT-ABY-191-BLA-56,butterfly-abaya-191,Black,56,6,FALSE
+TT-ABY-191-BLA-58,butterfly-abaya-191,Black,58,6,FALSE
+TT-ABY-192-SAN-52,butterfly-abaya-192,Sand,52,6,FALSE
+TT-ABY-192-SAN-54,butterfly-abaya-192,Sand,54,6,FALSE
+TT-ABY-192-SAN-56,butterfly-abaya-192,Sand,56,6,FALSE
+TT-ABY-192-SAN-58,butterfly-abaya-192,Sand,58,6,FALSE
+TT-ABY-193-CHO-52,butterfly-abaya-193,Chocolate,52,6,FALSE
+TT-ABY-193-CHO-54,butterfly-abaya-193,Chocolate,54,6,FALSE
+TT-ABY-193-CHO-56,butterfly-abaya-193,Chocolate,56,6,FALSE
+TT-ABY-193-CHO-58,butterfly-abaya-193,Chocolate,58,6,FALSE
+TT-ABY-194-AUB-52,butterfly-abaya-194,Aubergine,52,6,FALSE
+TT-ABY-194-AUB-54,butterfly-abaya-194,Aubergine,54,6,FALSE
+TT-ABY-194-AUB-56,butterfly-abaya-194,Aubergine,56,6,FALSE
+TT-ABY-194-AUB-58,butterfly-abaya-194,Aubergine,58,6,FALSE
+TT-ABY-195-CAM-52,butterfly-abaya-195,Camel,52,6,FALSE
+TT-ABY-195-CAM-54,butterfly-abaya-195,Camel,54,6,FALSE
+TT-ABY-195-CAM-56,butterfly-abaya-195,Camel,56,6,FALSE
+TT-ABY-195-CAM-58,butterfly-abaya-195,Camel,58,6,FALSE
+TT-ABY-196-SAG-52,butterfly-abaya-196,Sage,52,6,FALSE
+TT-ABY-196-SAG-54,butterfly-abaya-196,Sage,54,6,FALSE
+TT-ABY-196-SAG-56,butterfly-abaya-196,Sage,56,6,FALSE
+TT-ABY-196-SAG-58,butterfly-abaya-196,Sage,58,6,FALSE
+TT-ABY-197-SAL-52,butterfly-abaya-197,Salmon,52,6,FALSE
+TT-ABY-197-SAL-54,butterfly-abaya-197,Salmon,54,6,FALSE
+TT-ABY-197-SAL-56,butterfly-abaya-197,Salmon,56,6,FALSE
+TT-ABY-197-SAL-58,butterfly-abaya-197,Salmon,58,6,FALSE
+TT-ABY-198-MAR-52,butterfly-abaya-198,Maroon,52,6,FALSE
+TT-ABY-198-MAR-54,butterfly-abaya-198,Maroon,54,6,FALSE
+TT-ABY-198-MAR-56,butterfly-abaya-198,Maroon,56,6,FALSE
+TT-ABY-198-MAR-58,butterfly-abaya-198,Maroon,58,6,FALSE
+TT-ABY-199-WHI-52,butterfly-abaya-199,White,52,6,FALSE
+TT-ABY-199-WHI-54,butterfly-abaya-199,White,54,6,FALSE
+TT-ABY-199-WHI-56,butterfly-abaya-199,White,56,6,FALSE
+TT-ABY-199-WHI-58,butterfly-abaya-199,White,58,6,FALSE
+TT-ABY-200-MAG-52,embroidered-front-abaya-200,Magenta,52,6,FALSE
+TT-ABY-200-MAG-54,embroidered-front-abaya-200,Magenta,54,6,FALSE
+TT-ABY-200-MAG-56,embroidered-front-abaya-200,Magenta,56,6,FALSE
+TT-ABY-200-MAG-58,embroidered-front-abaya-200,Magenta,58,6,FALSE
+TT-ABY-201-SAN-52,embroidered-front-abaya-201,Sand,52,6,FALSE
+TT-ABY-201-SAN-54,embroidered-front-abaya-201,Sand,54,6,FALSE
+TT-ABY-201-SAN-56,embroidered-front-abaya-201,Sand,56,6,FALSE
+TT-ABY-201-SAN-58,embroidered-front-abaya-201,Sand,58,6,FALSE
+TT-ABY-202-SAG-52,embroidered-front-abaya-202,Sage,52,6,FALSE
+TT-ABY-202-SAG-54,embroidered-front-abaya-202,Sage,54,6,FALSE
+TT-ABY-202-SAG-56,embroidered-front-abaya-202,Sage,56,6,FALSE
+TT-ABY-202-SAG-58,embroidered-front-abaya-202,Sage,58,6,FALSE
+TT-ABY-203-IND-52,embroidered-front-abaya-203,Indigo,52,6,FALSE
+TT-ABY-203-IND-54,embroidered-front-abaya-203,Indigo,54,6,FALSE
+TT-ABY-203-IND-56,embroidered-front-abaya-203,Indigo,56,6,FALSE
+TT-ABY-203-IND-58,embroidered-front-abaya-203,Indigo,58,6,FALSE
+TT-ABY-204-PEA-52,embroidered-front-abaya-204,Peach,52,6,FALSE
+TT-ABY-204-PEA-54,embroidered-front-abaya-204,Peach,54,6,FALSE
+TT-ABY-204-PEA-56,embroidered-front-abaya-204,Peach,56,6,FALSE
+TT-ABY-204-PEA-58,embroidered-front-abaya-204,Peach,58,6,FALSE
+TT-ABY-205-WHI-52,embroidered-front-abaya-205,White,52,6,FALSE
+TT-ABY-205-WHI-54,embroidered-front-abaya-205,White,54,6,FALSE
+TT-ABY-205-WHI-56,embroidered-front-abaya-205,White,56,6,FALSE
+TT-ABY-205-WHI-58,embroidered-front-abaya-205,White,58,6,FALSE
+TT-ABY-206-GRE-52,embroidered-front-abaya-206,Grey,52,6,FALSE
+TT-ABY-206-GRE-54,embroidered-front-abaya-206,Grey,54,6,FALSE
+TT-ABY-206-GRE-56,embroidered-front-abaya-206,Grey,56,6,FALSE
+TT-ABY-206-GRE-58,embroidered-front-abaya-206,Grey,58,6,FALSE
+TT-ABY-207-EME-52,embroidered-front-abaya-207,Emerald,52,6,FALSE
+TT-ABY-207-EME-54,embroidered-front-abaya-207,Emerald,54,6,FALSE
+TT-ABY-207-EME-56,embroidered-front-abaya-207,Emerald,56,6,FALSE
+TT-ABY-207-EME-58,embroidered-front-abaya-207,Emerald,58,6,FALSE
+TT-ABY-208-BEI-52,embroidered-front-abaya-208,Beige,52,6,FALSE
+TT-ABY-208-BEI-54,embroidered-front-abaya-208,Beige,54,6,FALSE
+TT-ABY-208-BEI-56,embroidered-front-abaya-208,Beige,56,6,FALSE
+TT-ABY-208-BEI-58,embroidered-front-abaya-208,Beige,58,6,FALSE
+TT-ABY-209-MIN-52,embroidered-front-abaya-209,Mint,52,6,FALSE
+TT-ABY-209-MIN-54,embroidered-front-abaya-209,Mint,54,6,FALSE
+TT-ABY-209-MIN-56,embroidered-front-abaya-209,Mint,56,6,FALSE
+TT-ABY-209-MIN-58,embroidered-front-abaya-209,Mint,58,6,FALSE
+TT-ABY-210-PB-52,embroidered-front-abaya-210,Powder Blue,52,6,FALSE
+TT-ABY-210-PB-54,embroidered-front-abaya-210,Powder Blue,54,6,FALSE
+TT-ABY-210-PB-56,embroidered-front-abaya-210,Powder Blue,56,6,FALSE
+TT-ABY-210-PB-58,embroidered-front-abaya-210,Powder Blue,58,6,FALSE
+TT-ABY-211-MIN-52,embroidered-front-abaya-211,Mint,52,6,FALSE
+TT-ABY-211-MIN-54,embroidered-front-abaya-211,Mint,54,6,FALSE
+TT-ABY-211-MIN-56,embroidered-front-abaya-211,Mint,56,6,FALSE
+TT-ABY-211-MIN-58,embroidered-front-abaya-211,Mint,58,6,FALSE
+TT-ABY-212-MAR-52,embroidered-front-abaya-212,Maroon,52,6,FALSE
+TT-ABY-212-MAR-54,embroidered-front-abaya-212,Maroon,54,6,FALSE
+TT-ABY-212-MAR-56,embroidered-front-abaya-212,Maroon,56,6,FALSE
+TT-ABY-212-MAR-58,embroidered-front-abaya-212,Maroon,58,6,FALSE
+TT-ABY-213-SAG-52,embroidered-front-abaya-213,Sage,52,6,FALSE
+TT-ABY-213-SAG-54,embroidered-front-abaya-213,Sage,54,6,FALSE
+TT-ABY-213-SAG-56,embroidered-front-abaya-213,Sage,56,6,FALSE
+TT-ABY-213-SAG-58,embroidered-front-abaya-213,Sage,58,6,FALSE
+TT-ABY-214-DP-52,contrast-cuff-abaya-214,Dusty Pink,52,6,FALSE
+TT-ABY-214-DP-54,contrast-cuff-abaya-214,Dusty Pink,54,6,FALSE
+TT-ABY-214-DP-56,contrast-cuff-abaya-214,Dusty Pink,56,6,FALSE
+TT-ABY-214-DP-58,contrast-cuff-abaya-214,Dusty Pink,58,6,FALSE
+TT-ABY-215-MAU-52,contrast-cuff-abaya-215,Mauve,52,6,FALSE
+TT-ABY-215-MAU-54,contrast-cuff-abaya-215,Mauve,54,6,FALSE
+TT-ABY-215-MAU-56,contrast-cuff-abaya-215,Mauve,56,6,FALSE
+TT-ABY-215-MAU-58,contrast-cuff-abaya-215,Mauve,58,6,FALSE
+TT-ABY-216-DB-52,contrast-cuff-abaya-216,Dusty Blue,52,6,FALSE
+TT-ABY-216-DB-54,contrast-cuff-abaya-216,Dusty Blue,54,6,FALSE
+TT-ABY-216-DB-56,contrast-cuff-abaya-216,Dusty Blue,56,6,FALSE
+TT-ABY-216-DB-58,contrast-cuff-abaya-216,Dusty Blue,58,6,FALSE
+TT-ABY-217-MAR-52,contrast-cuff-abaya-217,Maroon,52,6,FALSE
+TT-ABY-217-MAR-54,contrast-cuff-abaya-217,Maroon,54,6,FALSE
+TT-ABY-217-MAR-56,contrast-cuff-abaya-217,Maroon,56,6,FALSE
+TT-ABY-217-MAR-58,contrast-cuff-abaya-217,Maroon,58,6,FALSE
+TT-ABY-218-NAV-52,contrast-cuff-abaya-218,Navy,52,6,FALSE
+TT-ABY-218-NAV-54,contrast-cuff-abaya-218,Navy,54,6,FALSE
+TT-ABY-218-NAV-56,contrast-cuff-abaya-218,Navy,56,6,FALSE
+TT-ABY-218-NAV-58,contrast-cuff-abaya-218,Navy,58,6,FALSE
+TT-ABY-219-BEI-52,contrast-cuff-abaya-219,Beige,52,6,FALSE
+TT-ABY-219-BEI-54,contrast-cuff-abaya-219,Beige,54,6,FALSE
+TT-ABY-219-BEI-56,contrast-cuff-abaya-219,Beige,56,6,FALSE
+TT-ABY-219-BEI-58,contrast-cuff-abaya-219,Beige,58,6,FALSE
+TT-ABY-220-FOR-52,contrast-cuff-abaya-220,Forest,52,6,FALSE
+TT-ABY-220-FOR-54,contrast-cuff-abaya-220,Forest,54,6,FALSE
+TT-ABY-220-FOR-56,contrast-cuff-abaya-220,Forest,56,6,FALSE
+TT-ABY-220-FOR-58,contrast-cuff-abaya-220,Forest,58,6,FALSE
+TT-ABY-221-LIL-52,contrast-cuff-abaya-221,Lilac,52,6,FALSE
+TT-ABY-221-LIL-54,contrast-cuff-abaya-221,Lilac,54,6,FALSE
+TT-ABY-221-LIL-56,contrast-cuff-abaya-221,Lilac,56,6,FALSE
+TT-ABY-221-LIL-58,contrast-cuff-abaya-221,Lilac,58,6,FALSE
+TT-ABY-222-MAU-52,embroidered-cuff-abaya-222,Mauve,52,6,FALSE
+TT-ABY-222-MAU-54,embroidered-cuff-abaya-222,Mauve,54,6,FALSE
+TT-ABY-222-MAU-56,embroidered-cuff-abaya-222,Mauve,56,6,FALSE
+TT-ABY-222-MAU-58,embroidered-cuff-abaya-222,Mauve,58,6,FALSE
+TT-ABY-223-BLU-52,embroidered-cuff-abaya-223,Blush,52,6,FALSE
+TT-ABY-223-BLU-54,embroidered-cuff-abaya-223,Blush,54,6,FALSE
+TT-ABY-223-BLU-56,embroidered-cuff-abaya-223,Blush,56,6,FALSE
+TT-ABY-223-BLU-58,embroidered-cuff-abaya-223,Blush,58,6,FALSE
+TT-ABY-224-IND-52,embroidered-cuff-abaya-224,Indigo,52,6,FALSE
+TT-ABY-224-IND-54,embroidered-cuff-abaya-224,Indigo,54,6,FALSE
+TT-ABY-224-IND-56,embroidered-cuff-abaya-224,Indigo,56,6,FALSE
+TT-ABY-224-IND-58,embroidered-cuff-abaya-224,Indigo,58,6,FALSE
+TT-ABY-225-FOR-52,embroidered-cuff-abaya-225,Forest,52,6,FALSE
+TT-ABY-225-FOR-54,embroidered-cuff-abaya-225,Forest,54,6,FALSE
+TT-ABY-225-FOR-56,embroidered-cuff-abaya-225,Forest,56,6,FALSE
+TT-ABY-225-FOR-58,embroidered-cuff-abaya-225,Forest,58,6,FALSE
+TT-ABY-226-PIS-52,embroidered-cuff-abaya-226,Pistachio,52,6,FALSE
+TT-ABY-226-PIS-54,embroidered-cuff-abaya-226,Pistachio,54,6,FALSE
+TT-ABY-226-PIS-56,embroidered-cuff-abaya-226,Pistachio,56,6,FALSE
+TT-ABY-226-PIS-58,embroidered-cuff-abaya-226,Pistachio,58,6,FALSE
+TT-ABY-227-MAU-52,embroidered-cuff-abaya-227,Mauve,52,6,FALSE
+TT-ABY-227-MAU-54,embroidered-cuff-abaya-227,Mauve,54,6,FALSE
+TT-ABY-227-MAU-56,embroidered-cuff-abaya-227,Mauve,56,6,FALSE
+TT-ABY-227-MAU-58,embroidered-cuff-abaya-227,Mauve,58,6,FALSE
+TT-ABY-228-SB-52,embroidered-cuff-abaya-228,Sky Blue,52,6,FALSE
+TT-ABY-228-SB-54,embroidered-cuff-abaya-228,Sky Blue,54,6,FALSE
+TT-ABY-228-SB-56,embroidered-cuff-abaya-228,Sky Blue,56,6,FALSE
+TT-ABY-228-SB-58,embroidered-cuff-abaya-228,Sky Blue,58,6,FALSE
+TT-ABY-229-SAG-52,embroidered-cuff-abaya-229,Sage,52,6,FALSE
+TT-ABY-229-SAG-54,embroidered-cuff-abaya-229,Sage,54,6,FALSE
+TT-ABY-229-SAG-56,embroidered-cuff-abaya-229,Sage,56,6,FALSE
+TT-ABY-229-SAG-58,embroidered-cuff-abaya-229,Sage,58,6,FALSE
+TT-ABY-230-BLA-52,embroidered-cuff-abaya-230,Black,52,6,FALSE
+TT-ABY-230-BLA-54,embroidered-cuff-abaya-230,Black,54,6,FALSE
+TT-ABY-230-BLA-56,embroidered-cuff-abaya-230,Black,56,6,FALSE
+TT-ABY-230-BLA-58,embroidered-cuff-abaya-230,Black,58,6,FALSE
+TT-ABY-231-RED-52,embroidered-cuff-abaya-231,Red,52,6,FALSE
+TT-ABY-231-RED-54,embroidered-cuff-abaya-231,Red,54,6,FALSE
+TT-ABY-231-RED-56,embroidered-cuff-abaya-231,Red,56,6,FALSE
+TT-ABY-231-RED-58,embroidered-cuff-abaya-231,Red,58,6,FALSE
+TT-ABY-232-MAG-52,embroidered-cuff-abaya-232,Magenta,52,6,FALSE
+TT-ABY-232-MAG-54,embroidered-cuff-abaya-232,Magenta,54,6,FALSE
+TT-ABY-232-MAG-56,embroidered-cuff-abaya-232,Magenta,56,6,FALSE
+TT-ABY-232-MAG-58,embroidered-cuff-abaya-232,Magenta,58,6,FALSE
+TT-ABY-233-BEI-52,embroidered-cuff-abaya-233,Beige,52,6,FALSE
+TT-ABY-233-BEI-54,embroidered-cuff-abaya-233,Beige,54,6,FALSE
+TT-ABY-233-BEI-56,embroidered-cuff-abaya-233,Beige,56,6,FALSE
+TT-ABY-233-BEI-58,embroidered-cuff-abaya-233,Beige,58,6,FALSE
+TT-ABY-234-PLU-52,embroidered-cuff-abaya-234,Plum,52,6,FALSE
+TT-ABY-234-PLU-54,embroidered-cuff-abaya-234,Plum,54,6,FALSE
+TT-ABY-234-PLU-56,embroidered-cuff-abaya-234,Plum,56,6,FALSE
+TT-ABY-234-PLU-58,embroidered-cuff-abaya-234,Plum,58,6,FALSE
+TT-ABY-235-BLA-52,prayer-set-abaya-235,Black,52,6,FALSE
+TT-ABY-235-BLA-54,prayer-set-abaya-235,Black,54,6,FALSE
+TT-ABY-235-BLA-56,prayer-set-abaya-235,Black,56,6,FALSE
+TT-ABY-235-BLA-58,prayer-set-abaya-235,Black,58,6,FALSE
+TT-ABY-236-BRO-52,prayer-set-abaya-236,Brown,52,6,FALSE
+TT-ABY-236-BRO-54,prayer-set-abaya-236,Brown,54,6,FALSE
+TT-ABY-236-BRO-56,prayer-set-abaya-236,Brown,56,6,FALSE
+TT-ABY-236-BRO-58,prayer-set-abaya-236,Brown,58,6,FALSE
+TT-ABY-237-EME-52,prayer-set-abaya-237,Emerald,52,6,FALSE
+TT-ABY-237-EME-54,prayer-set-abaya-237,Emerald,54,6,FALSE
+TT-ABY-237-EME-56,prayer-set-abaya-237,Emerald,56,6,FALSE
+TT-ABY-237-EME-58,prayer-set-abaya-237,Emerald,58,6,FALSE
+TT-ABY-238-BUR-52,prayer-set-abaya-238,Burgundy,52,6,FALSE
+TT-ABY-238-BUR-54,prayer-set-abaya-238,Burgundy,54,6,FALSE
+TT-ABY-238-BUR-56,prayer-set-abaya-238,Burgundy,56,6,FALSE
+TT-ABY-238-BUR-58,prayer-set-abaya-238,Burgundy,58,6,FALSE
+TT-ABY-239-NAV-52,prayer-set-abaya-239,Navy,52,6,FALSE
+TT-ABY-239-NAV-54,prayer-set-abaya-239,Navy,54,6,FALSE
+TT-ABY-239-NAV-56,prayer-set-abaya-239,Navy,56,6,FALSE
+TT-ABY-239-NAV-58,prayer-set-abaya-239,Navy,58,6,FALSE
+TT-ABY-240-TEA-52,prayer-set-abaya-240,Teal,52,6,FALSE
+TT-ABY-240-TEA-54,prayer-set-abaya-240,Teal,54,6,FALSE
+TT-ABY-240-TEA-56,prayer-set-abaya-240,Teal,56,6,FALSE
+TT-ABY-240-TEA-58,prayer-set-abaya-240,Teal,58,6,FALSE
+TT-ABY-241-BEI-52,button-front-abaya-241,Beige,52,6,FALSE
+TT-ABY-241-BEI-54,button-front-abaya-241,Beige,54,6,FALSE
+TT-ABY-241-BEI-56,button-front-abaya-241,Beige,56,6,FALSE
+TT-ABY-241-BEI-58,button-front-abaya-241,Beige,58,6,FALSE
+TT-ABY-242-DP-52,button-front-abaya-242,Dusty Pink,52,6,FALSE
+TT-ABY-242-DP-54,button-front-abaya-242,Dusty Pink,54,6,FALSE
+TT-ABY-242-DP-56,button-front-abaya-242,Dusty Pink,56,6,FALSE
+TT-ABY-242-DP-58,button-front-abaya-242,Dusty Pink,58,6,FALSE
+TT-ABY-243-MAU-52,button-front-abaya-243,Mauve,52,6,FALSE
+TT-ABY-243-MAU-54,button-front-abaya-243,Mauve,54,6,FALSE
+TT-ABY-243-MAU-56,button-front-abaya-243,Mauve,56,6,FALSE
+TT-ABY-243-MAU-58,button-front-abaya-243,Mauve,58,6,FALSE
+TT-ABY-244-MAR-52,button-front-abaya-244,Maroon,52,6,FALSE
+TT-ABY-244-MAR-54,button-front-abaya-244,Maroon,54,6,FALSE
+TT-ABY-244-MAR-56,button-front-abaya-244,Maroon,56,6,FALSE
+TT-ABY-244-MAR-58,button-front-abaya-244,Maroon,58,6,FALSE
+TT-ABY-245-PLU-52,button-front-abaya-245,Plum,52,6,FALSE
+TT-ABY-245-PLU-54,button-front-abaya-245,Plum,54,6,FALSE
+TT-ABY-245-PLU-56,button-front-abaya-245,Plum,56,6,FALSE
+TT-ABY-245-PLU-58,button-front-abaya-245,Plum,58,6,FALSE
+TT-ABY-246-DB-52,button-front-abaya-246,Dusty Blue,52,6,FALSE
+TT-ABY-246-DB-54,button-front-abaya-246,Dusty Blue,54,6,FALSE
+TT-ABY-246-DB-56,button-front-abaya-246,Dusty Blue,56,6,FALSE
+TT-ABY-246-DB-58,button-front-abaya-246,Dusty Blue,58,6,FALSE
+TT-ABY-247-RB-52,button-front-abaya-247,Royal Blue,52,6,FALSE
+TT-ABY-247-RB-54,button-front-abaya-247,Royal Blue,54,6,FALSE
+TT-ABY-247-RB-56,button-front-abaya-247,Royal Blue,56,6,FALSE
+TT-ABY-247-RB-58,button-front-abaya-247,Royal Blue,58,6,FALSE
+TT-ABY-248-BLA-52,button-front-abaya-248,Black,52,6,FALSE
+TT-ABY-248-BLA-54,button-front-abaya-248,Black,54,6,FALSE
+TT-ABY-248-BLA-56,button-front-abaya-248,Black,56,6,FALSE
+TT-ABY-248-BLA-58,button-front-abaya-248,Black,58,6,FALSE
+TT-ABY-249-OLI-52,scarf-abaya-249,Olive,52,6,FALSE
+TT-ABY-249-OLI-54,scarf-abaya-249,Olive,54,6,FALSE
+TT-ABY-249-OLI-56,scarf-abaya-249,Olive,56,6,FALSE
+TT-ABY-249-OLI-58,scarf-abaya-249,Olive,58,6,FALSE
+TT-ABY-250-PUR-52,scarf-abaya-250,Purple,52,6,FALSE
+TT-ABY-250-PUR-54,scarf-abaya-250,Purple,54,6,FALSE
+TT-ABY-250-PUR-56,scarf-abaya-250,Purple,56,6,FALSE
+TT-ABY-250-PUR-58,scarf-abaya-250,Purple,58,6,FALSE
+TT-ABY-251-MUS-52,scarf-abaya-251,Mustard,52,6,FALSE
+TT-ABY-251-MUS-54,scarf-abaya-251,Mustard,54,6,FALSE
+TT-ABY-251-MUS-56,scarf-abaya-251,Mustard,56,6,FALSE
+TT-ABY-251-MUS-58,scarf-abaya-251,Mustard,58,6,FALSE
+TT-ABY-252-CAR-52,scarf-abaya-252,Caramel,52,6,FALSE
+TT-ABY-252-CAR-54,scarf-abaya-252,Caramel,54,6,FALSE
+TT-ABY-252-CAR-56,scarf-abaya-252,Caramel,56,6,FALSE
+TT-ABY-252-CAR-58,scarf-abaya-252,Caramel,58,6,FALSE
+TT-ABY-253-TEA-52,scarf-abaya-253,Teal,52,6,FALSE
+TT-ABY-253-TEA-54,scarf-abaya-253,Teal,54,6,FALSE
+TT-ABY-253-TEA-56,scarf-abaya-253,Teal,56,6,FALSE
+TT-ABY-253-TEA-58,scarf-abaya-253,Teal,58,6,FALSE
+TT-ABY-254-KHA-52,scarf-abaya-254,Khaki,52,6,FALSE
+TT-ABY-254-KHA-54,scarf-abaya-254,Khaki,54,6,FALSE
+TT-ABY-254-KHA-56,scarf-abaya-254,Khaki,56,6,FALSE
+TT-ABY-254-KHA-58,scarf-abaya-254,Khaki,58,6,FALSE
+TT-ABY-255-MAU-52,scarf-abaya-255,Mauve,52,6,FALSE
+TT-ABY-255-MAU-54,scarf-abaya-255,Mauve,54,6,FALSE
+TT-ABY-255-MAU-56,scarf-abaya-255,Mauve,56,6,FALSE
+TT-ABY-255-MAU-58,scarf-abaya-255,Mauve,58,6,FALSE
+TT-ABY-256-MAU-52,embroidered-abaya-256,Mauve,52,6,FALSE
+TT-ABY-256-MAU-54,embroidered-abaya-256,Mauve,54,6,FALSE
+TT-ABY-256-MAU-56,embroidered-abaya-256,Mauve,56,6,FALSE
+TT-ABY-256-MAU-58,embroidered-abaya-256,Mauve,58,6,FALSE
+TT-ABY-257-AUB-52,embroidered-abaya-257,Aubergine,52,6,FALSE
+TT-ABY-257-AUB-54,embroidered-abaya-257,Aubergine,54,6,FALSE
+TT-ABY-257-AUB-56,embroidered-abaya-257,Aubergine,56,6,FALSE
+TT-ABY-257-AUB-58,embroidered-abaya-257,Aubergine,58,6,FALSE
+TT-ABY-258-PEA-52,embroidered-abaya-258,Peach,52,6,FALSE
+TT-ABY-258-PEA-54,embroidered-abaya-258,Peach,54,6,FALSE
+TT-ABY-258-PEA-56,embroidered-abaya-258,Peach,56,6,FALSE
+TT-ABY-258-PEA-58,embroidered-abaya-258,Peach,58,6,FALSE
+TT-ABY-259-BLU-52,embroidered-abaya-259,Blush,52,6,FALSE
+TT-ABY-259-BLU-54,embroidered-abaya-259,Blush,54,6,FALSE
+TT-ABY-259-BLU-56,embroidered-abaya-259,Blush,56,6,FALSE
+TT-ABY-259-BLU-58,embroidered-abaya-259,Blush,58,6,FALSE
+TT-ABY-260-MAG-52,embroidered-abaya-260,Magenta,52,6,FALSE
+TT-ABY-260-MAG-54,embroidered-abaya-260,Magenta,54,6,FALSE
+TT-ABY-260-MAG-56,embroidered-abaya-260,Magenta,56,6,FALSE
+TT-ABY-260-MAG-58,embroidered-abaya-260,Magenta,58,6,FALSE
+TT-ABY-261-MIN-52,embroidered-abaya-261,Mint,52,6,FALSE
+TT-ABY-261-MIN-54,embroidered-abaya-261,Mint,54,6,FALSE
+TT-ABY-261-MIN-56,embroidered-abaya-261,Mint,56,6,FALSE
+TT-ABY-261-MIN-58,embroidered-abaya-261,Mint,58,6,FALSE
+TT-ABY-262-BLA-52,embroidered-abaya-262,Black,52,6,FALSE
+TT-ABY-262-BLA-54,embroidered-abaya-262,Black,54,6,FALSE
+TT-ABY-262-BLA-56,embroidered-abaya-262,Black,56,6,FALSE
+TT-ABY-262-BLA-58,embroidered-abaya-262,Black,58,6,FALSE
+TT-ABY-263-GOL-52,ombre-abaya-263,Gold,52,6,FALSE
+TT-ABY-263-GOL-54,ombre-abaya-263,Gold,54,6,FALSE
+TT-ABY-263-GOL-56,ombre-abaya-263,Gold,56,6,FALSE
+TT-ABY-263-GOL-58,ombre-abaya-263,Gold,58,6,FALSE
+TT-ABY-264-SLA-52,ombre-abaya-264,Slate,52,6,FALSE
+TT-ABY-264-SLA-54,ombre-abaya-264,Slate,54,6,FALSE
+TT-ABY-264-SLA-56,ombre-abaya-264,Slate,56,6,FALSE
+TT-ABY-264-SLA-58,ombre-abaya-264,Slate,58,6,FALSE
+TT-ABY-265-PB-52,ombre-abaya-265,Powder Blue,52,6,FALSE
+TT-ABY-265-PB-54,ombre-abaya-265,Powder Blue,54,6,FALSE
+TT-ABY-265-PB-56,ombre-abaya-265,Powder Blue,56,6,FALSE
+TT-ABY-265-PB-58,ombre-abaya-265,Powder Blue,58,6,FALSE
+TT-ABY-266-DB-52,ombre-abaya-266,Dusty Blue,52,6,FALSE
+TT-ABY-266-DB-54,ombre-abaya-266,Dusty Blue,54,6,FALSE
+TT-ABY-266-DB-56,ombre-abaya-266,Dusty Blue,56,6,FALSE
+TT-ABY-266-DB-58,ombre-abaya-266,Dusty Blue,58,6,FALSE
+TT-ABY-267-SAG-52,ombre-abaya-267,Sage,52,6,FALSE
+TT-ABY-267-SAG-54,ombre-abaya-267,Sage,54,6,FALSE
+TT-ABY-267-SAG-56,ombre-abaya-267,Sage,56,6,FALSE
+TT-ABY-267-SAG-58,ombre-abaya-267,Sage,58,6,FALSE
+TT-ABY-268-BLA-52,ombre-abaya-268,Black,52,6,FALSE
+TT-ABY-268-BLA-54,ombre-abaya-268,Black,54,6,FALSE
+TT-ABY-268-BLA-56,ombre-abaya-268,Black,56,6,FALSE
+TT-ABY-268-BLA-58,ombre-abaya-268,Black,58,6,FALSE
+TT-ABY-269-COP-52,ombre-abaya-269,Copper,52,6,FALSE
+TT-ABY-269-COP-54,ombre-abaya-269,Copper,54,6,FALSE
+TT-ABY-269-COP-56,ombre-abaya-269,Copper,56,6,FALSE
+TT-ABY-269-COP-58,ombre-abaya-269,Copper,58,6,FALSE
+TT-ABY-270-SAN-52,ombre-abaya-270,Sand,52,6,FALSE
+TT-ABY-270-SAN-54,ombre-abaya-270,Sand,54,6,FALSE
+TT-ABY-270-SAN-56,ombre-abaya-270,Sand,56,6,FALSE
+TT-ABY-270-SAN-58,ombre-abaya-270,Sand,58,6,FALSE
+TT-ABY-271-MAU-52,ombre-abaya-271,Mauve,52,6,FALSE
+TT-ABY-271-MAU-54,ombre-abaya-271,Mauve,54,6,FALSE
+TT-ABY-271-MAU-56,ombre-abaya-271,Mauve,56,6,FALSE
+TT-ABY-271-MAU-58,ombre-abaya-271,Mauve,58,6,FALSE
+TT-ABY-272-BUR-52,ombre-abaya-272,Burgundy,52,6,FALSE
+TT-ABY-272-BUR-54,ombre-abaya-272,Burgundy,54,6,FALSE
+TT-ABY-272-BUR-56,ombre-abaya-272,Burgundy,56,6,FALSE
+TT-ABY-272-BUR-58,ombre-abaya-272,Burgundy,58,6,FALSE
+TT-ABY-273-ROS-52,ombre-abaya-273,Rose,52,6,FALSE
+TT-ABY-273-ROS-54,ombre-abaya-273,Rose,54,6,FALSE
+TT-ABY-273-ROS-56,ombre-abaya-273,Rose,56,6,FALSE
+TT-ABY-273-ROS-58,ombre-abaya-273,Rose,58,6,FALSE
+TT-ABY-274-MIN-52,ombre-abaya-274,Mint,52,6,FALSE
+TT-ABY-274-MIN-54,ombre-abaya-274,Mint,54,6,FALSE
+TT-ABY-274-MIN-56,ombre-abaya-274,Mint,56,6,FALSE
+TT-ABY-274-MIN-58,ombre-abaya-274,Mint,58,6,FALSE
+TT-ABY-275-BLU-52,ombre-abaya-275,Blush,52,6,FALSE
+TT-ABY-275-BLU-54,ombre-abaya-275,Blush,54,6,FALSE
+TT-ABY-275-BLU-56,ombre-abaya-275,Blush,56,6,FALSE
+TT-ABY-275-BLU-58,ombre-abaya-275,Blush,58,6,FALSE
+TT-ABY-276-TAU-52,ombre-abaya-276,Taupe,52,6,FALSE
+TT-ABY-276-TAU-54,ombre-abaya-276,Taupe,54,6,FALSE
+TT-ABY-276-TAU-56,ombre-abaya-276,Taupe,56,6,FALSE
+TT-ABY-276-TAU-58,ombre-abaya-276,Taupe,58,6,FALSE
+TT-ABY-277-EME-52,ombre-abaya-277,Emerald,52,6,FALSE
+TT-ABY-277-EME-54,ombre-abaya-277,Emerald,54,6,FALSE
+TT-ABY-277-EME-56,ombre-abaya-277,Emerald,56,6,FALSE
+TT-ABY-277-EME-58,ombre-abaya-277,Emerald,58,6,FALSE
+TT-ABY-278-FOR-52,ombre-abaya-278,Forest,52,6,FALSE
+TT-ABY-278-FOR-54,ombre-abaya-278,Forest,54,6,FALSE
+TT-ABY-278-FOR-56,ombre-abaya-278,Forest,56,6,FALSE
+TT-ABY-278-FOR-58,ombre-abaya-278,Forest,58,6,FALSE
+TT-ABY-279-DP-52,ombre-abaya-279,Dusty Pink,52,6,FALSE
+TT-ABY-279-DP-54,ombre-abaya-279,Dusty Pink,54,6,FALSE
+TT-ABY-279-DP-56,ombre-abaya-279,Dusty Pink,56,6,FALSE
+TT-ABY-279-DP-58,ombre-abaya-279,Dusty Pink,58,6,FALSE
+TT-ABY-280-COR-52,ombre-abaya-280,Coral,52,6,FALSE
+TT-ABY-280-COR-54,ombre-abaya-280,Coral,54,6,FALSE
+TT-ABY-280-COR-56,ombre-abaya-280,Coral,56,6,FALSE
+TT-ABY-280-COR-58,ombre-abaya-280,Coral,58,6,FALSE
+TT-ABY-281-OLI-52,ombre-abaya-281,Olive,52,6,FALSE
+TT-ABY-281-OLI-54,ombre-abaya-281,Olive,54,6,FALSE
+TT-ABY-281-OLI-56,ombre-abaya-281,Olive,56,6,FALSE
+TT-ABY-281-OLI-58,ombre-abaya-281,Olive,58,6,FALSE
+TT-ABY-282-BEI-52,ombre-abaya-282,Beige,52,6,FALSE
+TT-ABY-282-BEI-54,ombre-abaya-282,Beige,54,6,FALSE
+TT-ABY-282-BEI-56,ombre-abaya-282,Beige,56,6,FALSE
+TT-ABY-282-BEI-58,ombre-abaya-282,Beige,58,6,FALSE
+TT-ABY-283-MAG-52,ombre-abaya-283,Magenta,52,6,FALSE
+TT-ABY-283-MAG-54,ombre-abaya-283,Magenta,54,6,FALSE
+TT-ABY-283-MAG-56,ombre-abaya-283,Magenta,56,6,FALSE
+TT-ABY-283-MAG-58,ombre-abaya-283,Magenta,58,6,FALSE
+TT-ABY-284-LIL-52,ombre-abaya-284,Lilac,52,6,FALSE
+TT-ABY-284-LIL-54,ombre-abaya-284,Lilac,54,6,FALSE
+TT-ABY-284-LIL-56,ombre-abaya-284,Lilac,56,6,FALSE
+TT-ABY-284-LIL-58,ombre-abaya-284,Lilac,58,6,FALSE
+TT-ABY-285-MOS-52,ombre-abaya-285,Moss,52,6,FALSE
+TT-ABY-285-MOS-54,ombre-abaya-285,Moss,54,6,FALSE
+TT-ABY-285-MOS-56,ombre-abaya-285,Moss,56,6,FALSE
+TT-ABY-285-MOS-58,ombre-abaya-285,Moss,58,6,FALSE
+TT-ABY-286-RED-52,ombre-abaya-286,Red,52,6,FALSE
+TT-ABY-286-RED-54,ombre-abaya-286,Red,54,6,FALSE
+TT-ABY-286-RED-56,ombre-abaya-286,Red,56,6,FALSE
+TT-ABY-286-RED-58,ombre-abaya-286,Red,58,6,FALSE
+TT-ABY-287-COR-52,ombre-abaya-287,Coral,52,6,FALSE
+TT-ABY-287-COR-54,ombre-abaya-287,Coral,54,6,FALSE
+TT-ABY-287-COR-56,ombre-abaya-287,Coral,56,6,FALSE
+TT-ABY-287-COR-58,ombre-abaya-287,Coral,58,6,FALSE
+TT-ABY-288-RED-52,ombre-abaya-288,Red,52,6,FALSE
+TT-ABY-288-RED-54,ombre-abaya-288,Red,54,6,FALSE
+TT-ABY-288-RED-56,ombre-abaya-288,Red,56,6,FALSE
+TT-ABY-288-RED-58,ombre-abaya-288,Red,58,6,FALSE
+TT-ABY-289-RB-52,ombre-abaya-289,Royal Blue,52,6,FALSE
+TT-ABY-289-RB-54,ombre-abaya-289,Royal Blue,54,6,FALSE
+TT-ABY-289-RB-56,ombre-abaya-289,Royal Blue,56,6,FALSE
+TT-ABY-289-RB-58,ombre-abaya-289,Royal Blue,58,6,FALSE
+TT-ABY-290-LIL-52,ombre-abaya-290,Lilac,52,6,FALSE
+TT-ABY-290-LIL-54,ombre-abaya-290,Lilac,54,6,FALSE
+TT-ABY-290-LIL-56,ombre-abaya-290,Lilac,56,6,FALSE
+TT-ABY-290-LIL-58,ombre-abaya-290,Lilac,58,6,FALSE
+TT-ABY-291-LAV-52,ombre-abaya-291,Lavender,52,6,FALSE
+TT-ABY-291-LAV-54,ombre-abaya-291,Lavender,54,6,FALSE
+TT-ABY-291-LAV-56,ombre-abaya-291,Lavender,56,6,FALSE
+TT-ABY-291-LAV-58,ombre-abaya-291,Lavender,58,6,FALSE
+TT-ABY-292-BLU-52,ombre-abaya-292,Blush,52,6,FALSE
+TT-ABY-292-BLU-54,ombre-abaya-292,Blush,54,6,FALSE
+TT-ABY-292-BLU-56,ombre-abaya-292,Blush,56,6,FALSE
+TT-ABY-292-BLU-58,ombre-abaya-292,Blush,58,6,FALSE
+TT-ABY-293-LIL-52,ombre-abaya-293,Lilac,52,6,FALSE
+TT-ABY-293-LIL-54,ombre-abaya-293,Lilac,54,6,FALSE
+TT-ABY-293-LIL-56,ombre-abaya-293,Lilac,56,6,FALSE
+TT-ABY-293-LIL-58,ombre-abaya-293,Lilac,58,6,FALSE
+TT-ABY-294-LAV-52,ombre-abaya-294,Lavender,52,6,FALSE
+TT-ABY-294-LAV-54,ombre-abaya-294,Lavender,54,6,FALSE
+TT-ABY-294-LAV-56,ombre-abaya-294,Lavender,56,6,FALSE
+TT-ABY-294-LAV-58,ombre-abaya-294,Lavender,58,6,FALSE
+TT-ABY-295-SB-52,ombre-abaya-295,Sky Blue,52,6,FALSE
+TT-ABY-295-SB-54,ombre-abaya-295,Sky Blue,54,6,FALSE
+TT-ABY-295-SB-56,ombre-abaya-295,Sky Blue,56,6,FALSE
+TT-ABY-295-SB-58,ombre-abaya-295,Sky Blue,58,6,FALSE
+TT-ABY-296-NAV-52,niqab-set-abaya-296,Navy,52,6,FALSE
+TT-ABY-296-NAV-54,niqab-set-abaya-296,Navy,54,6,FALSE
+TT-ABY-296-NAV-56,niqab-set-abaya-296,Navy,56,6,FALSE
+TT-ABY-296-NAV-58,niqab-set-abaya-296,Navy,58,6,FALSE
+TT-ABY-297-MAG-52,niqab-set-abaya-297,Magenta,52,6,FALSE
+TT-ABY-297-MAG-54,niqab-set-abaya-297,Magenta,54,6,FALSE
+TT-ABY-297-MAG-56,niqab-set-abaya-297,Magenta,56,6,FALSE
+TT-ABY-297-MAG-58,niqab-set-abaya-297,Magenta,58,6,FALSE
+TT-ABY-298-MAU-52,niqab-set-abaya-298,Mauve,52,6,FALSE
+TT-ABY-298-MAU-54,niqab-set-abaya-298,Mauve,54,6,FALSE
+TT-ABY-298-MAU-56,niqab-set-abaya-298,Mauve,56,6,FALSE
+TT-ABY-298-MAU-58,niqab-set-abaya-298,Mauve,58,6,FALSE
+TT-ABY-299-BLA-52,niqab-set-abaya-299,Black,52,6,FALSE
+TT-ABY-299-BLA-54,niqab-set-abaya-299,Black,54,6,FALSE
+TT-ABY-299-BLA-56,niqab-set-abaya-299,Black,56,6,FALSE
+TT-ABY-299-BLA-58,niqab-set-abaya-299,Black,58,6,FALSE
+TT-ABY-300-SLA-52,niqab-set-abaya-300,Slate,52,6,FALSE
+TT-ABY-300-SLA-54,niqab-set-abaya-300,Slate,54,6,FALSE
+TT-ABY-300-SLA-56,niqab-set-abaya-300,Slate,56,6,FALSE
+TT-ABY-300-SLA-58,niqab-set-abaya-300,Slate,58,6,FALSE
+TT-ABY-301-SAG-52,niqab-set-abaya-301,Sage,52,6,FALSE
+TT-ABY-301-SAG-54,niqab-set-abaya-301,Sage,54,6,FALSE
+TT-ABY-301-SAG-56,niqab-set-abaya-301,Sage,56,6,FALSE
+TT-ABY-301-SAG-58,niqab-set-abaya-301,Sage,58,6,FALSE
+TT-ABY-302-SAN-52,niqab-set-abaya-302,Sand,52,6,FALSE
+TT-ABY-302-SAN-54,niqab-set-abaya-302,Sand,54,6,FALSE
+TT-ABY-302-SAN-56,niqab-set-abaya-302,Sand,56,6,FALSE
+TT-ABY-302-SAN-58,niqab-set-abaya-302,Sand,58,6,FALSE
+TT-ABY-303-PEA-52,niqab-set-abaya-303,Peach,52,6,FALSE
+TT-ABY-303-PEA-54,niqab-set-abaya-303,Peach,54,6,FALSE
+TT-ABY-303-PEA-56,niqab-set-abaya-303,Peach,56,6,FALSE
+TT-ABY-303-PEA-58,niqab-set-abaya-303,Peach,58,6,FALSE
+TT-ABY-304-CHO-52,niqab-set-abaya-304,Chocolate,52,6,FALSE
+TT-ABY-304-CHO-54,niqab-set-abaya-304,Chocolate,54,6,FALSE
+TT-ABY-304-CHO-56,niqab-set-abaya-304,Chocolate,56,6,FALSE
+TT-ABY-304-CHO-58,niqab-set-abaya-304,Chocolate,58,6,FALSE
+TT-ABY-305-BLA-52,embroidered-abaya-305,Black,52,6,FALSE
+TT-ABY-305-BLA-54,embroidered-abaya-305,Black,54,6,FALSE
+TT-ABY-305-BLA-56,embroidered-abaya-305,Black,56,6,FALSE
+TT-ABY-305-BLA-58,embroidered-abaya-305,Black,58,6,FALSE
+TT-ABY-306-CHO-52,embroidered-abaya-306,Chocolate,52,6,FALSE
+TT-ABY-306-CHO-54,embroidered-abaya-306,Chocolate,54,6,FALSE
+TT-ABY-306-CHO-56,embroidered-abaya-306,Chocolate,56,6,FALSE
+TT-ABY-306-CHO-58,embroidered-abaya-306,Chocolate,58,6,FALSE
+TT-ABY-307-DB-52,embroidered-abaya-307,Dusty Blue,52,6,FALSE
+TT-ABY-307-DB-54,embroidered-abaya-307,Dusty Blue,54,6,FALSE
+TT-ABY-307-DB-56,embroidered-abaya-307,Dusty Blue,56,6,FALSE
+TT-ABY-307-DB-58,embroidered-abaya-307,Dusty Blue,58,6,FALSE
+TT-ABY-308-MAG-52,embroidered-abaya-308,Magenta,52,6,FALSE
+TT-ABY-308-MAG-54,embroidered-abaya-308,Magenta,54,6,FALSE
+TT-ABY-308-MAG-56,embroidered-abaya-308,Magenta,56,6,FALSE
+TT-ABY-308-MAG-58,embroidered-abaya-308,Magenta,58,6,FALSE
+TT-ABY-309-CAM-52,embroidered-abaya-309,Camel,52,6,FALSE
+TT-ABY-309-CAM-54,embroidered-abaya-309,Camel,54,6,FALSE
+TT-ABY-309-CAM-56,embroidered-abaya-309,Camel,56,6,FALSE
+TT-ABY-309-CAM-58,embroidered-abaya-309,Camel,58,6,FALSE
+TT-ABY-310-PLU-52,embroidered-abaya-310,Plum,52,6,FALSE
+TT-ABY-310-PLU-54,embroidered-abaya-310,Plum,54,6,FALSE
+TT-ABY-310-PLU-56,embroidered-abaya-310,Plum,56,6,FALSE
+TT-ABY-310-PLU-58,embroidered-abaya-310,Plum,58,6,FALSE
+TT-ABY-311-WHI-52,double-button-abaya-311,White,52,6,FALSE
+TT-ABY-311-WHI-54,double-button-abaya-311,White,54,6,FALSE
+TT-ABY-311-WHI-56,double-button-abaya-311,White,56,6,FALSE
+TT-ABY-311-WHI-58,double-button-abaya-311,White,58,6,FALSE
+TT-ABY-312-PUR-52,double-button-abaya-312,Purple,52,6,FALSE
+TT-ABY-312-PUR-54,double-button-abaya-312,Purple,54,6,FALSE
+TT-ABY-312-PUR-56,double-button-abaya-312,Purple,56,6,FALSE
+TT-ABY-312-PUR-58,double-button-abaya-312,Purple,58,6,FALSE
+TT-ABY-313-TAU-52,double-button-abaya-313,Taupe,52,6,FALSE
+TT-ABY-313-TAU-54,double-button-abaya-313,Taupe,54,6,FALSE
+TT-ABY-313-TAU-56,double-button-abaya-313,Taupe,56,6,FALSE
+TT-ABY-313-TAU-58,double-button-abaya-313,Taupe,58,6,FALSE
+TT-ABY-314-PER-52,double-button-abaya-314,Periwinkle,52,6,FALSE
+TT-ABY-314-PER-54,double-button-abaya-314,Periwinkle,54,6,FALSE
+TT-ABY-314-PER-56,double-button-abaya-314,Periwinkle,56,6,FALSE
+TT-ABY-314-PER-58,double-button-abaya-314,Periwinkle,58,6,FALSE
+TT-ABY-315-MAR-52,double-button-abaya-315,Maroon,52,6,FALSE
+TT-ABY-315-MAR-54,double-button-abaya-315,Maroon,54,6,FALSE
+TT-ABY-315-MAR-56,double-button-abaya-315,Maroon,56,6,FALSE
+TT-ABY-315-MAR-58,double-button-abaya-315,Maroon,58,6,FALSE
+TT-ABY-316-MIN-52,double-button-abaya-316,Mint,52,6,FALSE
+TT-ABY-316-MIN-54,double-button-abaya-316,Mint,54,6,FALSE
+TT-ABY-316-MIN-56,double-button-abaya-316,Mint,56,6,FALSE
+TT-ABY-316-MIN-58,double-button-abaya-316,Mint,58,6,FALSE
+TT-ABY-317-BLA-52,double-button-abaya-317,Black,52,6,FALSE
+TT-ABY-317-BLA-54,double-button-abaya-317,Black,54,6,FALSE
+TT-ABY-317-BLA-56,double-button-abaya-317,Black,56,6,FALSE
+TT-ABY-317-BLA-58,double-button-abaya-317,Black,58,6,FALSE
+TT-ABY-318-BLA-52,embellished-black-abaya-318,Black,52,6,FALSE
+TT-ABY-318-BLA-54,embellished-black-abaya-318,Black,54,6,FALSE
+TT-ABY-318-BLA-56,embellished-black-abaya-318,Black,56,6,FALSE
+TT-ABY-318-BLA-58,embellished-black-abaya-318,Black,58,6,FALSE
+TT-ABY-319-BLA-52,embellished-black-abaya-319,Black,52,6,FALSE
+TT-ABY-319-BLA-54,embellished-black-abaya-319,Black,54,6,FALSE
+TT-ABY-319-BLA-56,embellished-black-abaya-319,Black,56,6,FALSE
+TT-ABY-319-BLA-58,embellished-black-abaya-319,Black,58,6,FALSE
+TT-ABY-320-BLA-52,embellished-black-abaya-320,Black,52,6,FALSE
+TT-ABY-320-BLA-54,embellished-black-abaya-320,Black,54,6,FALSE
+TT-ABY-320-BLA-56,embellished-black-abaya-320,Black,56,6,FALSE
+TT-ABY-320-BLA-58,embellished-black-abaya-320,Black,58,6,FALSE
+TT-ABY-321-BLA-52,embellished-black-abaya-321,Black,52,6,FALSE
+TT-ABY-321-BLA-54,embellished-black-abaya-321,Black,54,6,FALSE
+TT-ABY-321-BLA-56,embellished-black-abaya-321,Black,56,6,FALSE
+TT-ABY-321-BLA-58,embellished-black-abaya-321,Black,58,6,FALSE
+TT-ABY-322-BLA-52,black-abaya-322,Black,52,6,FALSE
+TT-ABY-322-BLA-54,black-abaya-322,Black,54,6,FALSE
+TT-ABY-322-BLA-56,black-abaya-322,Black,56,6,FALSE
+TT-ABY-322-BLA-58,black-abaya-322,Black,58,6,FALSE
+TT-ABY-323-BLA-52,black-abaya-323,Black,52,6,FALSE
+TT-ABY-323-BLA-54,black-abaya-323,Black,54,6,FALSE
+TT-ABY-323-BLA-56,black-abaya-323,Black,56,6,FALSE
+TT-ABY-323-BLA-58,black-abaya-323,Black,58,6,FALSE
+TT-ABY-324-BLA-52,black-abaya-324,Black,52,6,FALSE
+TT-ABY-324-BLA-54,black-abaya-324,Black,54,6,FALSE
+TT-ABY-324-BLA-56,black-abaya-324,Black,56,6,FALSE
+TT-ABY-324-BLA-58,black-abaya-324,Black,58,6,FALSE
+TT-ABY-325-BLA-52,black-abaya-325,Black,52,6,FALSE
+TT-ABY-325-BLA-54,black-abaya-325,Black,54,6,FALSE
+TT-ABY-325-BLA-56,black-abaya-325,Black,56,6,FALSE
+TT-ABY-325-BLA-58,black-abaya-325,Black,58,6,FALSE
+TT-ABY-326-BLA-52,black-abaya-326,Black,52,6,FALSE
+TT-ABY-326-BLA-54,black-abaya-326,Black,54,6,FALSE
+TT-ABY-326-BLA-56,black-abaya-326,Black,56,6,FALSE
+TT-ABY-326-BLA-58,black-abaya-326,Black,58,6,FALSE
+TT-ABY-327-GRE-52,textured-v-neck-abaya-327,Grey,52,6,FALSE
+TT-ABY-327-GRE-54,textured-v-neck-abaya-327,Grey,54,6,FALSE
+TT-ABY-327-GRE-56,textured-v-neck-abaya-327,Grey,56,6,FALSE
+TT-ABY-327-GRE-58,textured-v-neck-abaya-327,Grey,58,6,FALSE
+TT-ABY-328-TEA-52,textured-v-neck-abaya-328,Teal,52,6,FALSE
+TT-ABY-328-TEA-54,textured-v-neck-abaya-328,Teal,54,6,FALSE
+TT-ABY-328-TEA-56,textured-v-neck-abaya-328,Teal,56,6,FALSE
+TT-ABY-328-TEA-58,textured-v-neck-abaya-328,Teal,58,6,FALSE
+TT-ABY-329-MOC-52,textured-v-neck-abaya-329,Mocha,52,6,FALSE
+TT-ABY-329-MOC-54,textured-v-neck-abaya-329,Mocha,54,6,FALSE
+TT-ABY-329-MOC-56,textured-v-neck-abaya-329,Mocha,56,6,FALSE
+TT-ABY-329-MOC-58,textured-v-neck-abaya-329,Mocha,58,6,FALSE
+TT-ABY-330-GRE-52,textured-v-neck-abaya-330,Grey,52,6,FALSE
+TT-ABY-330-GRE-54,textured-v-neck-abaya-330,Grey,54,6,FALSE
+TT-ABY-330-GRE-56,textured-v-neck-abaya-330,Grey,56,6,FALSE
+TT-ABY-330-GRE-58,textured-v-neck-abaya-330,Grey,58,6,FALSE
+TT-ABY-331-SAN-52,textured-v-neck-abaya-331,Sand,52,6,FALSE
+TT-ABY-331-SAN-54,textured-v-neck-abaya-331,Sand,54,6,FALSE
+TT-ABY-331-SAN-56,textured-v-neck-abaya-331,Sand,56,6,FALSE
+TT-ABY-331-SAN-58,textured-v-neck-abaya-331,Sand,58,6,FALSE
+TT-ABY-332-MAU-52,textured-v-neck-abaya-332,Mauve,52,6,FALSE
+TT-ABY-332-MAU-54,textured-v-neck-abaya-332,Mauve,54,6,FALSE
+TT-ABY-332-MAU-56,textured-v-neck-abaya-332,Mauve,56,6,FALSE
+TT-ABY-332-MAU-58,textured-v-neck-abaya-332,Mauve,58,6,FALSE

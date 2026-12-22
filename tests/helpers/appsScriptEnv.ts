@@ -73,6 +73,18 @@ export class FakeSheet {
         )
         return range
       },
+      clearContent: () => {
+        for (let r = 0; r < numRows; r++)
+          for (let c = 0; c < numCols; c++)
+            if (sheet.values[row - 1 + r]) sheet.values[row - 1 + r]![col - 1 + c] = ''
+        // like Google Sheets, empty rows at the bottom no longer count as used
+        while (
+          sheet.values.length > 1 &&
+          sheet.values[sheet.values.length - 1]!.every((v) => v === '' || v === undefined)
+        )
+          sheet.values.pop()
+        return range
+      },
       setNumberFormat: () => range,
       setDataValidation: () => range,
       setFontWeight: () => range,
@@ -226,7 +238,10 @@ export function createEnv(options: EnvOptions = {}): Env {
         })
       },
       getUi: () => ({
-        alert: (m: string) => void alerts.push(m),
+        alert: (m: string) => {
+          alerts.push(m)
+          return 'YES'
+        },
         prompt: () => ({ getSelectedButton: () => 'OK', getResponseText: () => env.promptAnswer }),
         ButtonSet: { OK_CANCEL: 1, YES_NO: 2 },
         Button: { OK: 'OK', YES: 'YES' },

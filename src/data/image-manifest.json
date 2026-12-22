@@ -1,1717 +1,3435 @@
 {
-  "/products/images/abaya-001-aubergine-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-001-black-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-001-maroon-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-001-mocha-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-001-plum-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-001-white-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-002-aubergine-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-002-burgundy-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-002-maroon-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-002-peach-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-002-plum-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-002-powder-blue-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-002-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-burgundy-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-chocolate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-dusty-pink-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-olive-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-003-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-004-brown-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-004-charcoal-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-004-indigo-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-004-navy-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-004-plum-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-004-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-004-sky-blue-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-005-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-ivory-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-mustard-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-peach-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-purple-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-royal-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-005-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-006-black-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-chocolate-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-ivory-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-lime-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-mocha-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-mustard-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-rose-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-royal-blue-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-royal-blue-2.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-rust-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-salmon-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-teal-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-006-white-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-007-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-camel-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-powder-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-silver-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-007-white-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-008-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-008-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-008-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-008-powder-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-008-powder-blue-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-009-caramel-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-chocolate-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-dusty-blue-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-dusty-pink-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-khaki-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-moss-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-olive-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-purple-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-royal-blue-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-sage-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-009-teal-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-010-black-1.jpg": {
-    "width": 896,
-    "height": 1200,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-010-black-2.jpg": {
-    "width": 765,
-    "height": 1024,
-    "widths": [400, 765, 1148, 1530]
-  },
-  "/products/images/abaya-010-black-3.jpg": {
-    "width": 765,
-    "height": 1024,
-    "widths": [400, 765, 1148, 1530]
-  },
-  "/products/images/abaya-010-black-4.jpg": {
-    "width": 765,
-    "height": 1024,
-    "widths": [400, 765, 1148, 1530]
-  },
-  "/products/images/abaya-010-black-5.jpg": {
-    "width": 896,
-    "height": 1200,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-011-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-011-maroon-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-011-peach-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-011-rose-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-012-aubergine-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-012-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-012-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-012-forest-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-012-mocha-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-012-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-013-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-013-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-013-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-013-mocha-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-013-slate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-013-slate-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-dusty-pink-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-lime-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-peach-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-rust-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-white-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-014-white-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-015-black-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-black-2.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-charcoal-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-chocolate-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-emerald-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-plum-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-sand-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-silver-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-silver-2.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-015-slate-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-016-aubergine-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-016-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-016-black-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-016-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-016-camel-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-016-dusty-pink-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-016-slate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-016-white-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-017-beige-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-017-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-017-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-017-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-017-moss-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-017-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-018-aubergine-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-018-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-018-forest-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-018-navy-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-018-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-018-teal-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-019-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-019-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-019-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-019-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-019-peach-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-019-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-019-sage-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-020-chocolate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-chocolate-2.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-emerald-1.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-forest-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-forest-2.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-grey-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-grey-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-maroon-2.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-navy-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-plum-2.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-royal-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-020-royal-blue-2.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-sand-1.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-turquoise-1.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-020-white-1.jpg": {
-    "width": 896,
-    "height": 1195,
-    "widths": [400, 800, 896, 1344, 1792]
-  },
-  "/products/images/abaya-021-aubergine-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-021-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-021-burgundy-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-021-dusty-pink-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-021-lilac-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-021-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-021-navy-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-021-sky-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-022-black-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-burgundy-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-camel-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-emerald-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-ivory-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-moss-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-olive-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-plum-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-022-rust-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-023-aubergine-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-powder-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-rose-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-023-sand-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-024-aubergine-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-black-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-camel-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-chocolate-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-maroon-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-sage-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-salmon-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-sand-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-slate-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-024-white-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-025-beige-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-emerald-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-grey-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-indigo-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-magenta-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-mint-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-peach-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-powder-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-sage-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-sand-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-025-white-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-026-beige-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-026-dusty-blue-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-026-dusty-pink-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-026-forest-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-026-lilac-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-026-maroon-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-026-mauve-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-026-navy-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-027-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-027-forest-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-027-indigo-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-027-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-027-pistachio-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-beige-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-magenta-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-red-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-028-sky-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-029-black-1.jpg": {
-    "width": 864,
-    "height": 1103,
-    "widths": [400, 800, 864, 1296, 1728]
-  },
-  "/products/images/abaya-029-brown-1.jpg": {
-    "width": 867,
-    "height": 1025,
-    "widths": [400, 800, 867, 1301, 1734]
-  },
-  "/products/images/abaya-029-burgundy-1.jpg": {
-    "width": 837,
-    "height": 1025,
-    "widths": [400, 800, 837, 1256, 1674]
-  },
-  "/products/images/abaya-029-emerald-1.jpg": {
-    "width": 848,
-    "height": 1000,
-    "widths": [400, 800, 848, 1272, 1696]
-  },
-  "/products/images/abaya-029-navy-1.jpg": {
-    "width": 863,
-    "height": 1024,
-    "widths": [400, 800, 863, 1295, 1726]
-  },
-  "/products/images/abaya-029-teal-1.jpg": {
-    "width": 880,
-    "height": 1130,
-    "widths": [400, 800, 880, 1320, 1760]
-  },
-  "/products/images/abaya-030-beige-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-030-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-030-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-030-dusty-pink-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-030-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-030-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-030-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-030-royal-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-031-caramel-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-031-khaki-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-031-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-031-mustard-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-031-olive-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-031-purple-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-031-teal-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-032-aubergine-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-032-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-032-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-032-magenta-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-032-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-032-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-032-peach-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-beige-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-burgundy-1.jpg": {
-    "width": 768,
-    "height": 1365,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-copper-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-coral-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-dusty-pink-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-emerald-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-forest-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-gold-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-lilac-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-magenta-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-moss-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-olive-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-powder-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-red-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-033-rose-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-sand-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-slate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-033-taupe-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-034-blush-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-coral-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-lavender-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-lavender-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-lilac-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-lilac-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-red-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-royal-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-034-sky-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-chocolate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-magenta-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-navy-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-peach-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-sage-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-sand-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-035-slate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-036-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-036-camel-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-036-chocolate-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-036-dusty-blue-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-036-magenta-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-036-plum-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-037-black-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-037-maroon-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-037-mint-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-037-periwinkle-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-037-purple-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-037-taupe-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-037-white-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-038-black-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-038-black-2.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-038-black-3.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-038-black-4.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-039-black-1.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-039-black-2.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-039-black-3.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-039-black-4.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-039-black-5.jpg": {
-    "width": 768,
-    "height": 1024,
-    "widths": [400, 768, 1152, 1536]
-  },
-  "/products/images/abaya-040-grey-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-040-grey-2.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-040-mauve-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-040-mocha-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-040-sand-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/products/images/abaya-040-teal-1.jpg": {
-    "width": 576,
-    "height": 1024,
-    "widths": [400, 576, 864, 1152]
-  },
-  "/banners/categories/everyday-office-800x1066.jpg": {
-    "width": 800,
-    "height": 1066,
-    "widths": [400, 800]
-  },
-  "/banners/categories/occasion-800x1066.jpg": {
-    "width": 800,
-    "height": 1066,
-    "widths": [400, 800]
-  },
-  "/banners/categories/umrah-prayer-800x1066.jpg": {
-    "width": 800,
-    "height": 1066,
-    "widths": [400, 800]
-  },
-  "/banners/desktop/hero-1-1600x800.jpg": {
-    "width": 1600,
-    "height": 800,
-    "widths": [400, 800, 1200, 1600]
-  },
-  "/banners/desktop/hero-2-1600x800.jpg": {
-    "width": 1600,
-    "height": 800,
-    "widths": [400, 800, 1200, 1600]
-  },
-  "/banners/desktop/hero-3-1600x800.jpg": {
-    "width": 1600,
-    "height": 800,
-    "widths": [400, 800, 1200, 1600]
-  },
-  "/banners/mobile/hero-1-720x900.jpg": {
-    "width": 720,
-    "height": 900,
-    "widths": [400, 720]
-  },
-  "/banners/mobile/hero-2-720x900.jpg": {
-    "width": 720,
-    "height": 900,
-    "widths": [400, 720]
-  },
-  "/banners/mobile/hero-3-720x900.jpg": {
-    "width": 720,
-    "height": 900,
-    "widths": [400, 720]
-  },
-  "/brand/logo-black.png": {
-    "width": 1359,
-    "height": 972,
-    "widths": [160, 320, 480]
-  },
-  "/brand/logo-white.png": {
-    "width": 1359,
-    "height": 972,
-    "widths": [160, 320, 480]
-  }
+ "/products/images/abaya-001-aubergine-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-001-black-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-001-maroon-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-001-mocha-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-001-plum-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-001-white-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-002-aubergine-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-002-burgundy-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-002-maroon-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-002-peach-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-002-plum-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-002-powder-blue-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-002-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-burgundy-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-chocolate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-dusty-pink-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-olive-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-003-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-004-brown-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-004-charcoal-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-004-indigo-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-004-navy-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-004-plum-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-004-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-004-sky-blue-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-005-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-ivory-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-mustard-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-peach-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-purple-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-royal-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-005-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-006-black-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-chocolate-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-ivory-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-lime-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-mocha-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-mustard-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-rose-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-royal-blue-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-royal-blue-2.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-rust-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-salmon-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-teal-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-006-white-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-007-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-camel-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-powder-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-silver-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-007-white-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-008-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-008-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-008-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-008-powder-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-008-powder-blue-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-009-caramel-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-chocolate-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-dusty-blue-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-dusty-pink-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-khaki-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-moss-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-olive-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-purple-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-royal-blue-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-sage-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-009-teal-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-010-black-1.jpg": {
+  "width": 896,
+  "height": 1200,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-010-black-2.jpg": {
+  "width": 765,
+  "height": 1024,
+  "widths": [
+   400,
+   765,
+   1148,
+   1530
+  ]
+ },
+ "/products/images/abaya-010-black-3.jpg": {
+  "width": 765,
+  "height": 1024,
+  "widths": [
+   400,
+   765,
+   1148,
+   1530
+  ]
+ },
+ "/products/images/abaya-010-black-4.jpg": {
+  "width": 765,
+  "height": 1024,
+  "widths": [
+   400,
+   765,
+   1148,
+   1530
+  ]
+ },
+ "/products/images/abaya-010-black-5.jpg": {
+  "width": 896,
+  "height": 1200,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-011-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-011-maroon-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-011-peach-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-011-rose-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-012-aubergine-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-012-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-012-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-012-forest-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-012-mocha-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-012-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-013-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-013-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-013-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-013-mocha-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-013-slate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-013-slate-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-dusty-pink-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-lime-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-peach-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-rust-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-white-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-014-white-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-015-black-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-black-2.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-charcoal-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-chocolate-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-emerald-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-plum-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-sand-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-silver-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-silver-2.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-015-slate-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-016-aubergine-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-016-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-016-black-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-016-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-016-camel-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-016-dusty-pink-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-016-slate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-016-white-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-017-beige-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-017-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-017-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-017-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-017-moss-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-017-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-018-aubergine-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-018-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-018-forest-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-018-navy-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-018-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-018-teal-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-019-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-019-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-019-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-019-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-019-peach-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-019-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-019-sage-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-020-chocolate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-chocolate-2.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-emerald-1.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-forest-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-forest-2.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-grey-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-grey-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-maroon-2.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-navy-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-plum-2.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-royal-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-020-royal-blue-2.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-sand-1.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-turquoise-1.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-020-white-1.jpg": {
+  "width": 896,
+  "height": 1195,
+  "widths": [
+   400,
+   800,
+   896,
+   1344,
+   1792
+  ]
+ },
+ "/products/images/abaya-021-aubergine-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-021-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-021-burgundy-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-021-dusty-pink-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-021-lilac-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-021-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-021-navy-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-021-sky-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-022-black-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-burgundy-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-camel-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-emerald-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-ivory-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-moss-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-olive-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-plum-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-022-rust-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-023-aubergine-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-powder-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-rose-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-023-sand-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-024-aubergine-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-black-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-camel-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-chocolate-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-maroon-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-sage-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-salmon-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-sand-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-slate-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-024-white-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-025-beige-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-emerald-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-grey-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-indigo-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-magenta-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-mint-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-peach-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-powder-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-sage-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-sand-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-025-white-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-026-beige-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-026-dusty-blue-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-026-dusty-pink-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-026-forest-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-026-lilac-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-026-maroon-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-026-mauve-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-026-navy-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-027-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-027-forest-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-027-indigo-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-027-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-027-pistachio-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-beige-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-magenta-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-red-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-028-sky-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-029-black-1.jpg": {
+  "width": 864,
+  "height": 1103,
+  "widths": [
+   400,
+   800,
+   864,
+   1296,
+   1728
+  ]
+ },
+ "/products/images/abaya-029-brown-1.jpg": {
+  "width": 867,
+  "height": 1025,
+  "widths": [
+   400,
+   800,
+   867,
+   1301,
+   1734
+  ]
+ },
+ "/products/images/abaya-029-burgundy-1.jpg": {
+  "width": 837,
+  "height": 1025,
+  "widths": [
+   400,
+   800,
+   837,
+   1256,
+   1674
+  ]
+ },
+ "/products/images/abaya-029-emerald-1.jpg": {
+  "width": 848,
+  "height": 1000,
+  "widths": [
+   400,
+   800,
+   848,
+   1272,
+   1696
+  ]
+ },
+ "/products/images/abaya-029-navy-1.jpg": {
+  "width": 863,
+  "height": 1024,
+  "widths": [
+   400,
+   800,
+   863,
+   1295,
+   1726
+  ]
+ },
+ "/products/images/abaya-029-teal-1.jpg": {
+  "width": 880,
+  "height": 1130,
+  "widths": [
+   400,
+   800,
+   880,
+   1320,
+   1760
+  ]
+ },
+ "/products/images/abaya-030-beige-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-030-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-030-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-030-dusty-pink-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-030-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-030-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-030-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-030-royal-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-031-caramel-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-031-khaki-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-031-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-031-mustard-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-031-olive-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-031-purple-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-031-teal-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-032-aubergine-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-032-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-032-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-032-magenta-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-032-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-032-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-032-peach-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-beige-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-burgundy-1.jpg": {
+  "width": 768,
+  "height": 1365,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-copper-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-coral-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-dusty-pink-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-emerald-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-forest-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-gold-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-lilac-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-magenta-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-moss-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-olive-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-powder-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-red-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-033-rose-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-sand-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-slate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-033-taupe-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-034-blush-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-coral-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-lavender-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-lavender-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-lilac-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-lilac-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-red-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-royal-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-034-sky-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-chocolate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-magenta-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-navy-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-peach-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-sage-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-sand-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-035-slate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-036-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-036-camel-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-036-chocolate-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-036-dusty-blue-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-036-magenta-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-036-plum-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-037-black-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-037-maroon-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-037-mint-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-037-periwinkle-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-037-purple-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-037-taupe-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-037-white-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-038-black-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-038-black-2.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-038-black-3.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-038-black-4.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-039-black-1.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-039-black-2.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-039-black-3.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-039-black-4.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-039-black-5.jpg": {
+  "width": 768,
+  "height": 1024,
+  "widths": [
+   400,
+   768,
+   1152,
+   1536
+  ]
+ },
+ "/products/images/abaya-040-grey-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-040-grey-2.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-040-mauve-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-040-mocha-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-040-sand-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/products/images/abaya-040-teal-1.jpg": {
+  "width": 576,
+  "height": 1024,
+  "widths": [
+   400,
+   576,
+   864,
+   1152
+  ]
+ },
+ "/banners/categories/everyday-office-800x1066.jpg": {
+  "width": 800,
+  "height": 1066,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "/banners/categories/occasion-800x1066.jpg": {
+  "width": 800,
+  "height": 1066,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "/banners/categories/umrah-prayer-800x1066.jpg": {
+  "width": 800,
+  "height": 1066,
+  "widths": [
+   400,
+   800
+  ]
+ },
+ "/banners/desktop/hero-1-1600x800.jpg": {
+  "width": 1600,
+  "height": 800,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/banners/desktop/hero-2-1600x800.jpg": {
+  "width": 1600,
+  "height": 800,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/banners/desktop/hero-3-1600x800.jpg": {
+  "width": 1600,
+  "height": 800,
+  "widths": [
+   400,
+   800,
+   1200,
+   1600
+  ]
+ },
+ "/banners/mobile/hero-1-720x900.jpg": {
+  "width": 720,
+  "height": 900,
+  "widths": [
+   400,
+   720
+  ]
+ },
+ "/banners/mobile/hero-2-720x900.jpg": {
+  "width": 720,
+  "height": 900,
+  "widths": [
+   400,
+   720
+  ]
+ },
+ "/banners/mobile/hero-3-720x900.jpg": {
+  "width": 720,
+  "height": 900,
+  "widths": [
+   400,
+   720
+  ]
+ },
+ "/brand/logo-black.png": {
+  "width": 1359,
+  "height": 972,
+  "widths": [
+   160,
+   320,
+   480
+  ]
+ },
+ "/brand/logo-white.png": {
+  "width": 1359,
+  "height": 972,
+  "widths": [
+   160,
+   320,
+   480
+  ]
+ }
 }
