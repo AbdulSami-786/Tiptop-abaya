@@ -1,0 +1,401 @@
+{
+  "note": "Real design details from the shop owner (WhatsApp group \"Tip top abaya website\", file product.js, updated 23 Dec 2026). \"name\" is the WhatsApp design name, \"website_name\" is the name shown on the website. One entry per design; design id N = the photos abaya-NNN-*.jpg. length and chest are in inches; chest null = not given.",
+  "designs": [
+    {
+      "id": 1,
+      "name": "Belt Cut Dana",
+      "website_name": "Classic Abaya",
+      "price_pkr": 7500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 2,
+      "name": "Boti Cut Dana",
+      "website_name": "Button-Front Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 3,
+      "name": "3 Bunch Cut Dana",
+      "website_name": "Floral Embroidered Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 4,
+      "name": "Chiffon Upper Cut Dana",
+      "website_name": "Open-Front Abaya",
+      "price_pkr": 8500,
+      "fabric": "Chiffon upper, Maila Nida inner",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 5,
+      "name": "Daman Cut Dana",
+      "website_name": "Textured Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 6,
+      "name": "Dubai Plain",
+      "website_name": "Flared Abaya",
+      "price_pkr": 2800,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 7,
+      "name": "EMD Beggi",
+      "website_name": "Beaded Sleeve Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": null
+    },
+    {
+      "id": 8,
+      "name": "EMD Open",
+      "website_name": "Embroidered Sleeve Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 9,
+      "name": "EMD Upper",
+      "website_name": "Relaxed Abaya",
+      "price_pkr": 4500,
+      "fabric": "Georgette",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 10,
+      "name": "Fancy DMC Stone",
+      "website_name": "Piped Open-Front Abaya",
+      "price_pkr": 25000,
+      "fabric": "Korean Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 11,
+      "name": "Full Body EMD",
+      "website_name": "Soft Drape Abaya",
+      "price_pkr": 5000,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 12,
+      "name": "Full Zipper",
+      "website_name": "Zip-Neck Abaya",
+      "price_pkr": 2500,
+      "fabric": "Nida",
+      "length_in": 54,
+      "chest_in": 24
+    },
+    {
+      "id": 13,
+      "name": "Full Zipper Beggi",
+      "website_name": "Butterfly Abaya",
+      "price_pkr": 3000,
+      "fabric": "Nida",
+      "length_in": 54,
+      "chest_in": null
+    },
+    {
+      "id": 14,
+      "name": "Half Body EMD",
+      "website_name": "Embroidered Cuff Abaya",
+      "price_pkr": 4500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 15,
+      "name": "Heart Beggi Cut Dana",
+      "website_name": "Embellished Butterfly Abaya",
+      "price_pkr": 6500,
+      "fabric": "Zoom Nida",
+      "length_in": 54,
+      "chest_in": null
+    },
+    {
+      "id": 16,
+      "name": "Plain Join Upper",
+      "website_name": "Niqab Set Abaya",
+      "price_pkr": 4000,
+      "fabric": "Georgette",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 17,
+      "name": "Khuji Cut Dana",
+      "website_name": "Everyday Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 18,
+      "name": "Cut Dana Maxi",
+      "website_name": "Flared Cuff Abaya",
+      "price_pkr": 8500,
+      "fabric": "Romantic Nida",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 19,
+      "name": "Light Cut Dana",
+      "website_name": "Floral Embroidered Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 20,
+      "name": "Mala Abaya",
+      "website_name": "Niqab Cape Abaya",
+      "price_pkr": 4500,
+      "fabric": "Georgette",
+      "length_in": 54,
+      "chest_in": null
+    },
+    {
+      "id": 21,
+      "name": "New Printex Cut Dana",
+      "website_name": "Hooded Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 22,
+      "name": "Organza Sleeves Cut Dana",
+      "website_name": "Contrast Cuff Abaya",
+      "price_pkr": 5500,
+      "fabric": "Maila Nida",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 23,
+      "name": "Pocket EMD",
+      "website_name": "Embroidered Cuff Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 24,
+      "name": "Printex Beggi Cut Dana",
+      "website_name": "Butterfly Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": null
+    },
+    {
+      "id": 25,
+      "name": "Printex Open Cut Dana",
+      "website_name": "Embroidered Front Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 26,
+      "name": "Romantic EMD",
+      "website_name": "Contrast Cuff Abaya",
+      "price_pkr": 5500,
+      "fabric": "Romantic Nida",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 27,
+      "name": "Sleeve EMD",
+      "website_name": "Embroidered Cuff Abaya",
+      "price_pkr": 5500,
+      "fabric": "Georgette",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 28,
+      "name": "Sleeve Cut Dana",
+      "website_name": "Embroidered Cuff Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 29,
+      "name": "Saudi Jilbab",
+      "website_name": "Prayer Set Abaya",
+      "price_pkr": 4500,
+      "fabric": "Nida",
+      "length_in": 56,
+      "chest_in": null
+    },
+    {
+      "id": 30,
+      "name": "Sleeve EMD",
+      "website_name": "Button-Front Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 31,
+      "name": "Shamir",
+      "website_name": "Scarf Abaya",
+      "price_pkr": 2000,
+      "fabric": "Shamir",
+      "length_in": 54,
+      "chest_in": 24
+    },
+    {
+      "id": 32,
+      "name": "Side Chak Cut Dana",
+      "website_name": "Embroidered Abaya",
+      "price_pkr": 9000,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 33,
+      "name": "Plain Tie and Dye",
+      "website_name": "Ombre Abaya",
+      "price_pkr": 5000,
+      "fabric": "Butter Silk",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 34,
+      "name": "Self Print Tie and Dye",
+      "website_name": "Ombre Abaya",
+      "price_pkr": 5500,
+      "fabric": "Silk",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 35,
+      "name": "Turkish Upper",
+      "website_name": "Niqab Set Abaya",
+      "price_pkr": 4500,
+      "fabric": "Georgette",
+      "length_in": 54,
+      "chest_in": 24
+    },
+    {
+      "id": 36,
+      "name": "Join Upper EMD",
+      "website_name": "Embroidered Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 37,
+      "name": "Upper Cut Dana",
+      "website_name": "Double-Button Abaya",
+      "price_pkr": 8500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 38,
+      "name": "Zoom Beggi Cut Dana",
+      "website_name": "Embellished Black Abaya",
+      "price_pkr": 4500,
+      "fabric": "Zoom Nida",
+      "length_in": 54,
+      "chest_in": null
+    },
+    {
+      "id": 39,
+      "name": "Zoom Cut Dana Open",
+      "website_name": "Black Abaya",
+      "price_pkr": 4000,
+      "fabric": "Zoom Nida",
+      "length_in": 54,
+      "chest_in": null
+    },
+    {
+      "id": 40,
+      "name": "Zoom Self Open",
+      "website_name": "Textured V-Neck Abaya",
+      "price_pkr": 2500,
+      "fabric": "Zoom Nida",
+      "length_in": 54,
+      "chest_in": 24
+    },
+    {
+      "id": 41,
+      "name": "Romantic Open",
+      "website_name": "Open-Front Abaya",
+      "price_pkr": 2500,
+      "fabric": "Romantic Nida",
+      "length_in": 56,
+      "chest_in": 24
+    },
+    {
+      "id": 42,
+      "name": "Georgette Upper Cut Dana",
+      "website_name": "Embroidered Abaya",
+      "price_pkr": 6500,
+      "fabric": "Georgette",
+      "length_in": 56,
+      "chest_in": 25
+    },
+    {
+      "id": 43,
+      "name": "V-Neck Cut Dana",
+      "website_name": "V-Neck Embroidered Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    },
+    {
+      "id": 44,
+      "name": "Back Bunch Cut Dana",
+      "website_name": "Embroidered Back Abaya",
+      "price_pkr": 6500,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26
+    }
+  ]
+}

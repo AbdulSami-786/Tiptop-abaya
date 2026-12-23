@@ -310,7 +310,7 @@ export function createEnv(options: EnvOptions = {}): Env {
           landmark: '',
           notes: '',
         },
-        items: [{ variant_sku: 'TT-ABY-001-WHI-52', qty: 1, hijab: false }],
+        items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 1, hijab: false }],
         payment_method: 'cod',
         payment_ref: '',
         website: '',
@@ -322,6 +322,6 @@ export function createEnv(options: EnvOptions = {}): Env {
     },
     setSetting: (key, value) => env.sheet('Settings').set('key', key, 'value', value),
   }
-  if (!options.blank) env.setStock('TT-ABY-001-WHI-52', 10) // known baseline for tests
+  if (!options.blank) env.setStock('TT-ABY-001-WHI-58', 10) // known baseline for tests
   return env
 }

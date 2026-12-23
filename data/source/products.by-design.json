@@ -2785,6 +2785,123 @@
         "products/images/abaya-040-sand-1.jpg",
         "products/images/abaya-040-mauve-1.jpg"
       ]
+    },
+    {
+      "id": 41,
+      "handle": "design-41",
+      "title": "Design 41",
+      "sku": "TT-ABY-041",
+      "category": "Everyday",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Lavender",
+          "hex": "#b8a7d6"
+        }
+      ],
+      "sizes": ["52", "54", "56", "58"],
+      "price_pkr": 0,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": ["New"],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": ["products/images/abaya-041-lavender-1.jpg"]
+    },
+    {
+      "id": 42,
+      "handle": "design-42",
+      "title": "Design 42",
+      "sku": "TT-ABY-042",
+      "category": "Occasion",
+      "style": "Embroidered",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Ivory",
+          "hex": "#e8dfcd"
+        }
+      ],
+      "sizes": ["52", "54", "56", "58"],
+      "price_pkr": 0,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": ["New"],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": ["products/images/abaya-042-ivory-1.jpg"]
+    },
+    {
+      "id": 43,
+      "handle": "design-43",
+      "title": "Design 43",
+      "sku": "TT-ABY-043",
+      "category": "Occasion",
+      "style": "Embroidered",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Taupe",
+          "hex": "#9a8478"
+        }
+      ],
+      "sizes": ["52", "54", "56", "58"],
+      "price_pkr": 0,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": ["New"],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": ["products/images/abaya-043-taupe-1.jpg"]
+    },
+    {
+      "id": 44,
+      "handle": "design-44",
+      "title": "Design 44",
+      "sku": "TT-ABY-044",
+      "category": "Occasion",
+      "style": "Embroidered",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Emerald",
+          "hex": "#1d6a52"
+        }
+      ],
+      "sizes": ["52", "54", "56", "58"],
+      "price_pkr": 0,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": ["New"],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": ["products/images/abaya-044-emerald-1.jpg", "products/images/abaya-044-emerald-2.jpg"],
+      "group_photos": true
     }
   ]
 }

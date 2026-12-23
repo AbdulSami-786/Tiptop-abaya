@@ -2,14 +2,16 @@ import { describe, expect, it } from 'vitest'
 import { calculateTotals } from '../src/lib/pricing'
 import { createEnv, type Cell } from './helpers/appsScriptEnv'
 
-const SKU = 'TT-ABY-001-WHI-52' // Classic Abaya 001, White, size 52: Rs 5,490 (stock set to 10 by the harness)
-/** The cheapest sample products cost Rs 4,990 (prayer and niqab sets). */
+const SKU = 'TT-ABY-001-WHI-58' // Classic Abaya 001, White, size 58 (stock set to 10 by the harness)
+const PRICE = 7500 // its real price in the Products tab (design-details.json)
+/** A product priced below the free-delivery threshold (Rs 5,000), so delivery is charged: Rs 4,500 (e.g. Georgette uppers). */
+const CHEAP = 4500
 function cheapSku(env: ReturnType<typeof createEnv>): string {
   const product = env
     .sheet('Products')
     .records()
-    .find((r) => r.price === 4990)
-  if (!product) throw new Error('no Rs 4,990 sample product found')
+    .find((r) => r.price === CHEAP)
+  if (!product) throw new Error('no Rs 4,500 sample product found')
   const row = env
     .sheet('Inventory')
     .records()
@@ -60,9 +62,9 @@ describe('catalogue', () => {
       reviews: { id: string }[]
       settings: Record<string, string>
     }
-    expect(catalog.products).toHaveLength(331)
+    expect(catalog.products).toHaveLength(335)
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-003')).toBeUndefined()
-    expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(4)
+    expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(1)
     expect(catalog.reviews.map((r) => r.id)).toEqual(['R1'])
   })
 
@@ -108,9 +110,9 @@ describe('placing an order', () => {
       items: [{ variant_sku: SKU, qty: 2, hijab: false, price: 1, unit_price: 1, line_total: 1 }],
     }) as { ok: boolean; total: number; subtotal: number; items: { unit_price: number }[]; order_id: string }
     expect(res.ok).toBe(true)
-    expect(res.items[0].unit_price).toBe(5490)
-    expect(res.subtotal).toBe(10980)
-    expect(res.total).toBe(10980) // over Rs 5,000 → free delivery
+    expect(res.items[0].unit_price).toBe(PRICE)
+    expect(res.subtotal).toBe(PRICE * 2)
+    expect(res.total).toBe(PRICE * 2) // over Rs 5,000 → free delivery
     expect(res.order_id).toMatch(/^TT-\d{6}-[A-HJ-NP-Z2-9]{4}$/)
   })
 
@@ -127,7 +129,7 @@ describe('placing an order', () => {
       payment_method: 'cod',
       source: 'web',
     })
-    expect(JSON.parse(String(rows[0].items_json))[0]).toMatchObject({ sku: SKU, qty: 3, unit_price: 5490 })
+    expect(JSON.parse(String(rows[0].items_json))[0]).toMatchObject({ sku: SKU, qty: 3, unit_price: PRICE })
     expect(stockOf(env, SKU)).toBe(7)
     expect(env.mails).toHaveLength(1)
     expect(env.mails[0].subject).toContain(res.order_id)
@@ -136,13 +138,13 @@ describe('placing an order', () => {
 
   it('adds delivery below the free-delivery threshold and counts the hijab add-on towards it', () => {
     const env = createEnv()
-    const sku = cheapSku(env) // Rs 4,990
+    const sku = cheapSku(env) // Rs 4,500
     const plain = env.order({ items: [{ variant_sku: sku, qty: 1, hijab: false }] }) as {
       total: number
       delivery_fee: number
     }
     expect(plain.delivery_fee).toBe(200)
-    expect(plain.total).toBe(5190)
+    expect(plain.total).toBe(CHEAP + 200)
 
     const env2 = createEnv()
     const sku2 = cheapSku(env2)
@@ -151,9 +153,9 @@ describe('placing an order', () => {
       delivery_fee: number
       subtotal: number
     }
-    expect(withHijab.subtotal).toBe(4990 + 1200)
-    expect(withHijab.delivery_fee).toBe(0) // 6,190 ≥ 5,000
-    expect(withHijab.total).toBe(6190)
+    expect(withHijab.subtotal).toBe(CHEAP + 1200)
+    expect(withHijab.delivery_fee).toBe(0) // 5,700 ≥ 5,000
+    expect(withHijab.total).toBe(CHEAP + 1200)
   })
 
   it('charges the COD fee only for cash on delivery', () => {
@@ -161,7 +163,7 @@ describe('placing an order', () => {
     env.setSetting('cod_fee', 150)
     const cod = env.order() as { cod_fee: number; total: number }
     expect(cod.cod_fee).toBe(150)
-    expect(cod.total).toBe(5490 + 150)
+    expect(cod.total).toBe(PRICE + 150)
 
     const bank = env.order({
       payment_method: 'bank',
@@ -174,7 +176,7 @@ describe('placing an order', () => {
       },
     }) as { cod_fee: number; total: number }
     expect(bank.cod_fee).toBe(0)
-    expect(bank.total).toBe(5490)
+    expect(bank.total).toBe(PRICE)
   })
 
   it('matches the front-end price calculation exactly', () => {
@@ -193,7 +195,7 @@ describe('placing an order', () => {
         payment_ref: c.method === 'bank' ? 'TXN998877' : '',
         items: [{ variant_sku: sku, qty: c.qty, hijab: c.hijab }],
       }) as { total: number }
-      const client = calculateTotals([{ unitPrice: 4990, qty: c.qty, hijab: c.hijab }], cfg, c.method)
+      const client = calculateTotals([{ unitPrice: CHEAP, qty: c.qty, hijab: c.hijab }], cfg, c.method)
       expect(server.total).toBe(client.total)
     }
   })
@@ -490,7 +492,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
         'Users',
       ].sort(),
     ) // Sheet1 is removed
-    expect(env.sheet('Products').records()).toHaveLength(332)
+    expect(env.sheet('Products').records()).toHaveLength(336)
     expect(env.sheet('Cities').records().length).toBeGreaterThan(20)
     expect(env.sheet('Orders').values[0]).toContain('order_id')
     expect(env.alerts.join('\n')).toContain('Created:')
@@ -505,8 +507,8 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     expect(mine).toHaveLength(expected.length)
     expect(mine.map((r) => r.variant_sku).sort()).toEqual(expected.map((r) => r.variant_sku).sort())
     const catalog = env.get({ action: 'catalog' }) as { products: unknown[] }
-    expect(catalog.products).toHaveLength(332)
-    const res = env.order({ items: [{ variant_sku: 'TT-ABY-001-WHI-52', qty: 1, hijab: false }] }) as {
+    expect(catalog.products).toHaveLength(336)
+    const res = env.order({ items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 1, hijab: false }] }) as {
       ok: boolean
     }
     expect(res.ok).toBe(true)
@@ -560,7 +562,7 @@ describe('replace all products (one photo = one product)', () => {
     const env = createEnv()
     // an old-style product with several colours, plus a stock edit the owner made
     env.sheet('Products').set('handle', 'classic-abaya-001', 'colors', 'White,Black')
-    env.sheet('Inventory').set('variant_sku', 'TT-ABY-001-WHI-52', 'stock', 99)
+    env.sheet('Inventory').set('variant_sku', 'TT-ABY-001-WHI-58', 'stock', 99)
     const ordersBefore = env.sheet('Orders').records().length
     env.promptAnswer = '3'
     env.call('menuReplaceProducts')
@@ -569,14 +571,18 @@ describe('replace all products (one photo = one product)', () => {
     const products = env.sheet('Products').records()
     expect(products.length).toBeGreaterThan(300)
     for (const p of products) {
-      expect(String(p.images).split('|')).toHaveLength(1)
+      // one photo per product, except one abaya shown front and back
+      expect(String(p.images).split('|').length).toBeLessThanOrEqual(
+        p.handle === 'embroidered-back-abaya-336' ? 2 : 1,
+      )
       expect(String(p.colors).split(',')).toHaveLength(1)
     }
     expect(new Set(products.map((p) => p.handle)).size).toBe(products.length)
-    expect(new Set(products.map((p) => p.images)).size).toBe(products.length) // no photo is used twice
+    const photos = products.flatMap((p) => String(p.images).split('|'))
+    expect(new Set(photos).size).toBe(photos.length) // no photo is used twice
 
     const inventory = env.sheet('Inventory').records()
-    expect(inventory).toHaveLength(products.length * 4)
+    expect(inventory).toHaveLength(products.length) // one size per abaya
     expect(inventory.every((r) => r.stock === 3)).toBe(true)
     expect(new Set(inventory.map((r) => r.variant_sku)).size).toBe(inventory.length)
     expect(env.sheet('Orders').records()).toHaveLength(ordersBefore)
@@ -586,7 +592,7 @@ describe('replace all products (one photo = one product)', () => {
       env.get({ action: 'catalog' }) as { products: { images: string[]; variants: unknown[] }[] }
     ).products
     expect(catalog.length).toBe(products.length)
-    expect(catalog.every((p) => p.images.length === 1 && p.variants.length === 4)).toBe(true)
+    expect(catalog.every((p) => p.images.length <= 2 && p.variants.length === 1)).toBe(true)
   })
 })
 
