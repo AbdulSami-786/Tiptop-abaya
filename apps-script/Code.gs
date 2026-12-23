@@ -1689,6 +1689,24 @@ function replaceProducts_(stock) {
   return { products: values.length, inventory: added }
 }
 
+/**
+ * One-click restore, with no questions asked: choose "restoreAllProducts" in the Apps Script editor's function
+ * dropdown and press Run. It writes every starter product below (see SEED_) back into Products and creates their
+ * Inventory rows, 6 in stock each (change the numbers in the Inventory tab afterwards). Same effect as the menu item
+ * "Replace all products", so Orders, customers, chats, settings, collections and banners are not touched.
+ */
+function restoreAllProducts() {
+  var lock = LockService.getScriptLock()
+  lock.waitLock(20000)
+  var done
+  try {
+    done = replaceProducts_(6)
+  } finally {
+    lock.releaseLock()
+  }
+  console.log('Restored ' + done.products + ' products and ' + done.inventory + ' Inventory rows.')
+}
+
 function menuReplaceProducts() {
   var ui = SpreadsheetApp.getUi()
   var ok = ui.alert(
