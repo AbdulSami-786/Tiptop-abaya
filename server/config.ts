@@ -6,7 +6,7 @@
  * Setting the APPS_SCRIPT_URL environment variable (even to an empty value, as the end-to-end tests do) still overrides it.
  */
 export const DEFAULT_APPS_SCRIPT_URL =
-  'https://script.google.com/macros/s/AKfycbz4xoMcu-ebBMuaiEGzaazlcvspLErJMhlCkbtF_JJhrmgobKryQNH1wftWkYzvnTkYyw/exec'
+  'https://script.google.com/macros/s/AKfycbxYJNnKdDBvzb5VtURB6vuYNCNfcaIqfnXrsDzubL5JCkTYNy6z_XEvtj4aCrXjiVKYPw/exec'
 
 export function appsScriptUrl(): string {
   return process.env.APPS_SCRIPT_URL ?? DEFAULT_APPS_SCRIPT_URL
