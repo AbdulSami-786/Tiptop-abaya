@@ -17,15 +17,54 @@ export interface ContentPage {
   slug: string
   file: string
   title: string
+  /** <title> for Google (the store name is added after it); defaults to `title` */
+  seoTitle?: string
+  /** <meta description>, written by hand so it never stops mid-sentence; defaults to the start of the page text */
+  description?: string
 }
 
 /** URL slug → file name (without .md). */
 export const CONTENT_PAGES: ContentPage[] = [
-  { slug: 'about', file: 'about', title: 'About us' },
-  { slug: 'shipping', file: 'shipping', title: 'Shipping & delivery' },
-  { slug: 'returns', file: 'returns-exchange', title: 'Exchange & returns' },
-  { slug: 'faq', file: 'faq', title: 'FAQ' },
-  { slug: 'size-guide', file: 'size-guide', title: 'Size guide' },
+  {
+    slug: 'about',
+    file: 'about',
+    title: 'About us',
+    seoTitle: 'About Us – Abaya Brand from Karachi',
+    description:
+      'TipTop Abaya House is a Karachi abaya brand making premium everyday, office, occasion and Umrah abayas, delivered across Pakistan with cash on delivery.',
+  },
+  {
+    slug: 'shipping',
+    file: 'shipping',
+    title: 'Shipping & delivery',
+    seoTitle: 'Shipping & Delivery Across Pakistan',
+    description:
+      'Delivery to all cities in Pakistan with cash on delivery. Rs 200 per order, free over Rs 5,000. Ready-to-ship abayas dispatch in 2–3 working days.',
+  },
+  {
+    slug: 'returns',
+    file: 'returns-exchange',
+    title: 'Exchange & returns',
+    seoTitle: 'Exchange & Returns – 7-Day Exchange',
+    description:
+      'Exchange your abaya for another size or colour within 7 days of delivery. Damaged or wrong item? Message us within 48 hours for a free replacement.',
+  },
+  {
+    slug: 'faq',
+    file: 'faq',
+    title: 'FAQ',
+    seoTitle: 'FAQ – Delivery, Sizing & Exchange',
+    description:
+      'Answers on cash on delivery, delivery time, abaya sizing by length, Nida fabric, exchanges, hijab and how to wash your abaya.',
+  },
+  {
+    slug: 'size-guide',
+    file: 'size-guide',
+    title: 'Size guide',
+    seoTitle: 'Abaya Size Guide – Length in Inches',
+    description:
+      'Choose your abaya size by length in inches (52–60) using your height. Includes chest measurements, kids sizes and how to measure.',
+  },
   { slug: 'privacy', file: 'privacy', title: 'Privacy policy' },
   { slug: 'terms', file: 'terms', title: 'Terms of service' },
 ]

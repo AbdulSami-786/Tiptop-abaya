@@ -6,6 +6,7 @@ import { JsonLd } from '@/components/JsonLd'
 import { SiteLayout } from '@/components/layout/SiteLayout'
 import { getCatalog } from '@/lib/catalog.server'
 import { SITE_URL } from '@/lib/env'
+import { formatPrice } from '@/lib/format'
 import { readSettings } from '@/lib/settings'
 import { storeLd, websiteLd } from '@/lib/seo/structuredData'
 import { DEFAULT_OG_IMAGE, SITE_LOCALE } from '@/lib/seo/metadata'
@@ -99,6 +100,12 @@ export const viewport: Viewport = {
   themeColor: '#faf7f2',
 }
 
+/** "Rs 2,000 - Rs 25,000" from the live catalogue, or undefined when there are no products. */
+function priceRange(prices: number[]): string | undefined {
+  if (!prices.length) return undefined
+  return `${formatPrice(Math.min(...prices))} - ${formatPrice(Math.max(...prices))}`
+}
+
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const catalog = await getCatalog()
   const s = readSettings(catalog.settings)
@@ -107,9 +114,10 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     description:
       'Abaya house in Karachi selling black, embroidered, open-front, butterfly and Umrah abayas online across Pakistan with cash on delivery.',
     address: s.address,
-    phone: '',
+    phone: s.phoneDisplay,
     email: s.email,
     sameAs: Object.values(s.social).filter(Boolean),
+    priceRange: priceRange(catalog.products.map((p) => p.price)),
   })
   return (
     <html lang="en-PK" data-scroll-behavior="smooth" className={`${sans.variable} ${serif.variable}`}>

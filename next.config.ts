@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next'
+import { seoRedirects } from './seo-redirects'
 
 const securityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
@@ -13,6 +14,9 @@ const config: NextConfig = {
   compress: true,
   // Product and banner photos are pre-generated responsive WebP files (npm run images), so next/image is not used.
   images: { unoptimized: true },
+  async redirects() {
+    return [...seoRedirects]
+  },
   async headers() {
     return [
       { source: '/:path*', headers: securityHeaders },

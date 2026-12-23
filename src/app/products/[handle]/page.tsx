@@ -18,6 +18,8 @@ export async function generateStaticParams() {
 }
 
 const clip = (s: string, n: number) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s)
+/** "a classic" / "an embroidered" / "an open-front" */
+const withArticle = (word: string) => `${/^[aeiou]/i.test(word) ? 'an' : 'a'} ${word}`
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { handle } = await params
@@ -27,11 +29,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const settings = readSettings(catalog.settings)
   const colourText = p.colors.length === 1 ? `in ${p.colors[0]!.name}` : `in ${p.colors.length} colours`
   const description = clip(
-    `Buy ${p.title}, a ${p.style.toLowerCase()} ${p.category.toLowerCase()} abaya ${colourText}, for ${formatPrice(p.price)}. Cash on delivery across Pakistan, 7-day exchange.`,
+    `Buy ${p.title}, ${withArticle(p.style.toLowerCase())} ${p.category.toLowerCase()} abaya ${colourText}${p.fabric ? `, ${p.fabric} fabric` : ''}, for ${formatPrice(p.price)}. Cash on delivery across Pakistan, 7-day exchange.`,
     158,
   )
   return pageMetadata({
-    title: `${p.title} – ${p.category} Abaya ${formatPrice(p.price)}`,
+    // "{name} – Rs {price}" + " | TipTop Abaya House" from the layout stays near 60 characters
+    title: `${p.title} – ${formatPrice(p.price)}`,
     description,
     path: `/products/${p.handle}`,
     image: p.images[0],

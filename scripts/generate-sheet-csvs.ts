@@ -308,10 +308,10 @@ const settings: Cell[][] = [
   ],
   [
     'whatsapp_number',
-    '920000000000',
+    '923116177782',
     'Optional. Your own number, only used by the TipTop menu "Open WhatsApp chat with customer" (digits, e.g. 923001234567).',
   ],
-  ['phone_display', '', 'Phone number shown in the footer, e.g. 0300 1234567 (optional).'],
+  ['phone_display', '+92 311 6177782', 'Phone number shown in the footer, e.g. 0300 1234567 (optional).'],
   ['business_hours', 'Mon–Sat, 11am – 8pm', 'Shown in the footer.'],
   ['delivery_fee', 200, 'Delivery charge per order in PKR.'],
   [
