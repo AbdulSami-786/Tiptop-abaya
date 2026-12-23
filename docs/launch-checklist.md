@@ -10,7 +10,7 @@ Tick each box as you go.
 - [ ] Create the Google Sheet and import the nine CSV files from `data/google-sheets/` ([apps-script/README.md](../apps-script/README.md), Part 1).
 - [ ] Paste in `apps-script/Code.gs`, run **TipTop → First-time setup** (Part 2).
 - [ ] Deploy as a **Web app** (Execute as _Me_, access _Anyone_) and copy the `/exec` URL (Part 3).
-- [ ] Put the URL in `.env` / Vercel / Netlify as **`APPS_SCRIPT_URL`** (server-only, never with `NEXT_PUBLIC_`), and set **`NEXT_PUBLIC_API_URL`** to `/api/store`.
+- [ ] Put the URL in `server/config.ts` (`DEFAULT_APPS_SCRIPT_URL`). No `.env` or Vercel/Netlify variable is needed.
 - [ ] Put your real address in **`NEXT_PUBLIC_SITE_URL`** (for example `https://www.yourstore.pk`).
 - [ ] **Place one real test order** from your phone. Check that the order appears in **Orders**, that stock in **Inventory** went down, and that you got the email.
       Then cancel it with **TipTop → Cancel selected order and restock**.

@@ -1,6 +1,7 @@
 import 'server-only'
 import { cache } from 'react'
 import { isAppsScriptUrl } from '../../server/appsScriptRelay'
+import { appsScriptUrl } from '../../server/config'
 import { parseCatalog } from './catalog'
 import { readSettings } from './settings'
 import { snapshotCatalog } from './snapshot'
@@ -15,7 +16,7 @@ const CATALOG_REVALIDATE_SECONDS = 300 // pages must repeat this as a plain numb
  * reached, the copy saved at build time (`npm run snapshot`) is used so the site never goes blank.
  */
 export const getCatalog = cache(async (): Promise<Catalog> => {
-  const url = process.env.APPS_SCRIPT_URL
+  const url = appsScriptUrl()
   if (isAppsScriptUrl(url)) {
     try {
       const res = await fetch(`${url.trim()}?action=catalog`, {

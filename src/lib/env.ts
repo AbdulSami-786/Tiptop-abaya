@@ -5,7 +5,7 @@
  */
 
 /** '/api/store' = the site's own relay to the Sheet. Empty = development simulation with the sample catalogue. */
-export const API_URL: string = (process.env.NEXT_PUBLIC_API_URL ?? '').trim()
+export const API_URL: string = (process.env.NEXT_PUBLIC_API_URL ?? '/api/store').trim()
 
 const raw = (process.env.NEXT_PUBLIC_SITE_URL ?? '').trim()
 const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL
