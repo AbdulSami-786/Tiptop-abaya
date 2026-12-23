@@ -7,6 +7,7 @@ interface ManifestEntry {
   width: number
   height: number
   widths: number[]
+  v?: string
 }
 const manifest = manifestJson as Record<string, ManifestEntry>
 
@@ -40,7 +41,7 @@ export function Img({
   const hint = priority ? ({ fetchPriority: 'high' } as const) : {}
   const img = (
     <img
-      src={src}
+      src={entry?.v ? `${src}?v=${entry.v}` : src}
       alt={alt}
       width={width ?? entry?.width}
       height={height ?? entry?.height}
@@ -52,7 +53,9 @@ export function Img({
   )
   if (!entry) return img
   const base = src.replace(/\.(jpe?g|png)$/i, '')
-  const srcSet = entry.widths.map((w) => `${base}-${w}.webp ${w}w`).join(', ')
+  const srcSet = entry.widths
+    .map((w) => `${base}-${w}.webp${entry.v ? `?v=${entry.v}` : ''} ${w}w`)
+    .join(', ')
   return (
     <picture className={pictureClassName}>
       <source type="image/webp" srcSet={srcSet} sizes={sizes} />

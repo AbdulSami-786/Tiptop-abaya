@@ -21,7 +21,8 @@
     "images": "tsx scripts/optimize-images.ts",
     "snapshot:parse": "tsx scripts/parse-snapshot.ts",
     "sheets:seed": "tsx scripts/embed-sheet-seed.ts",
-    "products:split": "tsx scripts/split-products.ts"
+    "products:split": "tsx scripts/split-products.ts",
+    "product:js": "tsx scripts/export-product-js.ts"
   },
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.1",

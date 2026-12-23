@@ -1,5 +1,5 @@
 id,placement,desktop_image,mobile_image,eyebrow,heading,subheading,button_text,button_link,active,sort_order,overlay
 hero-1,hero,/banners/desktop/hero-1-1600x800.jpg,/banners/mobile/hero-1-720x900.jpg,New collection,The new collection,Premium abayas from TipTop Abaya House.,Shop new in,/collections/new-in,TRUE,10,FALSE
-hero-2,hero,/banners/desktop/hero-2-1600x800.jpg,/banners/mobile/hero-2-720x900.jpg,VIP collection,The Royal Magenta Edit,"Hand-embroidered abayas, made to be remembered.",Shop VIP abayas,/collections/occasion,TRUE,20,FALSE
+hero-2,hero,/banners/desktop/hero-2-1600x800.jpg,/banners/mobile/hero-2-720x900.jpg,Embroidered abayas,"Soft peach, hand-embroidered",Floral detailing for every special occasion.,Shop occasion wear,/collections/occasion,TRUE,20,FALSE
 hero-3,hero,/banners/desktop/hero-3-1600x800.jpg,/banners/mobile/hero-3-720x900.jpg,Everyday & office,Made for every day,"Easy, polished abayas for the daily routine.",Shop everyday & office,/collections/everyday-office,TRUE,30,FALSE
 promo-1,promo,,,Free delivery,"Free delivery on orders over Rs 5,000",Cash on Delivery available anywhere in Pakistan.,Shop all abayas,/collections/all,TRUE,10,FALSE
