@@ -7,3 +7,4 @@ package-lock.json
 *.zip
 src/data/*.json
 data/source/*.json
+product.js

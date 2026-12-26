@@ -80,10 +80,10 @@ describe('advance payment (server)', () => {
     ['no confirmation', { advance_confirmed: false }],
   ])('blocks an order outside Karachi with %s and changes nothing', (_n, over) => {
     const env = createEnv()
-    const stock = env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-52')!.stock
+    const stock = env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-58')!.stock
     expect(env.order(over)).toMatchObject({ ok: false, code: 'advance_required' })
     expect(env.sheet('Orders').records()).toHaveLength(0)
-    expect(env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-52')!.stock).toBe(stock)
+    expect(env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-58')!.stock).toBe(stock)
     expect(env.driveFiles).toHaveLength(0)
   })
 
@@ -92,7 +92,7 @@ describe('advance payment (server)', () => {
     env.driveBroken = true
     expect(env.order()).toMatchObject({ ok: false, code: 'upload_failed' })
     expect(env.sheet('Orders').records()).toHaveLength(0)
-    expect(env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-52')!.stock).toBe(10)
+    expect(env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-58')!.stock).toBe(10)
   })
 
   it('the same checkout sent twice gives one order and one advance', () => {

@@ -1,4 +1,5 @@
 import { forwardToAppsScript } from '../../../../server/appsScriptRelay'
+import { appsScriptUrl } from '../../../../server/config'
 
 /**
  * The only door between the website and the Google Sheet. The browser talks to /api/store; the real Apps Script
@@ -7,5 +8,5 @@ import { forwardToAppsScript } from '../../../../server/appsScriptRelay'
 export const dynamic = 'force-dynamic'
 export const maxDuration = 30
 
-export const GET = (req: Request) => forwardToAppsScript(req, process.env.APPS_SCRIPT_URL)
-export const POST = (req: Request) => forwardToAppsScript(req, process.env.APPS_SCRIPT_URL)
+export const GET = (req: Request) => forwardToAppsScript(req, appsScriptUrl())
+export const POST = (req: Request) => forwardToAppsScript(req, appsScriptUrl())

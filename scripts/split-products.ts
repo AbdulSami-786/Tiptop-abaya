@@ -5,8 +5,11 @@
  * several photos of the same colour). The shop owner says every photo is a different design, so this turns each photo
  * into its own product with a single colour and a single image, and numbers them 001, 002 ...
  *
- * Reads data/source/products.by-design.json (the original 40-design list, saved on the first run) and writes
- * data/source/products.json. After this run `npm run sheets:csv && npm run sheets:seed`.
+ * Reads data/source/products.by-design.json (the design list, saved on the first run) and writes
+ * data/source/products.json. The real name, price, fabric, length and chest of each design come from
+ * data/source/design-details.json (design id N matches the photos abaya-NNN-*.jpg). A design flagged
+ * "group_photos" (for example the front and the back of the same abaya) stays ONE product with all its photos.
+ * After this run `npm run sheets:csv && npm run sheets:seed`.
  */
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
@@ -26,14 +29,33 @@ interface Src {
   title: string
   sku: string
   style: string
+  fabric: string
+  price_pkr: number
   colors: Color[]
   sizes: string[]
   badges: string[]
   description: string
   details: string[]
   images: string[]
+  group_photos?: boolean
   [k: string]: unknown
 }
+interface DesignDetail {
+  id: number
+  name: string
+  website_name: string
+  price_pkr: number
+  fabric: string
+  length_in: number | null
+  chest_in: number | null
+}
+const detailById = new Map<number, DesignDetail>(
+  (
+    JSON.parse(readFileSync(join(root, 'data/source/design-details.json'), 'utf8')) as {
+      designs: DesignDetail[]
+    }
+  ).designs.map((d) => [d.id, d]),
+)
 const file = JSON.parse(readFileSync(original, 'utf8')) as { products: Src[]; [k: string]: unknown }
 
 const slug = (s: string) =>
@@ -46,27 +68,48 @@ const pad = (n: number) => String(n).padStart(3, '0')
 const out: Src[] = []
 let seq = 0
 for (const design of file.products) {
-  const prefix = design.title.replace(/\s+\d+$/, '')
-  for (const image of design.images) {
+  const detail = detailById.get(design.id)
+  if (!detail) throw new Error(`No real details for design ${design.id} in design-details.json`)
+  const { group_photos, ...base } = design
+  // one product per photo, or one product with every photo when they show the same garment
+  const groups = group_photos ? [design.images] : design.images.map((image) => [image])
+  for (const images of groups) {
     // abaya-010-black-3.jpg  ->  colour slug "black"
-    const m = /^abaya-\d+-(.+)-\d+\.jpg$/.exec(image.split('/').pop() ?? '')
+    const m = /^abaya-\d+-(.+)-\d+\.jpg$/.exec(images[0].split('/').pop() ?? '')
     const color = design.colors.find((c) => slug(c.name) === m?.[1])
-    if (!color) throw new Error(`No colour for ${image} in ${design.handle}`)
+    if (!color) throw new Error(`No colour for ${images[0]} in design ${design.id}`)
     seq += 1
     const n = pad(seq)
-    // "Black Abaya" must not be the name of a white abaya: the colour word is replaced by the photo's real colour
-    const name = prefix.replace(/\bBlack\b/, color.name)
-    const title = `${name} ${n}`
+    const title = `${detail.website_name} ${n}`
+    // The size is the standard length, e.g. "58": each abaya is one size, chosen by the shop owner.
+    const size = String(detail.length_in ?? '')
+    const measures = [
+      detail.length_in ? `Length: ${detail.length_in}` : '',
+      detail.chest_in ? `Chest: ${detail.chest_in}` : '',
+    ].filter(Boolean)
+    const sizeNote = detail.chest_in
+      ? `length ${detail.length_in}, chest ${detail.chest_in}`
+      : `length ${detail.length_in}`
     out.push({
-      ...design,
+      ...base,
       id: seq,
-      handle: `${slug(name)}-${n}`,
+      handle: `${slug(title)}`,
       title,
       sku: `TT-ABY-${n}`,
+      fabric: detail.fabric,
+      price_pkr: detail.price_pkr,
       colors: [color],
-      description: `${title} from TipTop Abaya House, in ${color.name}. Choose your length by size and see the size guide for measurements.`,
-      details: design.details.map((d) => (d.startsWith('Colours:') ? `Colour: ${color.name}` : d)),
-      images: [image],
+      sizes: size ? [size] : design.sizes,
+      description: `${title} from TipTop Abaya House, in ${color.name}. ${detail.fabric} fabric. Available in size ${size} (${sizeNote}).`,
+      details: [
+        `Design: ${detail.name}`,
+        `Style: ${design.style}`,
+        `Fabric: ${detail.fabric}`,
+        `Colour: ${color.name}`,
+        ...measures,
+        'Hijab: sold separately',
+      ],
+      images,
     })
   }
 }

@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       160,
     )
   return pageMetadata({
-    title: `${collection.title} – Abayas in Karachi & Pakistan`,
+    title: `${/abaya/i.test(collection.title) ? collection.title : `${collection.title} Abayas`} – Buy Online`,
     description,
     path: `/collections/${collection.handle}`,
     image: products[0]?.images[0] ?? collection.tileImage,

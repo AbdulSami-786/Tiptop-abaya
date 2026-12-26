@@ -54,7 +54,7 @@ export default function HomePage() {
 
   return (
     <>
-      <h1 className="sr-only">{settings.name}: abaya in Karachi and best abayas in Pakistan</h1>
+      <h1 className="sr-only">{settings.name}: abayas in Karachi, delivered across Pakistan</h1>
       {heroes.length > 0 && <HeroSlider banners={heroes} />}
       <TrustStrip />
       <CategoryTiles />

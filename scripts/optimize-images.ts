@@ -5,7 +5,8 @@
  * (name-400.webp, name-800.webp …) and writes src/data/image-manifest.json so <Img> knows which exist.
  * The original JPGs stay as the fallback. Already-generated files are skipped, so re-runs are fast.
  */
-import { existsSync, mkdirSync, readdirSync, statSync, writeFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, extname, join, relative } from 'node:path'
 import sharp from 'sharp'
 
@@ -41,7 +42,11 @@ interface Entry {
   width: number
   height: number
   widths: number[]
+  /** Short fingerprint of the photo. Added to its URL (?v=) so a replaced photo is never served from a browser's old copy. */
+  v: string
 }
+
+const fingerprint = (file: string) => createHash('md5').update(readFileSync(file)).digest('hex').slice(0, 8)
 
 async function main() {
   const manifest: Record<string, Entry> = {}
@@ -73,7 +78,12 @@ async function main() {
         await img.webp({ quality: isProduct ? QUALITY.products : QUALITY.other, effort: 5 }).toFile(target)
         made++
       }
-      manifest['/' + relative(publicDir, file).split('\\').join('/')] = { width, height, widths }
+      manifest['/' + relative(publicDir, file).split('\\').join('/')] = {
+        width,
+        height,
+        widths,
+        v: fingerprint(file),
+      }
     }
   }
 
@@ -91,7 +101,12 @@ async function main() {
       await sharp(file).resize({ width: w }).webp({ quality: 85, effort: 4 }).toFile(target)
       made++
     }
-    manifest['/' + logo.file] = { width: meta.width ?? 0, height: meta.height ?? 0, widths: logo.widths }
+    manifest['/' + logo.file] = {
+      width: meta.width ?? 0,
+      height: meta.height ?? 0,
+      widths: logo.widths,
+      v: fingerprint(file),
+    }
   }
 
   const outFile = join(root, 'src/data/image-manifest.json')

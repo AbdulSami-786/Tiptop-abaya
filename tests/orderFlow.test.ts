@@ -34,7 +34,7 @@ const request = (city: string) => ({
     landmark: '',
     notes: '',
   },
-  items: [{ sku: 'TT-ABY-001-WHI-52', qty: 1, hijab: false }],
+  items: [{ sku: 'TT-ABY-001-WHI-58', qty: 1, hijab: false }],
   paymentMethod: 'cod' as const,
   paymentRef: '',
   honeypot: '',

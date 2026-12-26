@@ -137,20 +137,33 @@ export function Header() {
               {nav.map((item) => (
                 <li key={item.handle} onMouseEnter={() => setMegaOpen(!!item.mega)}>
                   {item.mega ? (
-                    <button
-                      ref={megaButton}
-                      type="button"
-                      aria-expanded={megaOpen}
-                      aria-controls={megaId}
-                      onClick={() => setMegaOpen(!megaOpen)}
-                      className="flex items-center gap-1 py-1 text-sm font-medium uppercase tracking-brand hover:text-gold"
-                    >
-                      {item.label}
-                      <ChevronDown
-                        className={cn('h-3.5 w-3.5 transition-transform', megaOpen && 'rotate-180')}
-                        aria-hidden
-                      />
-                    </button>
+                    <div className="flex items-center gap-1">
+                      {/* clicking the word goes straight to the full shop page; hovering opens the menu */}
+                      <Link
+                        href={item.href}
+                        aria-current={pathname === item.href ? 'page' : undefined}
+                        className={cn(
+                          'block py-1 text-sm font-medium uppercase tracking-brand hover:text-gold',
+                          pathname === item.href && 'underline underline-offset-8',
+                        )}
+                      >
+                        {item.label}
+                      </Link>
+                      <button
+                        ref={megaButton}
+                        type="button"
+                        aria-label={`${item.label} menu`}
+                        aria-expanded={megaOpen}
+                        aria-controls={megaId}
+                        onClick={() => setMegaOpen(!megaOpen)}
+                        className="flex h-6 w-6 items-center justify-center hover:text-gold"
+                      >
+                        <ChevronDown
+                          className={cn('h-3.5 w-3.5 transition-transform', megaOpen && 'rotate-180')}
+                          aria-hidden
+                        />
+                      </button>
+                    </div>
                   ) : (
                     <Link
                       href={item.href}

@@ -51,12 +51,12 @@ Follow **[apps-script/README.md](apps-script/README.md)** step by step. In short
 1. Create a Google Sheet and import the nine CSV files from `data/google-sheets/` as tabs.
 2. Paste [apps-script/Code.gs](apps-script/Code.gs) into **Extensions → Apps Script**, run the one-time setup from the **TipTop** menu.
 3. **Deploy → New deployment → Web app** (Execute as: _Me_, Who has access: _Anyone_). Copy the `/exec` URL.
-4. Copy [.env.example](.env.example) to `.env` and put that URL in **`APPS_SCRIPT_URL`**. Leave `NEXT_PUBLIC_API_URL=/api/store` as it is.
+4. Put that URL in [server/config.ts](server/config.ts) (`DEFAULT_APPS_SCRIPT_URL`). No `.env` file is needed; the `NEXT_PUBLIC_API_URL` default is already `/api/store`.
 
-**The Google address never goes into the website's code.** The browser only calls the website's own `/api/store`; a tiny server function
-([src/app/api/store/route.ts](src/app/api/store/route.ts), which uses [server/appsScriptRelay.ts](server/appsScriptRelay.ts); it runs the same way on Vercel, Netlify and `npm run dev`) forwards it to Google using `APPS_SCRIPT_URL`, which exists only as a server setting. It forwards only the known
+**The Google address stays on the server.** The browser only calls the website's own `/api/store`; a tiny server function
+([src/app/api/store/route.ts](src/app/api/store/route.ts), which uses [server/appsScriptRelay.ts](server/appsScriptRelay.ts); it runs the same way on Vercel, Netlify and `npm run dev`) forwards it to Google using the address in `server/config.ts`, which only server code imports (an `APPS_SCRIPT_URL` environment variable, if set, overrides it). It forwards only the known
 actions (catalogue, track, order, newsletter, review, accounts, chat), limits the size, and never passes a Google error page to the visitor.
-`.env` is gitignored and the built site contains no Google address (checked by searching the `.next` folder). There are no secrets in the front-end code.
+The browser bundle contains no Google address. Note that `server/config.ts` is committed, so keep the repository private.
 Prices are never trusted from the browser: the script re-reads every price and the stock from the Sheet when an order arrives.
 
 > If you change `Code.gs` later, use **Deploy → Manage deployments → ✏️ → Version: New version → Deploy**.
@@ -68,8 +68,7 @@ Prices are never trusted from the browser: the script re-reads every price and t
 2. On [vercel.com](https://vercel.com): **Add New → Project →** pick the repository. Vercel reads [vercel.json](vercel.json)
    (framework Next.js). Nothing else to configure.
 3. Under **Settings → Environment Variables** add (for Production):
-   - `APPS_SCRIPT_URL` = your Apps Script `/exec` URL (**server-only**: do not rename it with `NEXT_PUBLIC_`)
-   - `NEXT_PUBLIC_API_URL` = `/api/store`
+   - Nothing is needed for the Apps Script address: it is written in `server/config.ts`.
    - `NEXT_PUBLIC_SITE_URL` = your final address, for example `https://www.tiptopabaya.pk` (no trailing slash). **Needed for correct SEO links.**
    - Optional: `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` and `NEXT_PUBLIC_BING_SITE_VERIFICATION` (the codes Google Search Console and Bing Webmaster Tools give you)
 4. **Deploy.** Then add your domain under **Settings → Domains**.
@@ -156,5 +155,5 @@ Collection filters live in the address bar (`?size=54&color=Black&fabric=Nida&mi
 - **Search engines.** Every page is pre-rendered HTML with its own title, description, canonical link, share preview (WhatsApp / Facebook) and structured data (Product, Breadcrumb, FAQ, a local clothing store in Karachi). Keyword pages such as `/abaya-in-karachi`, `/best-abaya-in-pakistan` and `/black-abaya` are defined in `src/lib/seo/landings.ts`; edit that file to change their text. Nobody can promise a Google ranking: submit the sitemap, keep the Sheet's products and photos complete, and allow a few weeks.
 - **`Code.gs` has been tested against an in-memory imitation of Google Sheets, not against Google itself.** Follow the
   verification steps in [apps-script/README.md](apps-script/README.md) (place one test order, check stock goes down) before launch.
-- **Real photos and banners, placeholder product details.** The store ships with your 332 product photos (every photo is its own product) and your three hero banners. The photos came without product data, so **names, prices, sizes, stock, colour names and categories are drafts** (names like "Ombre Abaya 033", prices Rs 4,990–7,990, sizes 52–58, 6 in stock per variant). Colour names were matched to the photos by eye and may need small corrections. Edit them in the Sheet (or in `data/source/products.json`, then `npm run sheets:csv` and `npm run snapshot`). Delivery days and the text in `content/*.md` (things in `[square brackets]`) are also samples. See the checklist.
+- **Real photos, names, prices, fabrics and sizes; draft stock and colour names.** The store ships with your 336 products (every photo is its own product, except one abaya shown front and back) and your three hero banners. Each product's **name, price, fabric, length and chest are your real figures** from the WhatsApp group (`data/source/design-details.json`, updated 23 Dec 2026; a product is named after its website name plus a number, e.g. "Classic Abaya 001", and its WhatsApp design name is shown as "Design: Belt Cut Dana"). **Each abaya has one size, its standard length (54, 56 or 58).** **Stock (6 per variant), colour names and categories are still drafts**: colour names were matched to the photos by eye and may need small corrections. Edit them in the Sheet (or in `data/source/products.json`, then `npm run sheets:csv` and `npm run snapshot`). To add new designs: put the photos in `public/products/images` as `abaya-NNN-colour-1.jpg`, add the design to `data/source/products.by-design.json` and `design-details.json`, then run `npm run products:split`, `sheets:csv`, `sheets:seed`, `images` and `snapshot`. Delivery days and the text in `content/*.md` (things in `[square brackets]`) are also samples. See the checklist.
 - **Reviews start empty** on purpose. No fake reviews are shown; the section appears once you approve real ones.

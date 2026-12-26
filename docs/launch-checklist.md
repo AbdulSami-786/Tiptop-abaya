@@ -10,7 +10,7 @@ Tick each box as you go.
 - [ ] Create the Google Sheet and import the nine CSV files from `data/google-sheets/` ([apps-script/README.md](../apps-script/README.md), Part 1).
 - [ ] Paste in `apps-script/Code.gs`, run **TipTop → First-time setup** (Part 2).
 - [ ] Deploy as a **Web app** (Execute as _Me_, access _Anyone_) and copy the `/exec` URL (Part 3).
-- [ ] Put the URL in `.env` / Vercel / Netlify as **`APPS_SCRIPT_URL`** (server-only, never with `NEXT_PUBLIC_`), and set **`NEXT_PUBLIC_API_URL`** to `/api/store`.
+- [ ] Put the URL in `server/config.ts` (`DEFAULT_APPS_SCRIPT_URL`). No `.env` or Vercel/Netlify variable is needed.
 - [ ] Put your real address in **`NEXT_PUBLIC_SITE_URL`** (for example `https://www.yourstore.pk`).
 - [ ] **Place one real test order** from your phone. Check that the order appears in **Orders**, that stock in **Inventory** went down, and that you got the email.
       Then cancel it with **TipTop → Cancel selected order and restock**.
@@ -33,7 +33,7 @@ Tick each box as you go.
 
 ## 3. Products and photos
 
-- [ ] The 332 products (one per photo) already use **your real photos**, but their **names, prices, sizes, stock and colour names are drafts** (names like "Ombre Abaya 033", Rs 4,990–7,990, sizes 52–58, 6 in stock per variant). Replace them in the **Products** and **Inventory** tabs (see [manage-your-store.md](manage-your-store.md)). Check each colour name against its photo.
+- [ ] The 336 products already use **your real photos, names, prices, fabrics, lengths and chest sizes** (from the WhatsApp group). Still drafts: **sizes (52–58), stock (6 per variant), categories and colour names**. Replace them in the **Products** and **Inventory** tabs (see [manage-your-store.md](manage-your-store.md)). Check each colour name against its photo, and confirm which lengths you really sell (the listed standard length is 54–58 in).
 - [ ] Add fabric to each product (it is blank for now), and any badges such as `Best Seller` only when true.
 - [ ] Check **prices, sizes, colours, fabric, care instructions** for every product.
 - [ ] Check the **size guide** (`content/size-guide.md`): measurements in inches and the Urdu text.

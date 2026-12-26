@@ -3,8 +3,8 @@ store_name,TipTop Abaya House,Shown in the header and in emails.
 store_tagline,Premium Quality,
 store_email,,Public contact e-mail shown in the footer (optional).
 order_notify_email,,New-order e-mails go here. Leave empty to use the Google account that owns the script.
-whatsapp_number,920000000000,"Optional. Your own number, only used by the TipTop menu ""Open WhatsApp chat with customer"" (digits, e.g. 923001234567)."
-phone_display,,"Phone number shown in the footer, e.g. 0300 1234567 (optional)."
+whatsapp_number,923116177782,"Optional. Your own number, only used by the TipTop menu ""Open WhatsApp chat with customer"" (digits, e.g. 923001234567)."
+phone_display,+92 311 6177782,"Phone number shown in the footer, e.g. 0300 1234567 (optional)."
 business_hours,"Mon–Sat, 11am – 8pm",Shown in the footer.
 delivery_fee,200,Delivery charge per order in PKR.
 free_delivery_threshold,5000,Orders at or above this subtotal (PKR) ship free. Use 0 to disable free delivery.

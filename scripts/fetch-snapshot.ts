@@ -11,6 +11,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { csvToObjects } from './lib/csv'
 import { parseCatalog } from '../src/lib/catalog'
+import { appsScriptUrl } from '../server/config'
 import { writeParsedSnapshot } from './lib/parsedSnapshot'
 
 const root = process.cwd()
@@ -25,7 +26,7 @@ for (const f of ['.env', '.env.local']) {
 }
 // The real Apps Script address is the server-side APPS_SCRIPT_URL. A full https NEXT_PUBLIC_API_URL still works as before.
 const direct = (process.env.NEXT_PUBLIC_API_URL ?? '').trim()
-const apiUrl = (process.env.APPS_SCRIPT_URL ?? '').trim() || (/^https:\/\//.test(direct) ? direct : '')
+const apiUrl = appsScriptUrl().trim() || (/^https:\/\//.test(direct) ? direct : '')
 
 type Row = Record<string, unknown>
 const truthy = (v: unknown) =>

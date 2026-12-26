@@ -4,6 +4,7 @@ interface ManifestEntry {
   width: number
   height: number
   widths: number[]
+  v?: string
 }
 const manifest = manifestJson as Record<string, ManifestEntry>
 
@@ -12,7 +13,7 @@ export function webpSrcSet(src: string): string | null {
   const entry = manifest[src]
   if (!entry) return null
   const base = src.replace(/\.(jpe?g|png)$/i, '')
-  return entry.widths.map((w) => `${base}-${w}.webp ${w}w`).join(', ')
+  return entry.widths.map((w) => `${base}-${w}.webp${entry.v ? `?v=${entry.v}` : ''} ${w}w`).join(', ')
 }
 
 export function imageSize(src: string): { width: number; height: number } | null {

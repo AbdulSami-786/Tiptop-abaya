@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const settings = await getSettings()
   const text = fillPlaceholders(page.markdown, settings)
   return pageMetadata({
-    title: page.title,
-    description: excerpt(text),
+    title: page.seoTitle ?? page.title,
+    description: page.description ?? excerpt(text),
     path: `/pages/${page.slug}`,
     storeName: settings.name,
   })
