@@ -55,7 +55,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const s = readSettings((await getCatalog()).settings)
   const title = `${s.name} | Abaya in Karachi & Pakistan`
   const description =
-    'TipTop Abaya House, Karachi: shop black, embroidered, open-front, butterfly and Umrah abayas. Cash on delivery across Pakistan and 7-day exchange.'
+    'TipTop Abaya House, Karachi: shop black, embroidered, open-front, butterfly and Umrah abayas. Cash on delivery across Pakistan and free delivery in Karachi.'
   return {
     metadataBase: new URL(SITE_URL),
     title: { default: title, template: `%s | ${s.name}` },

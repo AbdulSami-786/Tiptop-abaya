@@ -4,6 +4,7 @@
  * It is loaded with a dynamic import and is never used in a production build.
  * Data lives in localStorage; the "password hash" is NOT secure, it only exists to make the forms testable.
  */
+import { ADVANCE_PENDING, needsAdvance } from './advance'
 import { ApiError } from './api'
 import type { AccountOrder, AccountUser, ChatMessage, OrderRequest } from './api'
 import { calculateTotals } from './pricing'
@@ -180,6 +181,12 @@ export async function chatUnread(token: string): Promise<number> {
 // ---------- simulated checkout ----------
 async function simulateOrder(req: OrderRequest): Promise<OrderResult> {
   await sleep(700)
+  if (needsAdvance(req.customer.city) && !(req.advance?.confirmed && req.advance.screenshot.data))
+    throw new ApiError(
+      'Orders outside Karachi need a Rs 500 advance payment. Please upload your payment screenshot (JPG or PNG).',
+      [],
+      'advance_required',
+    )
   const cat = snapshotCatalog.catalog
   const s = readSettings(cat.settings)
   const lines: OrderResultItem[] = []
@@ -217,6 +224,7 @@ async function simulateOrder(req: OrderRequest): Promise<OrderResult> {
     lines.map((l) => ({ unitPrice: l.unitPrice, qty: l.qty })),
     s.pricing,
     req.paymentMethod,
+    req.customer.city,
   )
   const d = new Date()
   const stamp = `${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`
@@ -226,6 +234,9 @@ async function simulateOrder(req: OrderRequest): Promise<OrderResult> {
     subtotal: totals.subtotal,
     deliveryFee: totals.deliveryFee,
     codFee: totals.codFee,
+    advanceAmount: totals.advanceAmount,
+    balanceDue: totals.balanceDue,
+    paymentStatus: totals.advanceAmount ? ADVANCE_PENDING : 'No Advance Required',
     eta: '4-6 working days',
     paymentMethod: req.paymentMethod,
     items: lines,

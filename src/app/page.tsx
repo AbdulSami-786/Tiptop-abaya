@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
     title: `${s.name} | Abaya in Karachi & Pakistan`,
     absoluteTitle: true,
     description:
-      'TipTop Abaya House, Karachi: shop black, embroidered, open-front, butterfly and Umrah abayas. Cash on delivery across Pakistan and 7-day exchange.',
+      'TipTop Abaya House, Karachi: shop black, embroidered, open-front, butterfly and Umrah abayas. Cash on delivery across Pakistan and free delivery in Karachi.',
     path: '/',
     storeName: s.name,
   })

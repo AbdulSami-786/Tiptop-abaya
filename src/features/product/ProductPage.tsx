@@ -3,7 +3,7 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
-import { Banknote, RefreshCw, Ruler, ShieldCheck } from 'lucide-react'
+import { Banknote, Ruler, ShieldCheck, Truck } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { Markdown } from '@/components/Markdown'
 import { ProductCarousel } from '@/components/ProductCarousel'
@@ -18,6 +18,7 @@ import { QuantityStepper } from '@/components/ui/QuantityStepper'
 import { RatingLine } from '@/components/ui/Rating'
 import { SizePills } from '@/components/ui/SizePills'
 import { Swatch } from '@/components/ui/Swatch'
+import { FREE_KARACHI } from '@/lib/advance'
 import { useAddToCart } from '@/features/cart/useAddToCart'
 import NotFoundPage from '@/features/pages/NotFoundPage'
 import { ReviewsSection } from '@/features/reviews/ReviewsSection'
@@ -337,7 +338,7 @@ function ProductView({ product }: { product: Product }) {
                     : 'Cash on Delivery available'}
                 </li>
                 <li className="flex items-center gap-3">
-                  <RefreshCw className="h-5 w-5 shrink-0" aria-hidden /> 7-day exchange
+                  <Truck className="h-5 w-5 shrink-0" aria-hidden /> {FREE_KARACHI}
                 </li>
                 <li className="flex items-center gap-3">
                   <ShieldCheck className="h-5 w-5 shrink-0" aria-hidden /> Secure ordering
@@ -384,7 +385,7 @@ function ProductView({ product }: { product: Product }) {
                   },
                   {
                     id: faqIds[4],
-                    title: 'Exchange & returns',
+                    title: 'Damaged or wrong items',
                     content: (
                       <Markdown className="!text-[15px]">
                         {fillPlaceholders(stripHeading(getMarkdown('returns-exchange')), settings)}

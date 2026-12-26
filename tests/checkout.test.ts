@@ -5,15 +5,18 @@ const valid: CheckoutValues = {
   name: 'Ayesha Khan',
   phone: '0312-3456789',
   email: '',
-  city: 'Lahore',
+  city: 'Karachi',
   otherCity: '',
   address: 'House 12, Street 4, Gulberg III',
   landmark: '',
   notes: '',
   paymentMethod: 'cod',
   paymentRef: '',
+  screenshot: null,
+  advanceConfirmed: false,
   website: '',
 }
+const shot = { name: 'pay.png', type: 'image/jpeg' as const, data: '/9j/abcd' }
 
 const errorsFor = (over: Partial<CheckoutValues>) => {
   const r = checkoutSchema.safeParse({ ...valid, ...over })
@@ -53,6 +56,24 @@ describe('checkout form validation', () => {
       expect(errorsFor({ paymentMethod: m, paymentRef: '' }).paymentRef, m).toBeTruthy()
       expect(errorsFor({ paymentMethod: m, paymentRef: 'TXN123456' }).paymentRef, m).toBeUndefined()
     }
+  })
+
+  it('needs a screenshot and a confirmation for every city except Karachi', () => {
+    for (const over of [
+      { city: 'Hyderabad' },
+      { city: 'Lahore' },
+      { city: OTHER_CITY, otherCity: 'Chitral' },
+    ]) {
+      expect(errorsFor(over)).toMatchObject({
+        screenshot: expect.stringMatching(/screenshot/),
+        advanceConfirmed: expect.stringMatching(/Rs 500/),
+      })
+      expect(Object.keys(errorsFor({ ...over, screenshot: shot }))).toEqual(['advanceConfirmed'])
+      expect(Object.keys(errorsFor({ ...over, advanceConfirmed: true }))).toEqual(['screenshot'])
+      expect(errorsFor({ ...over, screenshot: shot, advanceConfirmed: true })).toEqual({})
+    }
+    expect(errorsFor({ city: 'Karachi' })).toEqual({})
+    expect(errorsFor({ city: OTHER_CITY, otherCity: ' karachi ' })).toEqual({})
   })
 
   it('needs a real address, not just a few characters', () => {

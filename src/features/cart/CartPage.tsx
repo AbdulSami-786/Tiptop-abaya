@@ -62,7 +62,7 @@ export default function CartPage() {
             <h2 className="font-serif text-2xl">Order summary</h2>
             <OrderTotals
               totals={totals}
-              deliveryNote="Delivery is shown for Cash on Delivery orders. You can pick your payment method at checkout."
+              deliveryNote="Free Delivery in Karachi. Orders outside Karachi need a Rs 500 advance at checkout, and the rest is paid on delivery."
             />
             {hasProblems && (
               <p role="alert" className="text-[13px] font-medium text-sale">

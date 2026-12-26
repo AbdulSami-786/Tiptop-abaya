@@ -126,13 +126,6 @@ export function productLd(p: Product, opts: ProductLdOptions = {}): Ld {
         shippingRate: { '@type': 'MonetaryAmount', value: deliveryFee, currency: 'PKR' },
         shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'PK' },
       },
-      hasMerchantReturnPolicy: {
-        '@type': 'MerchantReturnPolicy',
-        applicableCountry: 'PK',
-        returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-        merchantReturnDays: 7,
-        refundType: 'https://schema.org/ExchangeRefund',
-      },
     },
     ...(rating && rating.count > 0
       ? {

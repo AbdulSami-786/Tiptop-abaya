@@ -145,6 +145,7 @@ starting with `private_`, `secret_` or `token_` is also hidden from the website.
 | Show bank / JazzCash / Easypaisa at checkout                    | Fill in its details in **Settings**. Leave them empty to hide the option.                                                                                                                                                                     |
 | Approve a review                                                | In **Reviews** tick `approved` (and `verified` if you matched it to an order).                                                                                                                                                                |
 | Process an order                                                | **Orders** tab → click the order row → **TipTop → Mark selected order Confirmed**, then **Dispatched…** (it asks for the courier tracking number).                                                                                            |
+| Check an advance payment (orders outside Karachi)               | **Orders** tab → open the `payment_screenshot` link and check your EasyPaisa account → click the row → **TipTop → Advance received: mark selected order Verified**. **Orders awaiting payment verification** lists all that are waiting.      |
 | Contact the customer on WhatsApp (your own phone)               | Click the order row → **TipTop → Open WhatsApp chat with customer** (message is pre-filled).                                                                                                                                                  |
 | Cancel an order                                                 | **TipTop → Cancel selected order and restock** (puts the items back in stock).                                                                                                                                                                |
 | Force the website to refresh now                                | **TipTop → Refresh catalog cache**. (Edits also refresh it automatically.)                                                                                                                                                                    |
@@ -168,6 +169,22 @@ Menu items: **TipTop → Reply to the selected website chat…** (click any mess
 
 The script also adds a `user_id` column to **Orders** by itself, so existing Sheets keep working. Guests can still order; their rows
 just have no `user_id`.
+
+## Advance payment for orders outside Karachi
+
+Karachi orders have free delivery and no advance. Every other city needs a Rs 500 advance by EasyPaisa, with a screenshot.
+The script refuses an order outside Karachi without one. It adds these columns to **Orders** by itself: `advance_amount`,
+`advance_method`, `balance_due`, `payment_status` and `payment_screenshot`. Screenshots are saved in a private Google Drive folder,
+**TipTop Payment Screenshots**, named after the order number.
+
+**Updating an existing store** (the script now also needs Google Drive access):
+
+1. Paste the new `Code.gs` **and** the new `appsscript.json`, then save.
+2. In the editor choose the function `authorizeDrive`, press ▶ Run and allow the new permission. Without this, orders outside Karachi fail.
+3. Reload the Sheet and run **TipTop → Formatting & validation only** for the payment status dropdown and colours.
+4. Publish it (next line), then deploy the website straight after.
+
+The amount is in `ADVANCE_AMOUNT` (`Code.gs`) and `src/lib/advance.ts`, and the account details are in `src/lib/advance.ts`.
 
 **After pasting a new Code.gs you must publish it:** Deploy → **Manage deployments** → pencil icon → Version: **New version** → Deploy.
 The web-app URL stays the same.

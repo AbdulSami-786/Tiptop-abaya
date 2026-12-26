@@ -23,7 +23,7 @@ export interface ContentPage {
 export const CONTENT_PAGES: ContentPage[] = [
   { slug: 'about', file: 'about', title: 'About us' },
   { slug: 'shipping', file: 'shipping', title: 'Shipping & delivery' },
-  { slug: 'returns', file: 'returns-exchange', title: 'Exchange & returns' },
+  { slug: 'returns', file: 'returns-exchange', title: 'Damaged or wrong items' },
   { slug: 'faq', file: 'faq', title: 'FAQ' },
   { slug: 'size-guide', file: 'size-guide', title: 'Size guide' },
   { slug: 'privacy', file: 'privacy', title: 'Privacy policy' },

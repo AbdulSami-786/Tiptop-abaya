@@ -10,7 +10,7 @@ TipTop Abaya House ("we", "us") respects your privacy. This page explains what w
 
 ## What we collect
 
-- **When you place an order:** your name, mobile number, email address (optional), delivery address, city, nearest landmark, order notes, the items you ordered and, if you pay by bank transfer, JazzCash or Easypaisa, your transaction ID.
+- **When you place an order:** your name, mobile number, email address (optional), delivery address, city, nearest landmark, order notes, the items you ordered and, if you pay by bank transfer, JazzCash or Easypaisa, your transaction ID. If your order needs an advance payment, we also keep the payment screenshot you upload.
 - **When you track an order:** the order number and phone number you type, only to find your order.
 - **When you subscribe to our newsletter:** your email address.
 - **When you write a review:** your name, city and the review text.
@@ -18,12 +18,12 @@ TipTop Abaya House ("we", "us") respects your privacy. This page explains what w
 ## Why we use it
 
 - To confirm, prepare and deliver your order, and to contact you about it (by chat on the website, by phone or by SMS).
-- To handle exchanges, returns and customer support.
+- To handle damaged or wrong items and customer support.
 - To send you news and offers, only if you subscribed. You can ask us to remove you at any time.
 
 ## Who sees it
 
-- Our team, through our order records, which are kept in Google Sheets in our Google account. Google processes this data on our behalf.
+- Our team, through our order records, which are kept in Google Sheets and Google Drive in our Google account. Google processes this data on our behalf.
 - Courier companies, who receive your name, phone number and address so they can deliver your parcel.
 - We do not sell your information.
 
@@ -33,7 +33,7 @@ This website saves your cart, wishlist, recently viewed items and your last orde
 
 ## How long we keep it
 
-We keep order records for as long as needed for delivery, exchanges and our accounts: [for example, 3 years].
+We keep order records for as long as needed for delivery and our accounts: [for example, 3 years].
 
 ## Your choices
 

@@ -4,6 +4,7 @@ import { calculateTotals, type Totals } from '@/lib/pricing'
 import { imagesForColor, isVariantAvailable, variantFor } from '@/lib/product'
 import type { PaymentMethod, Product, Variant } from '@/lib/types'
 import { MAX_QTY, useCart, type CartLine } from '@/store/cart'
+import { usePrefs } from '@/store/prefs'
 
 export interface PricedLine extends CartLine {
   product: Product | undefined
@@ -26,8 +27,13 @@ export interface CartSummary {
   hasProblems: boolean
 }
 
-/** Cart lines joined with the live catalogue: prices, photos, stock and per-line problems. */
-export function useCartLines(method: PaymentMethod = 'cod'): CartSummary {
+/**
+ * Cart lines joined with the live catalogue: prices, photos, stock and per-line problems.
+ * Delivery and the advance depend on the city: the one given, or else the visitor's saved city.
+ */
+export function useCartLines(method: PaymentMethod = 'cod', forCity?: string): CartSummary {
+  const savedCity = usePrefs((s) => s.city)
+  const city = forCity ?? savedCity
   const stored = useCart((s) => s.lines)
   const { productByHandle, settings } = useStore()
 
@@ -62,9 +68,10 @@ export function useCartLines(method: PaymentMethod = 'cod'): CartSummary {
         orderable.map((l) => ({ unitPrice: l.unitPrice, qty: l.qty, hijab: l.hijab })),
         settings.pricing,
         method,
+        city,
       ),
       count: stored.reduce((n, l) => n + l.qty, 0),
       hasProblems: lines.some((l) => l.problem),
     }
-  }, [stored, productByHandle, settings, method])
+  }, [stored, productByHandle, settings, method, city])
 }

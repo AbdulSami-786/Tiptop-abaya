@@ -327,7 +327,7 @@ const settings: Cell[][] = [
     'Announcement bar rotates through announcement_1 to 3. Leave blank to skip one.',
   ],
   ['announcement_2', 'Cash on Delivery available nationwide', ''],
-  ['announcement_3', '7-day exchange on every order', ''],
+  ['announcement_3', 'Free Delivery in Karachi', ''],
   [
     'store_address',
     'House # 1001, Block-8, Azizabad, F.B Area Near Moor Park, Karachi',
@@ -403,7 +403,7 @@ const settings: Cell[][] = [
   ['allow_other_cities', true, 'TRUE = customers can order from a city not in the Cities tab ("Other").'],
   [
     'home_seo_text',
-    'TipTop Abaya House is a Pakistani abaya brand offering premium everyday, office, occasion and Umrah abayas. Order online with Cash on Delivery anywhere in Pakistan, enjoy easy 7-day exchanges, and get help from our chat before and after you order.',
+    'TipTop Abaya House is a Pakistani abaya brand offering premium everyday, office, occasion and Umrah abayas. Order online with Cash on Delivery anywhere in Pakistan, and get help from our chat before and after you order.',
     'Collapsible text at the bottom of the home page (good for search engines).',
   ],
 ]
@@ -434,6 +434,11 @@ writeCsv(
     'tracking_number',
     'admin_notes',
     'user_id',
+    'advance_amount',
+    'advance_method',
+    'balance_due',
+    'payment_status',
+    'payment_screenshot',
   ],
   [],
 )

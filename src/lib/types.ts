@@ -103,6 +103,10 @@ export interface OrderResult {
   subtotal: number
   deliveryFee: number
   codFee: number
+  /** 0 for Karachi */
+  advanceAmount: number
+  balanceDue: number
+  paymentStatus: string
   eta: string
   paymentMethod: PaymentMethod
   items: OrderResultItem[]

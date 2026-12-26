@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 **Do you offer Cash on Delivery?**
-Yes, Cash on Delivery is available all over Pakistan.
+Yes, Cash on Delivery is available all over Pakistan. Outside Karachi we ask for a Rs 500 advance to confirm your order, and you pay the rest on delivery.
 
 **How long does delivery take?**
 Ready-to-ship items usually arrive in 4–11 working days depending on your city (choose your city on any product page to see your estimate). Made-to-order items take about 10–12 working days.
@@ -12,8 +12,8 @@ Abaya sizes are based on length in inches. Check the Size Guide on each product 
 **What is Nida fabric?**
 Nida is a light, breathable, wrinkle-resistant fabric with a soft drape. It is the most popular abaya fabric for Pakistan's climate.
 
-**Can I exchange my abaya?**
-Yes, within 7 days of delivery. See our Exchange & Returns policy.
+**Is delivery free?**
+Delivery is free in Karachi. For other cities, see our Shipping & Delivery page.
 
 **Is a hijab included?**
 Not unless the product says so. You can add a matching hijab on the product page.

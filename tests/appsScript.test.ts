@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { calculateTotals } from '../src/lib/pricing'
-import { createEnv, type Cell } from './helpers/appsScriptEnv'
+import { createEnv, SCREENSHOT, type Cell } from './helpers/appsScriptEnv'
 
 const SKU = 'TT-ABY-001-WHI-52' // Classic Abaya 001, White, size 52: Rs 5,490 (stock set to 10 by the harness)
 /** The cheapest sample products cost Rs 4,990 (prayer and niqab sets). */
@@ -757,6 +757,8 @@ describe('customer accounts', () => {
       items: [{ variant_sku: SKU, qty: 1, hijab: false }],
       payment_method: 'cod',
       payment_ref: '',
+      advance_confirmed: true,
+      advance_screenshot: { data: SCREENSHOT },
       website: '',
     }) as { ok: boolean; order_id: string }
     expect(placed.ok).toBe(true)

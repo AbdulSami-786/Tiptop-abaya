@@ -1,10 +1,11 @@
 'use client'
 
+import { FREE_KARACHI } from '@/lib/advance'
 import { formatPrice } from '@/lib/format'
 import { LANDINGS } from '@/lib/seo/landings'
 import { useId, useState } from 'react'
 import Link from 'next/link'
-import { Banknote, MapPin, RefreshCw, Sparkles } from 'lucide-react'
+import { Banknote, MapPin, Sparkles, Truck } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { SectionHeader } from '@/components/SectionHeader'
 import { ButtonLink } from '@/components/ui/Button'
@@ -21,7 +22,7 @@ import { InstagramIcon } from '@/components/ui/icons'
 const TRUST = [
   { icon: MapPin, text: 'Nationwide delivery' },
   { icon: Banknote, text: 'Cash on Delivery' },
-  { icon: RefreshCw, text: 'Easy 7-day exchange' },
+  { icon: Truck, text: FREE_KARACHI },
   { icon: Sparkles, text: 'Premium quality fabrics' },
 ]
 
@@ -365,8 +366,7 @@ export function SeoText() {
             `${settings.name} is an abaya house in Karachi. Browse ${catalog.products.length} designs${from ? ` from ${from}` : ''}, including black, embroidered, open-front, butterfly and Umrah abayas.`}
         </p>
         <p className="mt-3 leading-relaxed text-muted">
-          Looking for the best abaya in Pakistan? Order online, pay cash on delivery and exchange within 7
-          days if the size is not right.
+          Looking for the best abaya in Pakistan? Order online and pay cash on delivery.
           {settings.address ? ` Visit us at ${settings.address}.` : ''}
         </p>
         <ul className="mt-5 flex flex-wrap justify-center gap-2" aria-label="Popular searches">

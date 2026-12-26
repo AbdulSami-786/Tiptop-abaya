@@ -34,8 +34,30 @@ var TAB = {
 var ORDER_STATUSES = ['New', 'Confirmed', 'Dispatched', 'Delivered', 'Cancelled', 'Returned']
 var PAYMENT_METHODS = ['cod', 'bank', 'jazzcash', 'easypaisa']
 
+// Orders outside Karachi need this advance (PKR). Karachi: free delivery and no advance. Keep in step with src/lib/advance.ts.
+var ADVANCE_AMOUNT = 500
+var ADVANCE_METHOD = 'EasyPaisa'
+var PAYMENT_STATUS = {
+  NONE: 'No Advance Required',
+  PENDING: 'Advance Payment Pending Verification',
+  VERIFIED: 'Advance Payment Verified',
+  REJECTED: 'Advance Payment Not Received',
+}
+// Columns that older Orders tabs do not have yet; they are added at the right end automatically.
+var ORDER_EXTRA_COLUMNS = [
+  'user_id',
+  'advance_amount',
+  'advance_method',
+  'balance_due',
+  'payment_status',
+  'payment_screenshot',
+]
+var SCREENSHOT_FOLDER_NAME = 'TipTop Payment Screenshots'
+
 var LIMITS = {
-  MAX_BODY_CHARS: 20000, // reject bigger POST bodies
+  MAX_BODY_CHARS: 20000, // reject bigger POST bodies (the payment screenshot is counted separately)
+  MAX_SCREENSHOT_CHARS: 2000000, // base64, about 1.5 MB
+  ORDER_REPLAY_SEC: 21600, // a repeated submit of the same checkout returns the same order for 6 hours
   MAX_LINES: 10,
   MAX_QTY: 5,
   ORDERS_PER_WINDOW: 3, // per phone number
@@ -82,7 +104,9 @@ function doPost(e) {
   try {
     var raw = e && e.postData && e.postData.contents ? String(e.postData.contents) : ''
     if (!raw) return jsonOut_(fail_('Empty request.', 'bad_request'))
-    if (raw.length > LIMITS.MAX_BODY_CHARS) return jsonOut_(fail_('Request too large.', 'too_large'))
+    var maxChars =
+      LIMITS.MAX_BODY_CHARS + (raw.indexOf('"advance_screenshot"') === -1 ? 0 : LIMITS.MAX_SCREENSHOT_CHARS)
+    if (raw.length > maxChars) return jsonOut_(fail_('Request too large.', 'too_large'))
     var body
     try {
       body = JSON.parse(raw)
@@ -92,6 +116,10 @@ function doPost(e) {
     if (!body || typeof body !== 'object') return jsonOut_(fail_('Invalid request.', 'bad_request'))
 
     var action = toStr_(body.action).toLowerCase()
+    var shot = action === 'order' && body.advance_screenshot ? body.advance_screenshot.data : ''
+    var shotChars = typeof shot === 'string' ? shot.length : 0
+    if (raw.length - shotChars > LIMITS.MAX_BODY_CHARS)
+      return jsonOut_(fail_('Request too large.', 'too_large'))
     if (action === 'order') return jsonOut_(handleOrder_(body))
     if (action === 'newsletter') return jsonOut_(handleNewsletter_(body))
     if (action === 'review') return jsonOut_(handleReview_(body))
@@ -535,6 +563,10 @@ function handleOrder_(body) {
   var buyer = body.token ? authUser_(body.token) : null
   input.userId = buyer ? toStr_(buyer.user.user_id) : ''
 
+  // the same checkout sent twice (slow connection, double tap) must not create a second order or a second advance
+  var replay = replayedOrder_(input.requestId)
+  if (replay) return replay
+
   if (rateCount_('order', input.phone) >= LIMITS.ORDERS_PER_WINDOW) {
     return fail_(
       'We have already received several orders from this number. Please wait a few minutes, or message us in the website chat.',
@@ -551,7 +583,10 @@ function handleOrder_(body) {
 
   var placed
   try {
+    replay = replayedOrder_(input.requestId)
+    if (replay) return replay
     placed = placeOrderLocked_(input)
+    if (placed.ok) rememberOrder_(input.requestId, placed.response)
   } finally {
     lock.releaseLock()
   }
@@ -565,6 +600,72 @@ function handleOrder_(body) {
     logError_(err) // the order is saved; a failed e-mail must not fail the customer
   }
   return placed.response
+}
+
+function replayedOrder_(requestId) {
+  if (!requestId) return null
+  var saved = CacheService.getScriptCache().get('order_req_' + requestId)
+  return saved ? JSON.parse(saved) : null
+}
+
+function rememberOrder_(requestId, response) {
+  if (!requestId) return
+  try {
+    CacheService.getScriptCache().put(
+      'order_req_' + requestId,
+      JSON.stringify(response),
+      LIMITS.ORDER_REPLAY_SEC,
+    )
+  } catch (err) {
+    logError_(err) // the order is already saved
+  }
+}
+
+/** "Karachi", " karachi ", "Karachi, Sindh" → true. Every other city needs the advance. */
+function isKarachi_(city) {
+  return /^karachi(city|sindh|pakistan)*$/.test(
+    toStr_(city)
+      .toLowerCase()
+      .replace(/[^a-z]/g, ''),
+  )
+}
+
+/** A real JPG or PNG (checked by its first bytes, not by what the browser says), or null. */
+function parseScreenshot_(shot) {
+  var data = shot && typeof shot.data === 'string' ? shot.data : ''
+  if (data.length < 40 || data.length > LIMITS.MAX_SCREENSHOT_CHARS) return null
+  var mime = data.indexOf('/9j/') === 0 ? 'image/jpeg' : data.indexOf('iVBORw0KGgo') === 0 ? 'image/png' : ''
+  if (!mime || data.length % 4 !== 0 || !/^[A-Za-z0-9+\/]+={0,2}$/.test(data)) return null
+  return { data: data, mime: mime }
+}
+
+/** The private Drive folder for payment screenshots (created the first time it is needed). */
+function screenshotFolder_() {
+  var props = PropertiesService.getScriptProperties()
+  var id = props.getProperty('SCREENSHOT_FOLDER_ID')
+  if (id) {
+    try {
+      var folder = DriveApp.getFolderById(id)
+      if (!folder.isTrashed()) return folder
+    } catch (err) {
+      logError_(err) // deleted: make a new one
+    }
+  }
+  var created = DriveApp.createFolder(SCREENSHOT_FOLDER_NAME)
+  props.setProperty('SCREENSHOT_FOLDER_ID', created.getId())
+  return created
+}
+
+/** Run once from the script editor after an update, so Google asks for the Drive permission. */
+function authorizeDrive() {
+  console.log('Screenshots are saved in: ' + screenshotFolder_().getUrl())
+}
+
+/** Saves the screenshot as "<order id>.jpg" and returns its link. The file stays private to the store's Google account. */
+function saveScreenshot_(orderId, shot) {
+  var name = orderId + (shot.mime === 'image/png' ? '.png' : '.jpg')
+  var blob = Utilities.newBlob(Utilities.base64Decode(shot.data), shot.mime, name)
+  return screenshotFolder_().createFile(blob).getUrl()
 }
 
 /** Checks the request shape. Prices in the request are never read. */
@@ -608,6 +709,28 @@ function validateOrderInput_(body) {
   if (paymentRef.length > 60)
     return fail_('The transaction ID is too long.', 'validation', { field: 'payment_ref' })
 
+  // outside Karachi: no order without the advance payment screenshot
+  var screenshot = null
+  if (!isKarachi_(city)) {
+    screenshot = parseScreenshot_(body.advance_screenshot)
+    if (!screenshot)
+      return fail_(
+        'Orders outside Karachi need a Rs ' +
+          ADVANCE_AMOUNT +
+          ' advance payment. Please upload your payment screenshot (JPG or PNG).',
+        'advance_required',
+        { field: 'advance_screenshot' },
+      )
+    if (body.advance_confirmed !== true)
+      return fail_(
+        'Please confirm that you have transferred the Rs ' + ADVANCE_AMOUNT + ' advance.',
+        'advance_required',
+        { field: 'advance_confirmed' },
+      )
+  }
+  var requestId = toStr_(body.request_id)
+  if (!/^[A-Za-z0-9-]{16,64}$/.test(requestId)) requestId = ''
+
   var items = body.items
   if (!Array.isArray(items) || items.length < 1 || items.length > LIMITS.MAX_LINES) {
     return fail_('Your cart must have between 1 and ' + LIMITS.MAX_LINES + ' items.', 'validation')
@@ -636,6 +759,8 @@ function validateOrderInput_(body) {
       notes: notes,
       method: method,
       paymentRef: paymentRef,
+      screenshot: screenshot,
+      requestId: requestId,
       items: lines,
       source: toStr_(body.source) || 'web',
     },
@@ -656,7 +781,9 @@ function placeOrderLocked_(input) {
   var inventory = readTab_(TAB.INVENTORY)
   var productsTab = readTab_(TAB.PRODUCTS)
   var cities = readTab_(TAB.CITIES)
-  ensureColumn_(TAB.ORDERS, 'user_id') // older Sheets get the new column automatically
+  ORDER_EXTRA_COLUMNS.forEach(function (h) {
+    ensureColumn_(TAB.ORDERS, h) // older Sheets get the new columns automatically
+  })
   var orders = readTab_(TAB.ORDERS)
   if (!orders.sheet) return fail_('Orders are not set up yet. Please try again later.', 'server_error')
 
@@ -740,10 +867,16 @@ function placeOrderLocked_(input) {
     return s + l.line_total
   }, 0)
   var threshold = toNum_(settings.free_delivery_threshold) || 0
-  var deliveryFee = threshold > 0 && subtotal >= threshold ? 0 : toNum_(settings.delivery_fee) || 0
+  var karachi = isKarachi_(input.city)
+  var deliveryFee =
+    karachi || (threshold > 0 && subtotal >= threshold) ? 0 : toNum_(settings.delivery_fee) || 0
   var codFee = input.method === 'cod' ? toNum_(settings.cod_fee) || 0 : 0
   var discount = 0
   var total = subtotal + deliveryFee + codFee - discount
+  // the advance is part of the total, not an extra charge
+  var advance = karachi ? 0 : ADVANCE_AMOUNT
+  var balance = Math.max(0, total - advance)
+  var paymentStatus = karachi ? PAYMENT_STATUS.NONE : PAYMENT_STATUS.PENDING
 
   // 5) estimated delivery
   var eta
@@ -759,7 +892,26 @@ function placeOrderLocked_(input) {
     eta = formatRange_([dispatch[0] + transit[0], dispatch[1] + transit[1]])
   }
 
-  // 6) decrement stock
+  // 6) order number, and the screenshot (saved before anything changes: if the upload fails, nothing is ordered)
+  var existingIds = {}
+  orders.rows.forEach(function (r) {
+    existingIds[toStr_(r.order_id)] = true
+  })
+  var orderId = makeOrderId_(existingIds)
+  var screenshotUrl = ''
+  if (!karachi) {
+    try {
+      screenshotUrl = saveScreenshot_(orderId, input.screenshot)
+    } catch (err) {
+      logError_(err)
+      return fail_(
+        'We could not save your payment screenshot, so the order was not placed. Please try again. You do not need to pay again.',
+        'upload_failed',
+      )
+    }
+  }
+
+  // 7) decrement stock
   var stockCol = inventory.index.stock
   Object.keys(needBySku).forEach(function (sku) {
     var v = variantBySku[sku]
@@ -767,12 +919,7 @@ function placeOrderLocked_(input) {
     inventory.sheet.getRange(v._row, stockCol).setValue(Math.max(0, stock - needBySku[sku]))
   })
 
-  // 7) write the order
-  var existingIds = {}
-  orders.rows.forEach(function (r) {
-    existingIds[toStr_(r.order_id)] = true
-  })
-  var orderId = makeOrderId_(existingIds)
+  // 8) write the order
   var createdAt = new Date()
   var fullAddress = input.landmark ? input.address + ' (Near: ' + input.landmark + ')' : input.address
 
@@ -812,6 +959,11 @@ function placeOrderLocked_(input) {
     tracking_number: '',
     admin_notes: '',
     user_id: input.userId || '',
+    advance_amount: advance,
+    advance_method: advance ? ADVANCE_METHOD : '',
+    balance_due: balance,
+    payment_status: paymentStatus,
+    payment_screenshot: screenshotUrl,
   }
   var rowValues = orders.headers.map(function (h) {
     return Object.prototype.hasOwnProperty.call(values, h) ? values[h] : ''
@@ -836,6 +988,10 @@ function placeOrderLocked_(input) {
     total: total,
     method: input.method,
     payment_ref: input.paymentRef,
+    advance: advance,
+    balance: balance,
+    payment_status: paymentStatus,
+    screenshot_url: screenshotUrl,
     eta: eta,
     storeName: toStr_(settings.store_name) || 'TipTop Abaya House',
     notifyTo: toStr_(settings.order_notify_email),
@@ -855,6 +1011,9 @@ function placeOrderLocked_(input) {
       total: total,
       eta: eta,
       payment_method: input.method,
+      advance_amount: advance,
+      balance_due: balance,
+      payment_status: paymentStatus,
       customer_name: input.name,
       phone: input.phone,
       city: values.city,
@@ -926,7 +1085,20 @@ function notifyNewOrder_(o, rowUrl) {
     (o.cod_fee ? '<br>COD fee ' + money_(o.cod_fee) : '') +
     '<br><strong style="font-size:16px">Total ' +
     money_(o.total) +
-    '</strong></p>' +
+    '</strong>' +
+    (o.advance
+      ? '<br>Advance (' + ADVANCE_METHOD + ') ' + money_(o.advance) + '<br>Remaining ' + money_(o.balance)
+      : '') +
+    '</p>' +
+    (o.advance
+      ? '<p style="font-size:14px;line-height:1.6;background:#fff2cc;padding:12px"><strong>' +
+        esc_(o.payment_status) +
+        '</strong><br>Check your EasyPaisa account for ' +
+        money_(o.advance) +
+        ' before you confirm this order. <a href="' +
+        esc_(o.screenshot_url) +
+        '">Open payment screenshot</a></p>'
+      : '') +
     '<p style="font-size:14px;line-height:1.6;background:#faf7f2;padding:12px"><strong>' +
     esc_(o.name) +
     '</strong><br>' +
@@ -1122,6 +1294,10 @@ function onOpen() {
     .addItem('Cancel selected order and restock', 'menuCancelAndRestock')
     .addItem('Open WhatsApp chat with customer', 'menuOpenWhatsApp')
     .addSeparator()
+    .addItem('Orders awaiting payment verification', 'menuPendingPayments')
+    .addItem('Advance received: mark selected order Verified', 'menuAdvanceVerified')
+    .addItem('Advance not received for selected order', 'menuAdvanceRejected')
+    .addSeparator()
     .addItem('Reply to the selected website chat…', 'menuReplyChat')
     .addItem('Reset a customer password…', 'menuResetPassword')
     .addSeparator()
@@ -1174,15 +1350,74 @@ function setCell_(sel, header, value) {
   if (col > 0) sel.sheet.getRange(sel.row, col).setValue(value)
 }
 
-function menuMarkConfirmed() {
+/** Asks before an order moves on while its advance is not verified. */
+function advanceOk_(sel) {
+  var status = toStr_(sel.data.payment_status)
+  if (status !== PAYMENT_STATUS.PENDING && status !== PAYMENT_STATUS.REJECTED) return true
+  var ui = SpreadsheetApp.getUi()
+  return (
+    ui.alert('Order ' + sel.data.order_id + ': ' + status + '. Continue anyway?', ui.ButtonSet.YES_NO) ===
+    ui.Button.YES
+  )
+}
+
+function setAdvanceStatus_(status) {
   var sel = selectedOrder_()
   if (!sel) return
+  if (!(toNum_(sel.data.advance_amount) > 0)) {
+    SpreadsheetApp.getUi().alert('This order does not need an advance payment.')
+    return
+  }
+  setCell_(sel, 'payment_status', status)
+}
+
+function menuAdvanceVerified() {
+  setAdvanceStatus_(PAYMENT_STATUS.VERIFIED)
+}
+
+function menuAdvanceRejected() {
+  setAdvanceStatus_(PAYMENT_STATUS.REJECTED)
+}
+
+/** Lists every open order whose advance still has to be checked. */
+function menuPendingPayments() {
+  var pending = readTab_(TAB.ORDERS).rows.filter(function (r) {
+    return toStr_(r.payment_status) === PAYMENT_STATUS.PENDING && toStr_(r.status) !== 'Cancelled'
+  })
+  SpreadsheetApp.getUi().alert(
+    pending.length
+      ? pending.length +
+          ' order(s) awaiting payment verification:\n\n' +
+          pending
+            .slice(-30)
+            .map(function (r) {
+              return (
+                'Row ' +
+                r._row +
+                ': ' +
+                toStr_(r.order_id) +
+                ' · ' +
+                toStr_(r.customer_name) +
+                ' · ' +
+                toStr_(r.city) +
+                ' · ' +
+                money_(toNum_(r.advance_amount) || 0)
+              )
+            })
+            .join('\n')
+      : 'No orders are waiting for payment verification.',
+  )
+}
+
+function menuMarkConfirmed() {
+  var sel = selectedOrder_()
+  if (!sel || !advanceOk_(sel)) return
   setCell_(sel, 'status', 'Confirmed')
 }
 
 function menuMarkDispatched() {
   var sel = selectedOrder_()
-  if (!sel) return
+  if (!sel || !advanceOk_(sel)) return
   var ui = SpreadsheetApp.getUi()
   var res = ui.prompt(
     'Dispatch order ' + sel.data.order_id,
@@ -1264,6 +1499,12 @@ function menuOpenWhatsApp() {
     (items ? ' for ' + items : '') +
     ' (total ' +
     money_(toNum_(sel.data.total) || 0) +
+    (toNum_(sel.data.advance_amount) > 0
+      ? ', advance ' +
+        money_(toNum_(sel.data.advance_amount)) +
+        ', remaining ' +
+        money_(toNum_(sel.data.balance_due) || 0)
+      : '') +
     ').\n' +
     'Delivery address: ' +
     toStr_(sel.data.address) +
@@ -1315,6 +1556,9 @@ function colLetter_(n) {
 function setupSheet_() {
   var ss = getSpreadsheet_()
   var report = []
+  ORDER_EXTRA_COLUMNS.forEach(function (h) {
+    ensureColumn_(TAB.ORDERS, h)
+  })
   Object.keys(TAB).forEach(function (k) {
     var sheet = ss.getSheetByName(TAB[k])
     if (!sheet) {
@@ -1376,14 +1620,44 @@ function setupSheet_() {
         .setRanges([area])
         .build()
     }
-    orders.sheet.setConditionalFormatRules([
-      rule('New', '#fff2cc'), // yellow
-      rule('Confirmed', '#ead1dc'),
-      rule('Dispatched', '#cfe2f3'), // blue
-      rule('Delivered', '#d9ead3'), // green
-      rule('Cancelled', '#e0e0e0'), // grey
-      rule('Returned', '#f4cccc'),
-    ])
+    var payRules = []
+    if (orders.index.payment_status) {
+      var payRange = orders.sheet.getRange(2, orders.index.payment_status, maxRows, 1)
+      payRange.setDataValidation(
+        SpreadsheetApp.newDataValidation()
+          .requireValueInList(
+            Object.keys(PAYMENT_STATUS).map(function (k) {
+              return PAYMENT_STATUS[k]
+            }),
+            true,
+          )
+          .setAllowInvalid(false)
+          .build(),
+      )
+      var payRule = function (text, color) {
+        return SpreadsheetApp.newConditionalFormatRule()
+          .whenTextEqualTo(text)
+          .setBackground(color)
+          .setRanges([payRange])
+          .build()
+      }
+      payRules = [
+        payRule(PAYMENT_STATUS.PENDING, '#f9cb9c'), // orange
+        payRule(PAYMENT_STATUS.VERIFIED, '#b6d7a8'), // green
+        payRule(PAYMENT_STATUS.REJECTED, '#ea9999'), // red
+      ]
+    }
+    // the payment colours come first, so they win over the row colour in their own column
+    orders.sheet.setConditionalFormatRules(
+      payRules.concat([
+        rule('New', '#fff2cc'), // yellow
+        rule('Confirmed', '#ead1dc'),
+        rule('Dispatched', '#cfe2f3'), // blue
+        rule('Delivered', '#d9ead3'), // green
+        rule('Cancelled', '#e0e0e0'), // grey
+        rule('Returned', '#f4cccc'),
+      ]),
+    )
     if (orders.index.phone) orders.sheet.getRange(2, orders.index.phone, maxRows, 1).setNumberFormat('@')
     if (orders.index.created_at)
       orders.sheet.getRange(2, orders.index.created_at, maxRows, 1).setNumberFormat('yyyy-mm-dd hh:mm')
@@ -1829,7 +2103,9 @@ function ensureColumn_(tabName, header) {
           return String(h).trim()
         })
     : []
-  if (head.indexOf(header) === -1) sheet.getRange(1, head.length + 1).setValue(header)
+  if (head.indexOf(header) !== -1) return
+  if (head.length && head.length >= sheet.getMaxColumns()) sheet.insertColumnAfter(head.length)
+  sheet.getRange(1, head.length + 1).setValue(header)
 }
 
 function authFail_() {
@@ -10742,7 +11018,7 @@ var SEED_ = {
         'Announcement bar rotates through announcement_1 to 3. Leave blank to skip one.',
       ],
       ['announcement_2', 'Cash on Delivery available nationwide', ''],
-      ['announcement_3', '7-day exchange on every order', ''],
+      ['announcement_3', 'Free Delivery in Karachi', ''],
       [
         'store_address',
         'House # 1001, Block-8, Azizabad, F.B Area Near Moor Park, Karachi',
@@ -10820,7 +11096,7 @@ var SEED_ = {
       ['allow_other_cities', true, 'TRUE = customers can order from a city not in the Cities tab ("Other").'],
       [
         'home_seo_text',
-        'TipTop Abaya House is a Pakistani abaya brand offering premium everyday, office, occasion and Umrah abayas. Order online with Cash on Delivery anywhere in Pakistan, enjoy easy 7-day exchanges, and get help from our chat before and after you order.',
+        'TipTop Abaya House is a Pakistani abaya brand offering premium everyday, office, occasion and Umrah abayas. Order online with Cash on Delivery anywhere in Pakistan, and get help from our chat before and after you order.',
         'Collapsible text at the bottom of the home page (good for search engines).',
       ],
     ],
@@ -10848,6 +11124,11 @@ var SEED_ = {
       'tracking_number',
       'admin_notes',
       'user_id',
+      'advance_amount',
+      'advance_method',
+      'balance_due',
+      'payment_status',
+      'payment_screenshot',
     ],
     rows: [],
   },

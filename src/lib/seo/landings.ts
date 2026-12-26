@@ -1,4 +1,5 @@
 import type { FaqItem } from '@/lib/content'
+import { ADVANCE_AMOUNT } from '@/lib/advance'
 import { formatPrice } from '@/lib/format'
 import type { StoreSettings } from '@/lib/settings'
 import type { Catalog, Product } from '@/lib/types'
@@ -59,17 +60,18 @@ const all = () => true
 const delivery = (c: LandingContext) =>
   `Orders ship from Karachi and reach Karachi in about ${c.karachiDays}, and ${c.cityCount > 1 ? `${c.cityCount} cities` : 'other cities'} across Pakistan in ${c.nationwideDays}. Cash on delivery is available.`
 
-const exchange =
-  'You can request an exchange within 7 days of delivery. The item must be unworn and unwashed, with tags and original packaging.'
-
 const commonFaqs = (c: LandingContext): FaqItem[] => [
   {
     question: 'Do you offer cash on delivery?',
-    answer: `Yes. Cash on Delivery is available at ${c.name}. You pay the rider when the parcel reaches you.`,
+    answer: `Yes. Cash on Delivery is available at ${c.name}. In Karachi you pay the rider when the parcel reaches you. In other cities you pay a small advance first and the rest on delivery.`,
   },
   {
     question: 'What is the delivery charge?',
-    answer: `Delivery is ${formatPrice(c.deliveryFee)} per order, and it is free when your order is ${formatPrice(c.freeDelivery)} or more.`,
+    answer: `Delivery in Karachi is free. For other cities it is ${formatPrice(c.deliveryFee)} per order, and it is free when your order is ${formatPrice(c.freeDelivery)} or more.`,
+  },
+  {
+    question: 'Do I need to pay an advance?',
+    answer: `Not in Karachi. For other cities we ask for a ${formatPrice(ADVANCE_AMOUNT)} advance to confirm the order. It is part of your total, and you pay the rest on delivery.`,
   },
 ]
 
@@ -78,7 +80,7 @@ export const LANDINGS: Landing[] = [
     slug: 'abaya-in-karachi',
     title: 'Abaya in Karachi – Buy Online',
     description:
-      'Shop abayas in Karachi from TipTop Abaya House, Azizabad. Black, embroidered, open-front and Umrah abayas, cash on delivery and 7-day exchange.',
+      'Shop abayas in Karachi from TipTop Abaya House, Azizabad. Black, embroidered, open-front and Umrah abayas, with free delivery in Karachi and cash on delivery.',
     h1: 'Abaya in Karachi',
     lead: 'Abayas from our Karachi house, delivered to your door with cash on delivery.',
     keywords: [
@@ -93,7 +95,7 @@ export const LANDINGS: Landing[] = [
     match: all,
     intro: (c) => [
       `${c.name} is an abaya house in Karachi. Our address is ${c.address || 'Azizabad, Karachi'}. This page lists every abaya we sell, ${c.count} designs from ${formatPrice(c.minPrice)} to ${formatPrice(c.maxPrice)}, in everyday, office, occasion and Umrah styles.`,
-      `If you live in Karachi your order usually reaches you in about ${c.karachiDays}. You can pay by cash on delivery, and if the size is not right you can exchange within 7 days. We also deliver to the rest of Pakistan.`,
+      `If you live in Karachi your order usually reaches you in about ${c.karachiDays}. Delivery in Karachi is free and you can pay by cash on delivery. We also deliver to the rest of Pakistan.`,
     ],
     faqs: (c) => [
       {
@@ -105,7 +107,6 @@ export const LANDINGS: Landing[] = [
         answer: `Karachi orders usually arrive in about ${c.karachiDays}. Made-to-order items take longer, and the time is shown on each product page.`,
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange an abaya if the size is wrong?', answer: exchange },
     ],
     related: ['best-abaya-in-pakistan', 'abaya-online-pakistan', 'black-abaya', 'embroidered-abaya'],
   },
@@ -113,7 +114,7 @@ export const LANDINGS: Landing[] = [
     slug: 'best-abaya-in-pakistan',
     title: 'Best Abaya in Pakistan – New Designs',
     description:
-      'Looking for the best abaya in Pakistan? Browse TipTop Abaya House designs in sizes 52 to 58, many colours, cash on delivery and 7-day exchange.',
+      'Looking for the best abaya in Pakistan? Browse TipTop Abaya House designs in sizes 52 to 58, in many colours, with cash on delivery.',
     h1: 'Best abayas in Pakistan',
     lead: 'A made-for-Pakistan range, in many colours and sizes.',
     keywords: [
@@ -133,7 +134,7 @@ export const LANDINGS: Landing[] = [
       {
         question: 'How do I choose the right abaya size?',
         answer:
-          'Open the size guide on any product page and compare your height and bust with the chart. If you are between sizes, choose the larger one, and remember you can exchange within 7 days.',
+          'Open the size guide on any product page and compare your height and bust with the chart. If you are between sizes, choose the larger one.',
       },
       ...commonFaqs(c),
       { question: 'Do you deliver all over Pakistan?', answer: delivery(c) },
@@ -158,7 +159,7 @@ export const LANDINGS: Landing[] = [
     match: all,
     intro: (c) => [
       `Ordering an abaya online should feel safe. At ${c.name} you see real photos, pick your colour and size, and pay cash on delivery. There is no card needed.`,
-      `${delivery(c)} Delivery is ${formatPrice(c.deliveryFee)}, free on orders of ${formatPrice(c.freeDelivery)} or more.`,
+      `${delivery(c)} Delivery is free in Karachi. Elsewhere it is ${formatPrice(c.deliveryFee)}, free on orders of ${formatPrice(c.freeDelivery)} or more.`,
     ],
     faqs: (c) => [
       {
@@ -167,7 +168,6 @@ export const LANDINGS: Landing[] = [
           'Choose a design, pick colour and size, add it to your cart and enter your address. We confirm your order and send it by courier. You can track it from the Track order page.',
       },
       ...commonFaqs(c),
-      { question: 'Can I return or exchange an abaya?', answer: exchange },
     ],
     related: ['abaya-in-karachi', 'best-abaya-in-pakistan', 'black-abaya', 'everyday-abaya'],
   },
@@ -243,7 +243,7 @@ export const LANDINGS: Landing[] = [
     slug: 'party-wear-abaya',
     title: 'Party Wear Abaya – Eid & Weddings',
     description:
-      'Party wear and occasion abayas for Eid, weddings and dawats from TipTop Abaya House. Many colours, cash on delivery, 7-day exchange.',
+      'Party wear and occasion abayas for Eid, weddings and dawats from TipTop Abaya House. Many colours, cash on delivery.',
     h1: 'Party wear abayas',
     lead: 'For Eid, weddings and special evenings.',
     keywords: [
@@ -301,7 +301,6 @@ export const LANDINGS: Landing[] = [
           'Choose a simple, comfortable design in a plain colour. See the product details for the cut and the care notes.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange the size before my trip?', answer: exchange },
     ],
     related: ['everyday-abaya', 'black-abaya', 'niqab-set-abaya', 'abaya-in-karachi'],
   },
@@ -330,7 +329,6 @@ export const LANDINGS: Landing[] = [
         answer: 'A butterfly abaya has wide, open sleeves that spread like wings when you move.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange a butterfly abaya?', answer: exchange },
     ],
     related: ['party-wear-abaya', 'open-front-abaya', 'embroidered-abaya', 'abaya-in-karachi'],
   },
@@ -361,7 +359,6 @@ export const LANDINGS: Landing[] = [
           'Most customers wear a modest dress or a long top with trousers or a skirt. Choose a colour that works with your outfit.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange an open front abaya?', answer: exchange },
     ],
     related: ['butterfly-abaya', 'black-abaya', 'office-wear-abaya', 'abaya-in-karachi'],
   },
@@ -392,7 +389,6 @@ export const LANDINGS: Landing[] = [
           'A classic or button-front cut in a plain colour works well. Open each design to see the sizes and care notes.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange the size?', answer: exchange },
     ],
     related: ['everyday-abaya', 'button-front-abaya', 'black-abaya', 'abaya-in-karachi'],
   },
@@ -423,7 +419,6 @@ export const LANDINGS: Landing[] = [
           'Pick a simple cut in a colour you wear often. Check the care notes on the product page so it stays looking new.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange the size?', answer: exchange },
     ],
     related: ['office-wear-abaya', 'black-abaya', 'button-front-abaya', 'abaya-online-pakistan'],
   },
@@ -431,7 +426,7 @@ export const LANDINGS: Landing[] = [
     slug: 'niqab-set-abaya',
     title: 'Abaya with Niqab Set',
     description:
-      'Abaya and niqab sets from TipTop Abaya House, ready to wear together. Cash on delivery and 7-day exchange across Pakistan.',
+      'Abaya and niqab sets from TipTop Abaya House, ready to wear together. Cash on delivery across Pakistan.',
     h1: 'Abaya & niqab sets',
     lead: 'Matching sets, ready to wear.',
     keywords: ['niqab set abaya', 'abaya with niqab', 'abaya niqab set', 'abaya with hijab', 'abaya set'],
@@ -446,7 +441,6 @@ export const LANDINGS: Landing[] = [
         answer: 'The pieces included are listed in the details on each product page.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange a set?', answer: exchange },
     ],
     related: ['umrah-abaya', 'black-abaya', 'everyday-abaya', 'abaya-in-karachi'],
   },
@@ -454,7 +448,7 @@ export const LANDINGS: Landing[] = [
     slug: 'ombre-abaya',
     title: 'Ombré Abaya – Shaded Colours',
     description:
-      'Ombré abayas from TipTop Abaya House with shaded colours that blend softly. Cash on delivery and 7-day exchange across Pakistan.',
+      'Ombré abayas from TipTop Abaya House with shaded colours that blend softly. Cash on delivery across Pakistan.',
     h1: 'Ombré abayas',
     lead: 'Colours that fade softly from light to deep.',
     keywords: ['ombre abaya', 'ombre abaya design', 'shaded abaya', 'gradient abaya', 'coloured abaya'],
@@ -470,7 +464,6 @@ export const LANDINGS: Landing[] = [
           'We show photos of each colour. Screens differ a little, so shades may look slightly different in person.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange an ombré abaya?', answer: exchange },
     ],
     related: ['butterfly-abaya', 'party-wear-abaya', 'best-abaya-in-pakistan', 'abaya-in-karachi'],
   },
@@ -500,7 +493,6 @@ export const LANDINGS: Landing[] = [
           'Yes. It looks neat and is easy to wear for a full day, and it works well for office and daily use.',
       },
       ...commonFaqs(c),
-      { question: 'Can I exchange the size?', answer: exchange },
     ],
     related: ['office-wear-abaya', 'everyday-abaya', 'black-abaya', 'abaya-in-karachi'],
   },
@@ -540,5 +532,5 @@ export function collectionSeoText(title: string, products: Product[], settings: 
   const prices = products.map((p) => p.price)
   const colors = uniq(products.flatMap((p) => p.colors.map((c) => c.name))).length
   const styles = uniq(products.map((p) => p.style.toLowerCase())).slice(0, 4)
-  return `${title} at ${settings.name}: ${products.length} abaya${products.length === 1 ? '' : 's'} from ${formatPrice(Math.min(...prices))} to ${formatPrice(Math.max(...prices))}, in ${colors} colour${colors === 1 ? '' : 's'}${styles.length ? ` and styles such as ${styles.join(', ')}` : ''}. Pay cash on delivery anywhere in Pakistan, and exchange within 7 days if the size is not right.`
+  return `${title} at ${settings.name}: ${products.length} abaya${products.length === 1 ? '' : 's'} from ${formatPrice(Math.min(...prices))} to ${formatPrice(Math.max(...prices))}, in ${colors} colour${colors === 1 ? '' : 's'}${styles.length ? ` and styles such as ${styles.join(', ')}` : ''}. Pay cash on delivery anywhere in Pakistan.`
 }

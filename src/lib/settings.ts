@@ -1,4 +1,5 @@
 import type { PricingConfig } from './pricing'
+import { FREE_KARACHI } from './advance'
 import { toBool, toNum } from './coerce'
 import type { PaymentMethod, Settings } from './types'
 
@@ -29,6 +30,13 @@ export interface StoreSettings {
   allowOtherCities: boolean
   homeSeoText: string
 }
+
+/**
+ * The shop no longer offers a 7-day exchange or return. A Settings tab that still promises it (in an announcement or in
+ * the home page text) must not show it on the website.
+ */
+const promisesReturn = (text: string): boolean =>
+  /(exchange|return|warranty|refund)/i.test(text) && /\b(7|seven)[\s\u2010-\u2015-]*days?\b/i.test(text)
 
 const get = (s: Settings, key: string, dflt = ''): string => (s[key] ?? '').trim() || dflt
 
@@ -75,9 +83,9 @@ export function readSettings(s: Settings): StoreSettings {
     email: get(s, 'store_email'),
     phoneDisplay: get(s, 'phone_display'),
     hours: get(s, 'business_hours'),
-    announcements: [get(s, 'announcement_1'), get(s, 'announcement_2'), get(s, 'announcement_3')].filter(
-      Boolean,
-    ),
+    announcements: [get(s, 'announcement_1'), get(s, 'announcement_2'), get(s, 'announcement_3')]
+      .map((a) => (promisesReturn(a) ? FREE_KARACHI : a))
+      .filter((a, i, all) => a && all.indexOf(a) === i),
     pricing: {
       deliveryFee: toNum(s.delivery_fee) ?? 200,
       freeDeliveryThreshold: toNum(s.free_delivery_threshold) ?? 5000,
@@ -99,6 +107,9 @@ export function readSettings(s: Settings): StoreSettings {
     dispatchDays: get(s, 'dispatch_days', '2-3'),
     madeToOrderDays: get(s, 'made_to_order_days', '10-12'),
     allowOtherCities: toBool(s.allow_other_cities, true),
-    homeSeoText: get(s, 'home_seo_text'),
+    homeSeoText: get(s, 'home_seo_text')
+      .split(/(?<=[.!?])\s+/)
+      .filter((sentence) => !promisesReturn(sentence))
+      .join(' '),
   }
 }

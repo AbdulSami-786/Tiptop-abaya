@@ -28,6 +28,9 @@ function loadCsv(tab: string): string[][] {
   return rows
 }
 
+/** Enough of a real JPG (its first bytes) for the server's check. */
+export const SCREENSHOT = `/9j/${'A'.repeat(60)}`
+
 export class FakeSheet {
   values: Cell[][]
   constructor(
@@ -104,6 +107,9 @@ export class FakeSheet {
   getMaxRows() {
     return 1000
   }
+  getMaxColumns() {
+    return 40
+  }
   getSheetId() {
     return 42
   }
@@ -142,6 +148,10 @@ export interface Env {
   }
   sheet(name: string): FakeSheet
   mails: { to: string; subject: string; htmlBody: string }[]
+  /** Files saved in the fake Google Drive. */
+  driveFiles: { name: string; mime: string; bytes: number; folder: string }[]
+  /** Makes every Drive upload fail. */
+  driveBroken: boolean
   /** Texts passed to ui.alert() by the Sheet menu functions. */
   alerts: string[]
   /** What the next ui.prompt() will answer. */
@@ -223,6 +233,23 @@ export function createEnv(options: EnvOptions = {}): Env {
 
   const props = new Map<string, string>()
   const mails: Env['mails'] = []
+  const driveFiles: Env['driveFiles'] = []
+  const folders = new Map<string, unknown>()
+  const makeFolder = (name: string) => {
+    const id = `folder-${folders.size + 1}`
+    const folder = {
+      getId: () => id,
+      isTrashed: () => false,
+      getUrl: () => `https://drive.google.com/drive/folders/${id}`,
+      createFile: (blob: { name: string; mime: string; bytes: number }) => {
+        if (env.driveBroken) throw new Error('Drive is not available')
+        driveFiles.push({ ...blob, folder: name })
+        return { getUrl: () => `https://drive.google.com/file/d/${blob.name}/view` }
+      },
+    }
+    folders.set(id, folder)
+    return folder
+  }
   const pad = (n: number) => String(n).padStart(2, '0')
   const context = vm.createContext({
     console,
@@ -266,7 +293,16 @@ export function createEnv(options: EnvOptions = {}): Env {
     },
     MailApp: { sendEmail: (m: { to: string; subject: string; htmlBody: string }) => void mails.push(m) },
     Session: { getEffectiveUser: () => ({ getEmail: () => 'owner@example.com' }) },
+    DriveApp: {
+      createFolder: makeFolder,
+      getFolderById: (id: string) => {
+        if (!folders.has(id)) throw new Error('not found')
+        return folders.get(id)
+      },
+    },
     Utilities: {
+      base64Decode: (s: string) => Array.from(Buffer.from(s, 'base64')),
+      newBlob: (bytes: number[], mime: string, name: string) => ({ name, mime, bytes: bytes.length }),
       formatDate: (d: Date, _tz: string, fmt: string) => {
         const y = d.getFullYear()
         if (fmt === 'yyMMdd') return `${String(y).slice(2)}${pad(d.getMonth() + 1)}${pad(d.getDate())}`
@@ -289,6 +325,8 @@ export function createEnv(options: EnvOptions = {}): Env {
     api,
     sheet: (n) => sheets.get(n)!,
     mails,
+    driveFiles,
+    driveBroken: false,
     alerts,
     promptAnswer: '4',
     activeRow: { sheet: 'Orders', row: 2 },
@@ -314,6 +352,9 @@ export function createEnv(options: EnvOptions = {}): Env {
         payment_method: 'cod',
         payment_ref: '',
         website: '',
+        // the default city is Lahore, so the default order carries its advance payment
+        advance_confirmed: true,
+        advance_screenshot: { data: SCREENSHOT },
         ...over,
       }),
     setStock: (sku, stock, backorder = false) => {

@@ -99,13 +99,13 @@ describe('structured data', () => {
     expect(ld.sameAs).toHaveLength(1)
   })
 
-  it('product data has price, stock, shipping and a 7-day return policy, and no fake ratings', () => {
+  it('product data has price, stock and shipping, no return policy and no fake ratings', () => {
     const ld = productLd(p, { deliveryFee: 200 }) as {
       offers: {
         priceCurrency: string
         price: number
         availability: string
-        hasMerchantReturnPolicy: { merchantReturnDays: number }
+        hasMerchantReturnPolicy?: unknown
       }
       aggregateRating?: unknown
       review?: unknown
@@ -113,7 +113,7 @@ describe('structured data', () => {
     expect(ld.offers.priceCurrency).toBe('PKR')
     expect(ld.offers.price).toBe(p.price)
     expect(ld.offers.availability).toMatch(/schema\.org\/(InStock|OutOfStock)/)
-    expect(ld.offers.hasMerchantReturnPolicy.merchantReturnDays).toBe(7)
+    expect(ld.offers.hasMerchantReturnPolicy).toBeUndefined()
     expect(ld.aggregateRating).toBeUndefined()
     expect(ld.review).toBeUndefined()
   })

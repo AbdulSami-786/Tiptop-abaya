@@ -1,4 +1,7 @@
+import { join } from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+
+const SCREENSHOT = join(process.cwd(), 'public/brand/logo-black.png') // any real PNG
 
 /** Opens the first product in "New arrivals" from the home page. */
 async function openFirstProductFromHome(page: Page) {
@@ -58,8 +61,10 @@ test('a valid order reaches the thank-you page and empties the cart (simulated A
 
   await page.getByLabel('Full name').fill('Ayesha Khan')
   await page.getByLabel('Mobile number').fill('0312 3456789')
-  await page.getByLabel('City', { exact: true }).selectOption('Lahore')
-  await page.getByLabel('Full address').fill('House 12, Street 4, Gulberg III')
+  await page.getByLabel('City', { exact: true }).selectOption('Karachi')
+  await expect(page.getByText('Free Delivery in Karachi. No advance payment needed.')).toBeVisible()
+  await expect(page.getByRole('heading', { name: /advance payment required/ })).toBeHidden()
+  await page.getByLabel('Full address').fill('House 12, Street 4, Gulshan')
   await page.getByRole('button', { name: /Place order/ }).click()
 
   await expect(page).toHaveURL(/\/order\/TT-/)
@@ -70,6 +75,55 @@ test('a valid order reaches the thank-you page and empties the cart (simulated A
   await page.goto('/cart')
   await expect(page.getByRole('heading', { name: 'Your cart is empty' })).toBeVisible()
 })
+
+for (const city of ['Hyderabad', 'Lahore']) {
+  test(`${city}: the Rs 500 advance and screenshot are required (simulated API)`, async ({ page }) => {
+    await openFirstProductFromHome(page)
+    const drawer = await addToCartWithSize(page)
+    await drawer.getByRole('link', { name: 'Checkout' }).click()
+    await page.getByLabel('Full name').fill('Ayesha Khan')
+    await page.getByLabel('Mobile number').fill('0312 3456789')
+    await page.getByLabel('Full address').fill('House 12, Street 4, Main Road')
+
+    // the advance follows the city
+    const citySelect = page.getByLabel('City', { exact: true })
+    const advance = page.getByRole('region', { name: /Rs 500 advance payment required/ })
+    await citySelect.selectOption('Karachi')
+    await expect(advance).toBeHidden()
+    await citySelect.selectOption(city)
+    await expect(advance).toBeVisible()
+    await expect(page.getByText('Remaining on delivery')).toBeVisible()
+    await citySelect.selectOption('Karachi')
+    await expect(advance).toBeHidden()
+    await expect(page.getByText('Remaining on delivery')).toBeHidden()
+    await citySelect.selectOption(city)
+    await expect(advance).toContainText('03062117596')
+    await expect(advance).toContainText('M Ahmed Hussain')
+    await expect(advance).toContainText('Why is a Rs. 500 advance payment required?')
+    await advance.getByRole('button', { name: 'Copy account number' }).click()
+    await expect(advance.getByRole('button', { name: 'Copied' })).toBeVisible()
+
+    // blocked without the screenshot, then without the confirmation
+    const submit = page.getByRole('button', { name: /Place order/ })
+    await submit.click()
+    await expect(page.getByText('Please upload your Rs 500 payment screenshot')).toBeVisible()
+    await expect(page).toHaveURL(/\/checkout$/)
+    const upload = page.getByLabel('Upload payment screenshot')
+    await upload.setInputFiles({ name: 'notes.pdf', mimeType: 'application/pdf', buffer: Buffer.from('x') })
+    await expect(page.getByText('Please upload a JPG, JPEG or PNG picture.')).toBeVisible()
+    await upload.setInputFiles(SCREENSHOT)
+    await expect(page.getByAltText('Your payment screenshot')).toBeVisible()
+    await submit.click()
+    await expect(page.getByText('Please confirm that you have transferred Rs 500')).toBeVisible()
+    await expect(page).toHaveURL(/\/checkout$/)
+
+    await page.getByLabel(/I confirm that I have transferred/).check()
+    await submit.click()
+    await expect(page).toHaveURL(/\/order\/TT-/)
+    await expect(page.getByText('Advance Payment Pending Verification')).toBeVisible()
+    await expect(page.getByText('Remaining on delivery')).toBeVisible()
+  })
+}
 
 test('unknown pages show the 404 page', async ({ page }) => {
   await page.goto('/this-page-does-not-exist')

@@ -1,3 +1,4 @@
+import { ADVANCE_AMOUNT, isKarachi, needsAdvance } from './advance'
 import type { PaymentMethod } from './types'
 
 export interface PricingConfig {
@@ -25,6 +26,12 @@ export interface Totals {
   qualifiesForFreeDelivery: boolean
   /** amount still needed for free delivery (0 when already free or disabled) */
   freeDeliveryRemaining: number
+  /** free because the order goes to Karachi */
+  freeInKarachi: boolean
+  /** paid before the order is placed; part of the total, not an extra charge */
+  advanceAmount: number
+  /** total minus the advance */
+  balanceDue: number
 }
 
 /**
@@ -35,16 +42,21 @@ export function calculateTotals(
   lines: PricingLine[],
   cfg: PricingConfig,
   method: PaymentMethod = 'cod',
+  city = '',
 ): Totals {
   const itemsSubtotal = lines.reduce((sum, l) => sum + l.unitPrice * l.qty, 0)
   const addonsTotal = lines.reduce((sum, l) => sum + (l.hijab ? cfg.hijabAddonPrice * l.qty : 0), 0)
   const subtotal = itemsSubtotal + addonsTotal
   const hasItems = lines.length > 0
   const freeEnabled = cfg.freeDeliveryThreshold > 0
-  const qualifiesForFreeDelivery = hasItems && freeEnabled && subtotal >= cfg.freeDeliveryThreshold
+  const freeInKarachi = hasItems && isKarachi(city)
+  const qualifiesForFreeDelivery =
+    freeInKarachi || (hasItems && freeEnabled && subtotal >= cfg.freeDeliveryThreshold)
   const deliveryFee = !hasItems || qualifiesForFreeDelivery ? 0 : cfg.deliveryFee
   const codFee = hasItems && method === 'cod' ? cfg.codFee : 0
   const discount = 0
+  const total = subtotal + deliveryFee + codFee - discount
+  const advanceAmount = hasItems && needsAdvance(city) ? ADVANCE_AMOUNT : 0
   return {
     itemsSubtotal,
     addonsTotal,
@@ -52,9 +64,12 @@ export function calculateTotals(
     deliveryFee,
     codFee,
     discount,
-    total: subtotal + deliveryFee + codFee - discount,
+    total,
     qualifiesForFreeDelivery,
     freeDeliveryRemaining:
       hasItems && freeEnabled && !qualifiesForFreeDelivery ? cfg.freeDeliveryThreshold - subtotal : 0,
+    freeInKarachi,
+    advanceAmount,
+    balanceDue: Math.max(0, total - advanceAmount),
   }
 }

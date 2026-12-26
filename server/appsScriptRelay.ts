@@ -25,6 +25,8 @@ const POST_ACTIONS = new Set([
   'chat_unread',
 ])
 const MAX_BODY_CHARS = 20_000
+/** the payment screenshot inside an order (base64) is counted separately */
+const MAX_SCREENSHOT_CHARS = 2_000_000
 const TIMEOUT_MS = 28_000
 
 const json = (status: number, error: string, code: string): Response =>
@@ -60,15 +62,21 @@ export async function forwardToAppsScript(req: Request, target: string | undefin
     init = { method: 'GET' }
   } else if (req.method === 'POST') {
     const raw = await req.text()
-    if (!raw || raw.length > MAX_BODY_CHARS) return json(400, 'Invalid request.', 'bad_request')
+    if (!raw || raw.length > MAX_BODY_CHARS + MAX_SCREENSHOT_CHARS)
+      return json(400, 'Invalid request.', 'bad_request')
     let action: string
+    let screenshotChars = 0
     try {
       const body: unknown = JSON.parse(raw)
       action = String((body as { action?: unknown } | null)?.action ?? '').toLowerCase()
+      const shot = (body as { advance_screenshot?: { data?: unknown } | null } | null)?.advance_screenshot
+        ?.data
+      if (action === 'order' && typeof shot === 'string') screenshotChars = shot.length
     } catch {
       return json(400, 'Invalid request.', 'bad_request')
     }
     if (!POST_ACTIONS.has(action)) return json(400, 'Unknown action.', 'bad_request')
+    if (raw.length - screenshotChars > MAX_BODY_CHARS) return json(400, 'Invalid request.', 'bad_request')
     // text/plain, like the browser used to send, so Apps Script needs no special handling
     init = { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: raw }
   } else {

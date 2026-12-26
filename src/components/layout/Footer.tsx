@@ -41,7 +41,7 @@ export function Footer() {
       </li>
       <li>
         <Link className={linkCls} href="/pages/returns">
-          Exchange & returns
+          Damaged or wrong items
         </Link>
       </li>
       <li>

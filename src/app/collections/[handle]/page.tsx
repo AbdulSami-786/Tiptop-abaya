@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const from = prices.length ? ` From ${formatPrice(Math.min(...prices))}.` : ''
   const settings = readSettings(catalog.settings)
   const description =
-    `${collection.title} at ${settings.name}, Karachi: ${products.length} abayas.${from} Cash on delivery across Pakistan and 7-day exchange.`.slice(
+    `${collection.title} at ${settings.name}, Karachi: ${products.length} abayas.${from} Cash on delivery across Pakistan.`.slice(
       0,
       160,
     )
