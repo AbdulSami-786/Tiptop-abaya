@@ -9,7 +9,8 @@ import { pageMetadata } from '@/lib/seo/metadata'
 import { readSettings } from '@/lib/settings'
 import { formatPrice } from '@/lib/format'
 
-export const revalidate = 300
+// upper limit only: the catalogue fetch (CATALOG_REVALIDATE_SECONDS, default 300) sets the real interval, see catalog.server.ts
+export const revalidate = 86400
 
 type Props = { params: Promise<{ handle: string }> }
 

@@ -4,7 +4,8 @@ import { CONTENT_PAGES } from '@/lib/content'
 import { absoluteUrl } from '@/lib/env'
 import { LANDINGS } from '@/lib/seo/landings'
 
-export const revalidate = 300
+// upper limit only: the catalogue fetch (CATALOG_REVALIDATE_SECONDS, default 300) sets the real interval, see catalog.server.ts
+export const revalidate = 86400
 
 /** /sitemap.xml: every page worth indexing. Rebuilt from the Sheet, so new products appear on their own. */
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
