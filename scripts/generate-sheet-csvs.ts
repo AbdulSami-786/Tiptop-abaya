@@ -69,6 +69,8 @@ interface SrcProduct {
   details: string[]
   care: string[]
   images: string[]
+  /** Optional: a small number puts the product first in "New arrivals". Default is id x 10. */
+  sort_order?: number
 }
 const products: SrcProduct[] = src('products.json').products
 
@@ -97,7 +99,7 @@ const productRows = products.map((p) => [
   p.images.map((i) => '/' + i.replace(/^\//, '')).join('|'),
   p.badges.includes('Best Seller') || p.badges.includes('New'),
   true,
-  p.id * 10,
+  p.sort_order ?? p.id * 10,
   '',
 ])
 writeCsv(
@@ -320,7 +322,7 @@ const settings: Cell[][] = [
     'Orders at or above this subtotal (PKR) ship free. Use 0 to disable free delivery.',
   ],
   ['cod_fee', 0, 'Extra charge for Cash on Delivery in PKR (0 = none).'],
-  ['hijab_addon_price', 700, 'Price of the optional matching hijab, per abaya, in PKR.'],
+  ['hijab_addon_price', 499, 'Price of the optional matching hijab, per abaya, in PKR.'],
   [
     'announcement_1',
     'Free delivery on orders over Rs 5,000',

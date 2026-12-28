@@ -48,6 +48,8 @@ interface DesignDetail {
   fabric: string
   length_in: number | null
   chest_in: number | null
+  /** Set when the design is sold as a set, e.g. 4. The "Hijab: sold separately" line is then left out. */
+  pieces?: number
 }
 const detailById = new Map<number, DesignDetail>(
   (
@@ -100,14 +102,14 @@ for (const design of file.products) {
       price_pkr: detail.price_pkr,
       colors: [color],
       sizes: size ? [size] : design.sizes,
-      description: `${title} from TipTop Abaya House, in ${color.name}. ${detail.fabric} fabric. Available in size ${size} (${sizeNote}).`,
+      description: `${title} from TipTop Abaya House, in ${color.name}. ${detail.fabric} fabric.${detail.pieces ? ` ${detail.pieces}-piece set.` : ''} Available in size ${size} (${sizeNote}).`,
       details: [
         `Design: ${detail.name}`,
         `Style: ${design.style}`,
         `Fabric: ${detail.fabric}`,
         `Colour: ${color.name}`,
         ...measures,
-        'Hijab: sold separately',
+        detail.pieces ? `Set: ${detail.pieces} pieces` : 'Hijab: sold separately',
       ],
       images,
     })

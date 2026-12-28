@@ -396,6 +396,16 @@
       "fabric": "Maila Nida",
       "length_in": 58,
       "chest_in": 26
+    },
+    {
+      "id": 45,
+      "name": "Side Chak 4 Pieces",
+      "website_name": "Side Chak 4-Piece Abaya",
+      "price_pkr": 9000,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26,
+      "pieces": 4
     }
   ]
 }

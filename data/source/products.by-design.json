@@ -2813,7 +2813,9 @@
         "Wash dark colours separately",
         "Iron inside out on low heat"
       ],
-      "images": ["products/images/abaya-041-lavender-1.jpg"]
+      "images": [
+        "products/images/abaya-041-lavender-1.jpg"
+      ]
     },
     {
       "id": 42,
@@ -2842,7 +2844,9 @@
         "Wash dark colours separately",
         "Iron inside out on low heat"
       ],
-      "images": ["products/images/abaya-042-ivory-1.jpg"]
+      "images": [
+        "products/images/abaya-042-ivory-1.jpg"
+      ]
     },
     {
       "id": 43,
@@ -2871,7 +2875,9 @@
         "Wash dark colours separately",
         "Iron inside out on low heat"
       ],
-      "images": ["products/images/abaya-043-taupe-1.jpg"]
+      "images": [
+        "products/images/abaya-043-taupe-1.jpg"
+      ]
     },
     {
       "id": 44,
@@ -2900,8 +2906,68 @@
         "Wash dark colours separately",
         "Iron inside out on low heat"
       ],
-      "images": ["products/images/abaya-044-emerald-1.jpg", "products/images/abaya-044-emerald-2.jpg"],
+      "images": [
+        "products/images/abaya-044-emerald-1.jpg",
+        "products/images/abaya-044-emerald-2.jpg"
+      ],
       "group_photos": true
+    },
+    {
+      "id": 45,
+      "handle": "design-45",
+      "title": "Design 45",
+      "sku": "TT-ABY-045",
+      "category": "Occasion",
+      "style": "Embroidered",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Mint",
+          "hex": "#b8d8cb"
+        },
+        {
+          "name": "Olive",
+          "hex": "#6c6a30"
+        },
+        {
+          "name": "Sage",
+          "hex": "#9db39a"
+        },
+        {
+          "name": "White",
+          "hex": "#f3f1ec"
+        },
+        {
+          "name": "Blush",
+          "hex": "#e6c3bf"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#e8dfcd"
+        }
+      ],
+      "sizes": ["52", "54", "56", "58"],
+      "price_pkr": 0,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": ["New"],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-045-mint-1.jpg",
+        "products/images/abaya-045-olive-1.jpg",
+        "products/images/abaya-045-sage-1.jpg",
+        "products/images/abaya-045-white-1.jpg",
+        "products/images/abaya-045-blush-1.jpg",
+        "products/images/abaya-045-ivory-1.jpg"
+      ],
+      "sort_order": 1
     }
   ]
 }

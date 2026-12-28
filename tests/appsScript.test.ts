@@ -62,7 +62,7 @@ describe('catalogue', () => {
       reviews: { id: string }[]
       settings: Record<string, string>
     }
-    expect(catalog.products).toHaveLength(335)
+    expect(catalog.products).toHaveLength(341)
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-003')).toBeUndefined()
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(1)
     expect(catalog.reviews.map((r) => r.id)).toEqual(['R1'])
@@ -147,15 +147,16 @@ describe('placing an order', () => {
     expect(plain.total).toBe(CHEAP + 200)
 
     const env2 = createEnv()
+    env2.setSetting('free_delivery_threshold', 4900) // between 4,500 and 4,999
     const sku2 = cheapSku(env2)
     const withHijab = env2.order({ items: [{ variant_sku: sku2, qty: 1, hijab: true }] }) as {
       total: number
       delivery_fee: number
       subtotal: number
     }
-    expect(withHijab.subtotal).toBe(CHEAP + 700)
-    expect(withHijab.delivery_fee).toBe(0) // 5,200 ≥ 5,000
-    expect(withHijab.total).toBe(CHEAP + 700)
+    expect(withHijab.subtotal).toBe(CHEAP + 499)
+    expect(withHijab.delivery_fee).toBe(0) // 4,999 ≥ 4,900
+    expect(withHijab.total).toBe(CHEAP + 499)
   })
 
   it('charges the COD fee only for cash on delivery', () => {
@@ -180,7 +181,7 @@ describe('placing an order', () => {
   })
 
   it('matches the front-end price calculation exactly', () => {
-    const cfg = { deliveryFee: 200, freeDeliveryThreshold: 5000, codFee: 150, hijabAddonPrice: 700 }
+    const cfg = { deliveryFee: 200, freeDeliveryThreshold: 5000, codFee: 150, hijabAddonPrice: 499 }
     const cases: { qty: number; hijab: boolean; method: 'cod' | 'bank' }[] = [
       { qty: 1, hijab: false, method: 'cod' },
       { qty: 2, hijab: true, method: 'cod' },
@@ -492,7 +493,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
         'Users',
       ].sort(),
     ) // Sheet1 is removed
-    expect(env.sheet('Products').records()).toHaveLength(336)
+    expect(env.sheet('Products').records()).toHaveLength(342)
     expect(env.sheet('Cities').records().length).toBeGreaterThan(20)
     expect(env.sheet('Orders').values[0]).toContain('order_id')
     expect(env.alerts.join('\n')).toContain('Created:')
@@ -507,7 +508,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     expect(mine).toHaveLength(expected.length)
     expect(mine.map((r) => r.variant_sku).sort()).toEqual(expected.map((r) => r.variant_sku).sort())
     const catalog = env.get({ action: 'catalog' }) as { products: unknown[] }
-    expect(catalog.products).toHaveLength(336)
+    expect(catalog.products).toHaveLength(342)
     const res = env.order({ items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 1, hijab: false }] }) as {
       ok: boolean
     }
@@ -554,6 +555,32 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     const again = env.sheet('Inventory').records().length
     env.call('menuBuildInventory')
     expect(env.sheet('Inventory').records()).toHaveLength(again)
+  })
+})
+
+describe('add new products only', () => {
+  it('adds the missing products and their stock rows, and leaves existing prices and stock alone', () => {
+    const env = createEnv()
+    const products = env.sheet('Products')
+    const inventory = env.sheet('Inventory')
+    const total = products.records().length
+    const isNew = (v: Cell) => String(v).startsWith('side-chak-4-piece-abaya-')
+    // the Sheet as it was before the new arrivals, with the owner's own edits
+    products.values = products.values.filter((r) => !isNew(r[1]))
+    inventory.values = inventory.values.filter((r) => !isNew(r[1]))
+    expect(products.records()).toHaveLength(total - 6)
+    products.set('handle', 'classic-abaya-001', 'price', 1234)
+    inventory.set('variant_sku', 'TT-ABY-001-WHI-58', 'stock', 2)
+
+    env.call('menuAddNewProducts')
+    expect(products.records()).toHaveLength(total)
+    expect(products.find('handle', 'classic-abaya-001')?.price).toBe(1234)
+    expect(inventory.find('variant_sku', 'TT-ABY-001-WHI-58')?.stock).toBe(2)
+    expect(products.find('handle', 'side-chak-4-piece-abaya-337')?.price).toBe(9000)
+    expect(inventory.records().filter((r) => isNew(r.handle))).toHaveLength(6)
+
+    env.call('menuAddNewProducts')
+    expect(products.records()).toHaveLength(total)
   })
 })
 
