@@ -199,8 +199,14 @@ export function ProductCard({
 
       <div className="pt-3">
         <Heading className="font-sans text-[13px] font-medium uppercase leading-snug tracking-brand">
-          {/* stretched link: the ::after layer makes the whole card clickable; buttons sit above it (z-10) */}
-          <Link href={url} className="line-clamp-2 after:absolute after:inset-0 after:z-[1]">
+          {/* stretched link: the ::after layer makes the whole card clickable; buttons sit above it (z-10).
+              prefetch={false}: otherwise every card that scrolls into view prefetches its product page.
+              The product page is fetched on click instead. */}
+          <Link
+            href={url}
+            prefetch={false}
+            className="line-clamp-2 after:absolute after:inset-0 after:z-[1]"
+          >
             {product.title}
           </Link>
         </Heading>

@@ -320,7 +320,7 @@ const settings: Cell[][] = [
     'Orders at or above this subtotal (PKR) ship free. Use 0 to disable free delivery.',
   ],
   ['cod_fee', 0, 'Extra charge for Cash on Delivery in PKR (0 = none).'],
-  ['hijab_addon_price', 1200, 'Price of the optional matching hijab, per abaya, in PKR.'],
+  ['hijab_addon_price', 700, 'Price of the optional matching hijab, per abaya, in PKR.'],
   [
     'announcement_1',
     'Free delivery on orders over Rs 5,000',

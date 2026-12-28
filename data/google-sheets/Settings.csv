@@ -9,7 +9,7 @@ business_hours,"Mon–Sat, 11am – 8pm",Shown in the footer.
 delivery_fee,200,Delivery charge per order in PKR.
 free_delivery_threshold,5000,Orders at or above this subtotal (PKR) ship free. Use 0 to disable free delivery.
 cod_fee,0,Extra charge for Cash on Delivery in PKR (0 = none).
-hijab_addon_price,1200,"Price of the optional matching hijab, per abaya, in PKR."
+hijab_addon_price,700,"Price of the optional matching hijab, per abaya, in PKR."
 announcement_1,"Free delivery on orders over Rs 5,000",Announcement bar rotates through announcement_1 to 3. Leave blank to skip one.
 announcement_2,Cash on Delivery available nationwide,
 announcement_3,Free Delivery in Karachi,

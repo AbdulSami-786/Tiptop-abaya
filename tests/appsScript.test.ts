@@ -153,9 +153,9 @@ describe('placing an order', () => {
       delivery_fee: number
       subtotal: number
     }
-    expect(withHijab.subtotal).toBe(CHEAP + 1200)
-    expect(withHijab.delivery_fee).toBe(0) // 5,700 ≥ 5,000
-    expect(withHijab.total).toBe(CHEAP + 1200)
+    expect(withHijab.subtotal).toBe(CHEAP + 700)
+    expect(withHijab.delivery_fee).toBe(0) // 5,200 ≥ 5,000
+    expect(withHijab.total).toBe(CHEAP + 700)
   })
 
   it('charges the COD fee only for cash on delivery', () => {
@@ -180,7 +180,7 @@ describe('placing an order', () => {
   })
 
   it('matches the front-end price calculation exactly', () => {
-    const cfg = { deliveryFee: 200, freeDeliveryThreshold: 5000, codFee: 150, hijabAddonPrice: 1200 }
+    const cfg = { deliveryFee: 200, freeDeliveryThreshold: 5000, codFee: 150, hijabAddonPrice: 700 }
     const cases: { qty: number; hijab: boolean; method: 'cod' | 'bank' }[] = [
       { qty: 1, hijab: false, method: 'cod' },
       { qty: 2, hijab: true, method: 'cod' },
