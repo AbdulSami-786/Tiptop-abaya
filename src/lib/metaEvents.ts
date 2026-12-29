@@ -39,7 +39,7 @@ export function toCustomData(lines: MetaLine[], value?: number): MetaCustomData 
 }
 
 /** One order = one id, so the browser and the server event are recognised as the same purchase. */
-export const purchaseEventId = (orderId: string): string => `purchase_${orderId}`
+export const purchaseEventId = (orderId: string): string => `order-${orderId}`
 
 /** False for the pretend order that bots get back (Code.gs, honeypot). */
 export const isRealOrder = (o: { orderId: string; total: number; items: readonly unknown[] }): boolean =>

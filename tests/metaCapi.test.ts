@@ -46,7 +46,7 @@ describe('Conversions API: Purchase', () => {
     )!
     expect(event).toMatchObject({
       event_name: 'Purchase',
-      event_id: `purchase_${String(res.order_id)}`,
+      event_id: `order-${String(res.order_id)}`,
       event_time: 1_800_000_000,
       action_source: 'website',
       event_source_url: 'https://shop.test/checkout',

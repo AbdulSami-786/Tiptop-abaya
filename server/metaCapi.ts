@@ -7,7 +7,7 @@
 import { createHash } from 'node:crypto'
 import { isRealOrder, purchaseEventId, toCustomData } from '../src/lib/metaEvents.js'
 
-const GRAPH_VERSION = 'v26.0'
+const GRAPH_VERSION = 'v27.0'
 const TIMEOUT_MS = 5_000
 
 type Json = Record<string, unknown>

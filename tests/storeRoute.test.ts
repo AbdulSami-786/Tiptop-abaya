@@ -56,7 +56,7 @@ describe('POST /api/store', () => {
     expect(sentBeforeAnswer).toBe(0)
     expect(meta).toHaveLength(1)
     expect(meta[0]!.data[0]).toMatchObject({
-      event_id: `purchase_${String(answer.order_id)}`,
+      event_id: `order-${String(answer.order_id)}`,
       custom_data: { content_ids: ['TT-ABY-001'], value: answer.total },
     })
   })

@@ -61,7 +61,11 @@ test('from an ad to a purchase: every event once, in order, with the catalogue I
     })
   }
   const orderId = page.url().split('/').pop()!
-  expect((await last(page, 'Purchase'))[3]).toEqual({ eventID: `purchase_${orderId}` })
+  expect((await last(page, 'Purchase'))[3]).toEqual({ eventID: `order-${orderId}` })
+  // each event has an id of its own, so Meta can match its server copy
+  const ids = (await calls(page)).filter((c) => c[0] === 'track').map((c) => c[3]?.eventID)
+  expect(ids.every(Boolean)).toBe(true)
+  expect(new Set(ids).size).toBe(8)
   expect((await calls(page)).filter((c) => c[0] === 'init')).toHaveLength(1)
   await expect(page.locator('script[src*="fbevents.js"]')).toHaveCount(1)
 

@@ -44,9 +44,15 @@ function getFbq(): Fbq | null {
   return fbq
 }
 
+/**
+ * Every event carries its own id. "Conversions API with Meta" (Events Manager) sends each browser event a second time from
+ * Meta's server, and the id is how Meta sees that both are the same one.
+ */
+const newId = () => crypto.randomUUID?.() ?? `${Date.now()}-${Math.random().toString(36).slice(2)}`
+
 function track(event: string, data?: object, eventID?: string) {
   try {
-    getFbq()?.('track', event, data ?? {}, ...(eventID ? [{ eventID }] : []))
+    getFbq()?.('track', event, data ?? {}, { eventID: eventID ?? newId() })
   } catch {
     // ignore: an ad blocker or a broken script must not affect the page
   }
