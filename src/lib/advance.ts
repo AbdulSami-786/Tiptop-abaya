@@ -5,9 +5,9 @@
 export const ADVANCE_AMOUNT = 500
 
 export const ADVANCE_ACCOUNT = {
-  method: 'EasyPaisa',
-  number: '03062117596',
-  title: 'M Ahmed Hussain',
+  method: 'Meezan Bank',
+  number: '01280114183643',
+  title: 'TIPTOP ABAYA HOUSE',
 } as const
 
 export const ADVANCE_PENDING = 'Advance Payment Pending Verification'

@@ -36,7 +36,7 @@ var PAYMENT_METHODS = ['cod', 'bank', 'jazzcash', 'easypaisa']
 
 // Orders outside Karachi need this advance (PKR). Karachi: free delivery and no advance. Keep in step with src/lib/advance.ts.
 var ADVANCE_AMOUNT = 500
-var ADVANCE_METHOD = 'EasyPaisa'
+var ADVANCE_METHOD = 'Meezan Bank'
 var PAYMENT_STATUS = {
   NONE: 'No Advance Required',
   PENDING: 'Advance Payment Pending Verification',
@@ -1138,7 +1138,7 @@ function notifyNewOrder_(o, rowUrl) {
     (o.advance
       ? '<p style="font-size:14px;line-height:1.6;background:#fff2cc;padding:12px"><strong>' +
         esc_(o.payment_status) +
-        '</strong><br>Check your EasyPaisa account for ' +
+        '</strong><br>Check your Meezan Bank account for ' +
         money_(o.advance) +
         ' before you confirm this order. <a href="' +
         esc_(o.screenshot_url) +

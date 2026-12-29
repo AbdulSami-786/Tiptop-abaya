@@ -63,7 +63,7 @@ describe('advance payment (server)', () => {
         delivery_fee: 200,
         payment_method: 'cod',
         advance_amount: 500,
-        advance_method: 'EasyPaisa',
+        advance_method: 'Meezan Bank',
         balance_due: 2700,
         payment_status: PENDING,
       })

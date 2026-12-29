@@ -314,7 +314,8 @@ export default function CheckoutPage() {
                 )}
                 {advanceNeeded && (
                   <p className="mt-2 text-sm">
-                    Orders outside Karachi need a Rs 500 advance by EasyPaisa. See the payment section below.
+                    Orders outside Karachi need a Rs 500 advance by bank transfer (Meezan Bank). See the
+                    payment section below.
                   </p>
                 )}
               </div>

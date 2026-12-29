@@ -11,7 +11,7 @@ By ordering from TipTop Abaya House you agree to these terms.
 
 - All prices are in Pakistani Rupees (PKR). The price you see when you place your order is the price you pay, plus delivery if it applies.
 - You can pay by **Cash on Delivery** and, where shown at checkout, by bank transfer, JazzCash or Easypaisa. For bank, JazzCash and Easypaisa orders we start preparing your order after we have verified your payment.
-- Orders outside Karachi need a **Rs 500 advance payment** by EasyPaisa, with a screenshot of the payment. It is part of your order total. We confirm the order after we have verified the payment.
+- Orders outside Karachi need a **Rs 500 advance payment** by bank transfer (Meezan Bank), with a screenshot of the payment. It is part of your order total. We confirm the order after we have verified the payment.
 - Product photos are as accurate as we can make them, but colours can look slightly different on different screens.
 
 ## Orders

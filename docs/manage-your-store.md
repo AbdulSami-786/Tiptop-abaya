@@ -33,8 +33,8 @@ You will see a **TipTop** menu at the top of the Sheet. It has the buttons for o
 
 A new row appears in **Orders** with status **New** (yellow), and an email goes to the address in `Settings → order_notify_email`.
 
-**Orders outside Karachi** come with a Rs 500 EasyPaisa advance and show `Advance Payment Pending Verification` in the `payment_status` column.
-Open the link in `payment_screenshot`, check that the money is really in your EasyPaisa account, then click the row and choose
+**Orders outside Karachi** come with a Rs 500 Meezan Bank advance and show `Advance Payment Pending Verification` in the `payment_status` column.
+Open the link in `payment_screenshot`, check that the money is really in your Meezan Bank account, then click the row and choose
 **TipTop → Advance received: mark selected order Verified**. Collect only `balance_due` on delivery. Karachi orders need no advance.
 
 1. Click the order's row.
