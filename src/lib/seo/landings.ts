@@ -60,6 +60,10 @@ const all = () => true
 const delivery = (c: LandingContext) =>
   `Orders ship from Karachi and reach Karachi in about ${c.karachiDays}, and ${c.cityCount > 1 ? `${c.cityCount} cities` : 'other cities'} across Pakistan in ${c.nationwideDays}. Cash on delivery is available.`
 
+/** ", and it is free ..." only while Settings has a free-delivery amount (0 = only Karachi is free) */
+const freeOver = (c: LandingContext, text: string) =>
+  c.freeDelivery > 0 ? `${text} ${formatPrice(c.freeDelivery)} or more` : ''
+
 const commonFaqs = (c: LandingContext): FaqItem[] => [
   {
     question: 'Do you offer cash on delivery?',
@@ -67,7 +71,7 @@ const commonFaqs = (c: LandingContext): FaqItem[] => [
   },
   {
     question: 'What is the delivery charge?',
-    answer: `Delivery in Karachi is free. For other cities it is ${formatPrice(c.deliveryFee)} per order, and it is free when your order is ${formatPrice(c.freeDelivery)} or more.`,
+    answer: `Delivery in Karachi is free. For other cities it is ${formatPrice(c.deliveryFee)} per order${freeOver(c, ', and it is free when your order is')}.`,
   },
   {
     question: 'Do I need to pay an advance?',
@@ -159,7 +163,7 @@ export const LANDINGS: Landing[] = [
     match: all,
     intro: (c) => [
       `Ordering an abaya online should feel safe. At ${c.name} you see real photos, pick your colour and size, and pay cash on delivery. There is no card needed.`,
-      `${delivery(c)} Delivery is free in Karachi. Elsewhere it is ${formatPrice(c.deliveryFee)}, free on orders of ${formatPrice(c.freeDelivery)} or more.`,
+      `${delivery(c)} Delivery is free in Karachi. Elsewhere it is ${formatPrice(c.deliveryFee)}${freeOver(c, ', free on orders of')}.`,
     ],
     faqs: (c) => [
       {

@@ -4,7 +4,7 @@ import { createEnv, SCREENSHOT, type Cell } from './helpers/appsScriptEnv'
 
 const SKU = 'TT-ABY-001-WHI-58' // Classic Abaya 001, White, size 58 (stock set to 10 by the harness)
 const PRICE = 7500 // its real price in the Products tab (design-details.json)
-/** A product priced below the free-delivery threshold (Rs 5,000), so delivery is charged: Rs 4,500 (e.g. Georgette uppers). */
+/** A product priced below Rs 5,000: Rs 4,500 (e.g. Georgette uppers). */
 const CHEAP = 4500
 function cheapSku(env: ReturnType<typeof createEnv>): string {
   const product = env
@@ -112,7 +112,7 @@ describe('placing an order', () => {
     expect(res.ok).toBe(true)
     expect(res.items[0].unit_price).toBe(PRICE)
     expect(res.subtotal).toBe(PRICE * 2)
-    expect(res.total).toBe(PRICE * 2) // over Rs 5,000 → free delivery
+    expect(res.total).toBe(PRICE * 2 + 299) // only Karachi is free, also for big orders
     expect(res.order_id).toMatch(/^TT-\d{6}-[A-HJ-NP-Z2-9]{4}$/)
   })
 
@@ -143,8 +143,8 @@ describe('placing an order', () => {
       total: number
       delivery_fee: number
     }
-    expect(plain.delivery_fee).toBe(200)
-    expect(plain.total).toBe(CHEAP + 200)
+    expect(plain.delivery_fee).toBe(299)
+    expect(plain.total).toBe(CHEAP + 299)
 
     const env2 = createEnv()
     env2.setSetting('free_delivery_threshold', 4900) // between 4,500 and 4,999
@@ -164,7 +164,7 @@ describe('placing an order', () => {
     env.setSetting('cod_fee', 150)
     const cod = env.order() as { cod_fee: number; total: number }
     expect(cod.cod_fee).toBe(150)
-    expect(cod.total).toBe(PRICE + 150)
+    expect(cod.total).toBe(PRICE + 299 + 150)
 
     const bank = env.order({
       payment_method: 'bank',
@@ -177,11 +177,11 @@ describe('placing an order', () => {
       },
     }) as { cod_fee: number; total: number }
     expect(bank.cod_fee).toBe(0)
-    expect(bank.total).toBe(PRICE)
+    expect(bank.total).toBe(PRICE + 299)
   })
 
   it('matches the front-end price calculation exactly', () => {
-    const cfg = { deliveryFee: 200, freeDeliveryThreshold: 5000, codFee: 150, hijabAddonPrice: 499 }
+    const cfg = { deliveryFee: 299, freeDeliveryThreshold: 0, codFee: 150, hijabAddonPrice: 499 }
     const cases: { qty: number; hijab: boolean; method: 'cod' | 'bank' }[] = [
       { qty: 1, hijab: false, method: 'cod' },
       { qty: 2, hijab: true, method: 'cod' },
