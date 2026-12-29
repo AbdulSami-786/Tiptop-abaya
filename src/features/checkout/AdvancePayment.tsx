@@ -73,8 +73,8 @@ export function AdvancePayment(p: Props) {
           {amount} advance payment required
         </h3>
         <p className="mt-1 text-sm text-muted">
-          Send {amount} by {ADVANCE_ACCOUNT.method}, then upload the payment screenshot. The remaining{' '}
-          {formatPrice(p.balance)}{' '}
+          Send {amount} by online bank transfer to {ADVANCE_ACCOUNT.method}, then upload the payment
+          screenshot. The remaining {formatPrice(p.balance)}{' '}
           {p.balanceOnDelivery ? 'is paid in cash on delivery' : 'is paid as shown above'}.
         </p>
       </div>
@@ -86,6 +86,10 @@ export function AdvancePayment(p: Props) {
         </div>
         <div className="flex flex-wrap justify-between gap-x-4">
           <dt className="text-muted">Payment method</dt>
+          <dd className="font-medium">Online bank transfer</dd>
+        </div>
+        <div className="flex flex-wrap justify-between gap-x-4">
+          <dt className="text-muted">Bank</dt>
           <dd className="font-medium">{ADVANCE_ACCOUNT.method}</dd>
         </div>
         <div className="flex flex-wrap justify-between gap-x-4">

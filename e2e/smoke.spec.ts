@@ -99,6 +99,7 @@ for (const city of ['Hyderabad', 'Lahore']) {
     await expect(page.getByText('Rs 299', { exact: true }).filter({ visible: true })).toHaveCount(0)
     await expect(page.getByText('Remaining on delivery')).toBeHidden()
     await citySelect.selectOption(city)
+    await expect(advance).toContainText('Meezan Bank')
     await expect(advance).toContainText('01280114183643')
     await expect(advance).toContainText('TIPTOP ABAYA HOUSE')
     await expect(advance).toContainText('Why is a Rs. 500 advance payment required?')
