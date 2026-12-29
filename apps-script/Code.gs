@@ -51,6 +51,23 @@ var ORDER_EXTRA_COLUMNS = [
   'balance_due',
   'payment_status',
   'payment_screenshot',
+  // which ad the customer came from (see attribution_)
+  'utm_source',
+  'utm_medium',
+  'utm_campaign',
+  'utm_content',
+  'utm_term',
+  'fbclid',
+  'landing_page',
+]
+var ATTRIBUTION_COLUMNS = [
+  'utm_source',
+  'utm_medium',
+  'utm_campaign',
+  'utm_content',
+  'utm_term',
+  'fbclid',
+  'landing_page',
 ]
 var SCREENSHOT_FOLDER_NAME = 'TipTop Payment Screenshots'
 
@@ -120,6 +137,7 @@ function doPost(e) {
     var shotChars = typeof shot === 'string' ? shot.length : 0
     if (raw.length - shotChars > LIMITS.MAX_BODY_CHARS)
       return jsonOut_(fail_('Request too large.', 'too_large'))
+    if (action.indexOf('admin_') === 0) return jsonOut_(handleAdmin_(body)) // the dashboard
     if (action === 'order') return jsonOut_(handleOrder_(body))
     if (action === 'newsletter') return jsonOut_(handleNewsletter_(body))
     if (action === 'review') return jsonOut_(handleReview_(body))
@@ -605,7 +623,24 @@ function handleOrder_(body) {
 function replayedOrder_(requestId) {
   if (!requestId) return null
   var saved = CacheService.getScriptCache().get('order_req_' + requestId)
-  return saved ? JSON.parse(saved) : null
+  if (!saved) return null
+  var response = JSON.parse(saved)
+  response.replayed = true // the website must not report the same order to Meta again
+  return response
+}
+
+/** The campaign values from the visitor's landing address. Never a reason to refuse an order. */
+function attribution_(raw) {
+  var given = raw && typeof raw === 'object' ? raw : {}
+  var out = {}
+  ATTRIBUTION_COLUMNS.forEach(function (key) {
+    var text = (typeof given[key] === 'string' ? given[key] : '')
+      .trim()
+      .slice(0, key === 'fbclid' ? 500 : 200)
+    // anyone can write anything in an address: a leading apostrophe keeps Sheets from running it as a formula
+    out[key] = /^[=+\-@]/.test(text) ? "'" + text : text
+  })
+  return out
 }
 
 function rememberOrder_(requestId, response) {
@@ -763,6 +798,7 @@ function validateOrderInput_(body) {
       requestId: requestId,
       items: lines,
       source: toStr_(body.source) || 'web',
+      attribution: attribution_(body.attribution),
     },
   }
 }
@@ -781,10 +817,16 @@ function placeOrderLocked_(input) {
   var inventory = readTab_(TAB.INVENTORY)
   var productsTab = readTab_(TAB.PRODUCTS)
   var cities = readTab_(TAB.CITIES)
-  ORDER_EXTRA_COLUMNS.forEach(function (h) {
-    ensureColumn_(TAB.ORDERS, h) // older Sheets get the new columns automatically
-  })
   var orders = readTab_(TAB.ORDERS)
+  var missing = ORDER_EXTRA_COLUMNS.filter(function (h) {
+    return orders.sheet && orders.headers.indexOf(h) === -1
+  })
+  if (missing.length) {
+    missing.forEach(function (h) {
+      ensureColumn_(TAB.ORDERS, h) // older Sheets get the new columns automatically
+    })
+    orders = readTab_(TAB.ORDERS)
+  }
   if (!orders.sheet) return fail_('Orders are not set up yet. Please try again later.', 'server_error')
 
   var variantBySku = {}
@@ -965,6 +1007,9 @@ function placeOrderLocked_(input) {
     payment_status: paymentStatus,
     payment_screenshot: screenshotUrl,
   }
+  ATTRIBUTION_COLUMNS.forEach(function (key) {
+    values[key] = input.attribution[key]
+  })
   var rowValues = orders.headers.map(function (h) {
     return Object.prototype.hasOwnProperty.call(values, h) ? values[h] : ''
   })
@@ -2045,7 +2090,8 @@ function menuAddNewProducts() {
   var added = addNewProducts()
   SpreadsheetApp.getUi().alert(
     added
-      ? added + ' new products added, 6 in stock each. Change the numbers in the Inventory tab to your real stock.'
+      ? added +
+          ' new products added, 6 in stock each. Change the numbers in the Inventory tab to your real stock.'
       : 'Nothing to add: every product is already in the Products tab.',
   )
 }
@@ -2057,7 +2103,8 @@ function menuAddNewProducts() {
  */
 function updatePricesFromSeed() {
   var products = readTab_(TAB.PRODUCTS)
-  if (!products.sheet || !products.index.price) throw new Error('The Products tab or its price column is missing.')
+  if (!products.sheet || !products.index.price)
+    throw new Error('The Products tab or its price column is missing.')
   var seed = SEED_.Products
   var hCol = seed.headers.indexOf('handle')
   var pCol = seed.headers.indexOf('price')
@@ -2625,6 +2672,349 @@ function menuResetPassword() {
       temp +
       '\n\nSend it to the customer. They can change it in My account > Security.',
   )
+}
+
+// ============================================================ dashboard (admin)
+
+/**
+ * The admin API for the dashboard (dashboard/index.html). A separate Admin.gs file is no longer needed.
+ *
+ * Password: Script property ADMIN_PASSWORD (Project Settings → Script properties).
+ * If it is not set, the password is "1234": set your own, because the dashboard shows every customer's details.
+ * A new password works at once and ends old logins.
+ *
+ * Every action needs a valid admin token (from admin_login), except admin_login itself.
+ * Wrong passwords are rate-limited (5 per 10 minutes for everyone together).
+ */
+var ADMIN = {
+  DEFAULT_PASSWORD: '1234',
+  TOKEN_HOURS: 12,
+  LOGIN_PER_WINDOW: 5,
+  LOGIN_WINDOW_SEC: 600,
+  MAX_TEXT: 2000,
+}
+
+// ------------------------------------------------------------------ router
+
+function handleAdmin_(body) {
+  var action = toStr_(body.action).toLowerCase()
+  if (action === 'admin_login') return adminLogin_(body)
+  if (!adminTokenOk_(body.token)) return fail_('Please log in again.', 'auth')
+
+  if (action === 'admin_data') return adminData_()
+  if (action === 'admin_order_update') return adminLocked_(adminOrderUpdate_, body)
+  if (action === 'admin_order_delete') return adminLocked_(adminOrderDelete_, body)
+  if (action === 'admin_stock_update') return adminLocked_(adminStockUpdate_, body)
+  if (action === 'admin_product_update') return adminLocked_(adminProductUpdate_, body)
+  if (action === 'admin_review_update') return adminLocked_(adminReviewUpdate_, body)
+  if (action === 'admin_chat_reply') return adminLocked_(adminChatReply_, body)
+  if (action === 'admin_setting_update') return adminLocked_(adminSettingUpdate_, body)
+  if (action === 'admin_user_status') return adminLocked_(adminUserStatus_, body)
+  return fail_('Unknown action.', 'bad_request')
+}
+
+function adminLocked_(fn, body) {
+  var lock = LockService.getScriptLock()
+  try {
+    lock.waitLock(20000)
+  } catch (err) {
+    return fail_('The store is busy. Please try again in a moment.', 'busy')
+  }
+  try {
+    return fn(body)
+  } finally {
+    lock.releaseLock()
+  }
+}
+
+// ------------------------------------------------------------------ login
+
+function adminPassword_() {
+  var p = PropertiesService.getScriptProperties().getProperty('ADMIN_PASSWORD')
+  return p ? String(p) : ADMIN.DEFAULT_PASSWORD
+}
+
+function adminLogin_(body) {
+  if (rateCount_('admin_login', 'all') >= ADMIN.LOGIN_PER_WINDOW) {
+    return fail_('Too many wrong attempts. Please wait 10 minutes.', 'rate_limited')
+  }
+  var given = toStr_(body.password)
+  if (!given || !safeEqual_(given, adminPassword_())) {
+    rateBump_('admin_login', 'all', ADMIN.LOGIN_WINDOW_SEC)
+    return fail_('Wrong password.', 'auth')
+  }
+  var expires = Math.floor(new Date().getTime() / 1000) + ADMIN.TOKEN_HOURS * 3600
+  var payload = 'admin.' + expires + '.' + adminPasswordTag_()
+  return { ok: true, token: payload + '.' + hmacHex_(authSecret_(), payload).slice(0, 40), expires: expires }
+}
+
+/** Part of the token that changes when the password changes, so old logins stop working. */
+function adminPasswordTag_() {
+  return hmacHex_(authSecret_(), 'adminpw:' + adminPassword_()).slice(0, 8)
+}
+
+function adminTokenOk_(token) {
+  var parts = toStr_(token).split('.')
+  if (parts.length !== 4 || parts[0] !== 'admin') return false
+  var payload = parts.slice(0, 3).join('.')
+  if (!safeEqual_(hmacHex_(authSecret_(), payload).slice(0, 40), parts[3])) return false
+  if (Number(parts[1]) < Math.floor(new Date().getTime() / 1000)) return false
+  return parts[2] === adminPasswordTag_()
+}
+
+// ------------------------------------------------------------------ read everything
+
+function adminPlain_(v) {
+  if (v === null || v === undefined) return ''
+  if (typeof v === 'number' || typeof v === 'boolean') return v
+  if (isDate_(v)) return v.toISOString()
+  return String(v)
+}
+
+function adminRows_(name, skip) {
+  var tab = readTab_(name)
+  return tab.rows.map(function (r) {
+    var o = {}
+    tab.headers.forEach(function (h) {
+      if (h && !(skip && skip[h])) o[h] = adminPlain_(r[h])
+    })
+    return o
+  })
+}
+
+function adminData_() {
+  var settings = readTab_(TAB.SETTINGS).rows.map(function (r) {
+    var key = toStr_(r.key)
+    return {
+      key: key,
+      value: isPrivateSetting_(key) ? '' : adminPlain_(r.value),
+      note: toStr_(r.note),
+      private: isPrivateSetting_(key),
+    }
+  })
+  return {
+    ok: true,
+    time: new Date().toISOString(),
+    store_name: toStr_(readSettings_().store_name) || 'TipTop Abaya House',
+    sheet_url: getSpreadsheet_().getUrl(),
+    orders: adminRows_(TAB.ORDERS),
+    products: adminRows_(TAB.PRODUCTS, { description: 1, details: 1, care: 1, model_note: 1 }),
+    inventory: adminRows_(TAB.INVENTORY),
+    reviews: adminRows_(TAB.REVIEWS),
+    chats: adminRows_(TAB.CHATS),
+    users: adminRows_(TAB.USERS, { password_hash: 1, salt: 1 }),
+    newsletter: adminRows_(TAB.NEWSLETTER),
+    cities: adminRows_(TAB.CITIES),
+    settings: settings,
+  }
+}
+
+// ------------------------------------------------------------------ helpers for writes
+
+function adminFind_(tab, column, value) {
+  var v = toStr_(value)
+  if (!v) return null
+  for (var i = 0; i < tab.rows.length; i++) {
+    if (toStr_(tab.rows[i][column]) === v) return tab.rows[i]
+  }
+  return null
+}
+
+function adminSet_(tab, row, header, value) {
+  var col = tab.index[header]
+  if (col) tab.sheet.getRange(row._row, col).setValue(value)
+}
+
+function adminText_(v) {
+  return toStr_(v).slice(0, ADMIN.MAX_TEXT)
+}
+
+/** Puts an order's pieces back into stock (made-to-order / backorder variants have no shelf stock). */
+function adminRestock_(order) {
+  var lines = []
+  try {
+    lines = JSON.parse(toStr_(order.items_json)) || []
+  } catch (err) {
+    lines = []
+  }
+  var inventory = readTab_(TAB.INVENTORY)
+  var bySku = {}
+  inventory.rows.forEach(function (r) {
+    bySku[toStr_(r.variant_sku)] = r
+  })
+  lines.forEach(function (l) {
+    var v = bySku[l.sku]
+    if (!v || toBool_(v.allow_backorder, false)) return
+    var next = (toNum_(v.stock) || 0) + Number(l.qty || 0)
+    inventory.sheet.getRange(v._row, inventory.index.stock).setValue(next)
+    v.stock = next
+  })
+}
+
+// ------------------------------------------------------------------ writes
+
+function adminOrderUpdate_(body) {
+  var orders = readTab_(TAB.ORDERS)
+  var order = adminFind_(orders, 'order_id', body.order_id)
+  if (!order) return fail_('Order not found.', 'not_found')
+
+  var oldStatus = toStr_(order.status)
+  if (body.status !== undefined) {
+    var status = toStr_(body.status)
+    if (ORDER_STATUSES.indexOf(status) === -1) return fail_('Unknown status.', 'validation')
+    if (status !== oldStatus) {
+      // Cancelling puts the stock back once (same as the Sheet menu "Cancel selected order and restock")
+      if (status === 'Cancelled' && oldStatus !== 'Cancelled' && body.restock !== false) {
+        adminRestock_(order)
+        clearCatalogCache_()
+      }
+      adminSet_(orders, order, 'status', status)
+    }
+  }
+  if (body.tracking_number !== undefined)
+    adminSet_(orders, order, 'tracking_number', adminText_(body.tracking_number))
+  if (body.admin_notes !== undefined) adminSet_(orders, order, 'admin_notes', adminText_(body.admin_notes))
+  return { ok: true }
+}
+
+/** Removes the order's row from the Sheet. Stock is not changed (cancelling is what returns stock). */
+function adminOrderDelete_(body) {
+  var orders = readTab_(TAB.ORDERS)
+  var order = adminFind_(orders, 'order_id', body.order_id)
+  if (!order) return fail_('Order not found.', 'not_found')
+  orders.sheet.deleteRow(order._row)
+  return { ok: true }
+}
+
+function adminStockUpdate_(body) {
+  var inv = readTab_(TAB.INVENTORY)
+  var row = adminFind_(inv, 'variant_sku', body.variant_sku)
+  if (!row) return fail_('Variant not found.', 'not_found')
+  if (body.stock !== undefined) {
+    var n = toNum_(body.stock)
+    if (n === null || n < 0 || n > 100000) return fail_('Stock must be 0 or more.', 'validation')
+    adminSet_(inv, row, 'stock', Math.round(n))
+  }
+  if (body.allow_backorder !== undefined) adminSet_(inv, row, 'allow_backorder', !!body.allow_backorder)
+  clearCatalogCache_()
+  return { ok: true }
+}
+
+function adminProductUpdate_(body) {
+  var tab = readTab_(TAB.PRODUCTS)
+  var row = adminFind_(tab, 'handle', body.handle)
+  if (!row) return fail_('Product not found.', 'not_found')
+  var f = body.fields || {}
+
+  if (f.price !== undefined) {
+    var price = toNum_(f.price)
+    if (!(price > 0)) return fail_('Price must be more than 0.', 'validation')
+    adminSet_(tab, row, 'price', price)
+  }
+  if (f.compare_at_price !== undefined) {
+    var cap = toStr_(f.compare_at_price) === '' ? '' : toNum_(f.compare_at_price)
+    if (cap === null) return fail_('Old price must be a number.', 'validation')
+    adminSet_(tab, row, 'compare_at_price', cap)
+  }
+  if (f.active !== undefined) adminSet_(tab, row, 'active', !!f.active)
+  if (f.featured !== undefined) adminSet_(tab, row, 'featured', !!f.featured)
+  if (f.stock_status !== undefined) {
+    var st = toStr_(f.stock_status)
+    if (['ready_to_ship', 'made_to_order', 'sold_out'].indexOf(st) === -1 && st !== '')
+      return fail_('Unknown stock status.', 'validation')
+    adminSet_(tab, row, 'stock_status', st)
+  }
+  ;['title', 'badges', 'category', 'delivery_note'].forEach(function (k) {
+    if (f[k] !== undefined) adminSet_(tab, row, k, adminText_(f[k]))
+  })
+  if (f.sort_order !== undefined && toNum_(f.sort_order) !== null)
+    adminSet_(tab, row, 'sort_order', toNum_(f.sort_order))
+  clearCatalogCache_()
+  return { ok: true }
+}
+
+function adminReviewUpdate_(body) {
+  var tab = readTab_(TAB.REVIEWS)
+  var row = adminFind_(tab, 'id', body.id)
+  if (!row) return fail_('Review not found.', 'not_found')
+  if (body.delete === true) {
+    tab.sheet.deleteRow(row._row)
+  } else {
+    if (body.approved !== undefined) adminSet_(tab, row, 'approved', !!body.approved)
+    if (body.verified !== undefined) adminSet_(tab, row, 'verified', !!body.verified)
+  }
+  clearCatalogCache_()
+  return { ok: true }
+}
+
+function adminChatReply_(body) {
+  var text = toStr_(body.text)
+  var uid = toStr_(body.user_id)
+  if (!text) return fail_('Please type a message.', 'validation')
+  if (!uid) return fail_('No customer chosen.', 'validation')
+  var chats = tabWithHeaders_(TAB.CHATS)
+  var last = null
+  chats.rows.forEach(function (r) {
+    if (toStr_(r.user_id) !== uid) return
+    last = r
+    if (toStr_(r.sender) === 'customer' && !toBool_(r.read, false) && chats.index.read) {
+      chats.sheet.getRange(r._row, chats.index.read).setValue(true)
+    }
+  })
+  if (!last) return fail_('No chat with this customer.', 'not_found')
+  var values = {
+    msg_id: newId_('M'),
+    user_id: uid,
+    name: toStr_(last.name),
+    email: toStr_(last.email),
+    sender: 'store',
+    message: text.slice(0, AUTH.CHAT_MAX_CHARS),
+    created_at: new Date(),
+    read: false,
+  }
+  chats.sheet.appendRow(
+    chats.headers.map(function (h) {
+      return Object.prototype.hasOwnProperty.call(values, h) ? values[h] : ''
+    }),
+  )
+  return {
+    ok: true,
+    message: {
+      msg_id: values.msg_id,
+      user_id: uid,
+      name: values.name,
+      email: values.email,
+      sender: 'store',
+      message: values.message,
+      created_at: adminPlain_(values.created_at),
+      read: false,
+    },
+  }
+}
+
+function adminSettingUpdate_(body) {
+  var key = toStr_(body.key)
+  if (!key || isPrivateSetting_(key)) return fail_('This setting cannot be changed here.', 'validation')
+  var tab = readTab_(TAB.SETTINGS)
+  var row = adminFind_(tab, 'key', key)
+  if (!row) return fail_('Setting not found.', 'not_found')
+  adminSet_(tab, row, 'value', adminText_(body.value))
+  clearCatalogCache_()
+  return { ok: true }
+}
+
+function adminUserStatus_(body) {
+  var tab = tabWithHeaders_(TAB.USERS)
+  var row = adminFind_(tab, 'user_id', body.user_id)
+  if (!row) return fail_('Customer not found.', 'not_found')
+  var status = toStr_(body.status).toLowerCase() === 'disabled' ? 'disabled' : 'active'
+  if (!tab.index.status) {
+    ensureColumn_(TAB.USERS, 'status')
+    tab = readTab_(TAB.USERS)
+    row = adminFind_(tab, 'user_id', body.user_id)
+  }
+  adminSet_(tab, row, 'status', status)
+  return { ok: true }
 }
 
 // ============================================================ starter data (generated)

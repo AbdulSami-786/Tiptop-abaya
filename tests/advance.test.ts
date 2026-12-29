@@ -98,7 +98,7 @@ describe('advance payment (server)', () => {
   it('the same checkout sent twice gives one order and one advance', () => {
     const env = createEnv()
     const first = env.order({ request_id: REQ })
-    expect(env.order({ request_id: REQ })).toEqual(first)
+    expect(env.order({ request_id: REQ })).toEqual({ ...first, replayed: true })
     expect(env.sheet('Orders').records()).toHaveLength(1)
     expect(env.driveFiles).toHaveLength(1)
     expect(env.order({ request_id: `${REQ}-2` }).order_id).not.toBe(first.order_id)

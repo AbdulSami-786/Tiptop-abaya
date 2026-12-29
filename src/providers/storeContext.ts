@@ -3,7 +3,7 @@
 import { createContext, useContext } from 'react'
 import type { MegaMenuData, NavItem } from '@/lib/nav'
 import type { StoreSettings } from '@/lib/settings'
-import type { Catalog, Collection, Product, Review } from '@/lib/types'
+import type { Collection, Product, Review, StoreCatalog } from '@/lib/types'
 
 export interface RatingSummary {
   average: number
@@ -11,7 +11,7 @@ export interface RatingSummary {
 }
 
 export interface StoreData {
-  catalog: Catalog
+  catalog: StoreCatalog
   settings: StoreSettings
   productByHandle: Map<string, Product>
   collectionByHandle: Map<string, Collection>

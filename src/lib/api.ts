@@ -5,6 +5,7 @@
  * skips the preflight OPTIONS call that Apps Script cannot answer.
  */
 import { API_URL, IS_DEV } from './env'
+import type { Attribution } from './attribution'
 import { toBool, toNum, toStr } from './coerce'
 import type { Screenshot } from './screenshot'
 import type {
@@ -113,6 +114,8 @@ export interface OrderRequest {
   advance?: { confirmed: boolean; screenshot: Screenshot }
   /** Same value when the same checkout is sent again, so a retry never creates a second order. */
   requestId: string
+  /** Which ad the visitor came from, saved in the Orders tab. */
+  attribution?: Attribution
   /** Honeypot: real visitors never fill this, bots do. */
   honeypot: string
   /** Login token: when given (and valid) the order is saved in the customer's account. */
@@ -167,6 +170,7 @@ export async function placeOrder(req: OrderRequest): Promise<OrderResult> {
         payment_method: req.paymentMethod,
         payment_ref: req.paymentRef,
         request_id: req.requestId,
+        ...(req.attribution ? { attribution: req.attribution } : {}),
         ...(req.advance
           ? {
               advance_confirmed: req.advance.confirmed,

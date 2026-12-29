@@ -18,7 +18,7 @@ const email = z
 /** Checkout form. The server validates again: this is only for quick, friendly feedback. */
 export const checkoutSchema = z
   .object({
-    name: z.string().trim().min(2, 'Please enter your full name').max(80, 'Name is too long'),
+    name: z.string().trim().min(2, 'Please enter your full name').max(60, 'Name is too long'),
     phone: z
       .string()
       .trim()
@@ -32,7 +32,7 @@ export const checkoutSchema = z
       .trim()
       .min(10, 'Please enter your full delivery address (house, street, area)')
       .max(300, 'Address is too long'),
-    landmark: z.string().trim().max(120, 'Landmark is too long'),
+    landmark: z.string().trim().max(100, 'Landmark is too long'),
     notes: z.string().trim().max(300, 'Notes are too long'),
     paymentMethod: z.enum(['cod', 'bank', 'jazzcash', 'easypaisa']),
     paymentRef: z.string().trim().max(60, 'Transaction ID is too long'),

@@ -181,6 +181,8 @@ export async function chatUnread(token: string): Promise<number> {
 // ---------- simulated checkout ----------
 async function simulateOrder(req: OrderRequest): Promise<OrderResult> {
   await sleep(700)
+  // set by e2e/pixel.spec.ts
+  if ((window as { __failOrder?: boolean }).__failOrder) throw new ApiError('Simulated failure')
   if (needsAdvance(req.customer.city) && !(req.advance?.confirmed && req.advance.screenshot.data))
     throw new ApiError(
       'Orders outside Karachi need a Rs 500 advance payment. Please upload your payment screenshot (JPG or PNG).',

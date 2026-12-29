@@ -1,7 +1,7 @@
 import { absoluteUrl } from '@/lib/env'
 import { discountPercent, isSoldOut } from '@/lib/product'
 import type { FaqItem } from '@/lib/content'
-import type { Product, Review } from '@/lib/types'
+import type { ProductDetails, Review } from '@/lib/types'
 
 export interface Crumb {
   name: string
@@ -95,7 +95,7 @@ export interface ProductLdOptions {
   brand?: string
 }
 
-export function productLd(p: Product, opts: ProductLdOptions = {}): Ld {
+export function productLd(p: ProductDetails, opts: ProductLdOptions = {}): Ld {
   const { rating, reviews = [], deliveryFee = 0, brand = 'TipTop Abaya House' } = opts
   return {
     '@context': 'https://schema.org',

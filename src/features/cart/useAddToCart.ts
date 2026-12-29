@@ -1,4 +1,6 @@
 import { useCallback } from 'react'
+import { useStore } from '@/providers/storeContext'
+import { trackAddToCart } from '@/lib/pixel'
 import { imagesForColor, variantFor } from '@/lib/product'
 import type { Product } from '@/lib/types'
 import { useCart } from '@/store/cart'
@@ -15,6 +17,7 @@ interface Options {
 export function useAddToCart() {
   const add = useCart((s) => s.add)
   const openCart = useUi((s) => s.openCart)
+  const hijabPrice = useStore().settings.pricing.hijabAddonPrice
   return useCallback(
     (product: Product, color: string, size: string, opts: Options = {}): boolean => {
       const variant = variantFor(product, color, size)
@@ -30,9 +33,14 @@ export function useAddToCart() {
         hijab: !!opts.hijab,
         qty: opts.qty,
       })
+      trackAddToCart(product.title, {
+        id: product.sku,
+        qty: opts.qty ?? 1,
+        unitPrice: product.price + (opts.hijab ? hijabPrice : 0),
+      })
       if (opts.openDrawer !== false) openCart()
       return true
     },
-    [add, openCart],
+    [add, openCart, hijabPrice],
   )
 }

@@ -72,7 +72,7 @@ export default async function Page({ params }: Props) {
           ]),
         ]}
       />
-      <ProductPage handle={p.handle} />
+      <ProductPage product={p} />
     </>
   )
 }

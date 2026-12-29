@@ -15,6 +15,7 @@ export interface ProductColor {
   hex: string
 }
 
+/** What every page gets for every product (listings, cart, search). Keep it small: it is part of each page's download. */
 export interface Product {
   id: number
   handle: string
@@ -30,14 +31,18 @@ export interface Product {
   stockStatus: StockStatus
   deliveryNote: string
   badges: string[]
-  description: string
-  details: string[]
-  care: string[]
   images: string[]
   featured: boolean
   sortOrder: number
-  modelNote: string
   variants: Variant[]
+}
+
+/** The long texts too: on the server, and in the browser only for the product page that shows them. */
+export interface ProductDetails extends Product {
+  description: string
+  details: string[]
+  care: string[]
+  modelNote: string
 }
 
 export interface Collection {
@@ -86,8 +91,8 @@ export interface City {
 
 export type Settings = Record<string, string>
 
-export interface Catalog {
-  products: Product[]
+export interface Catalog<P extends Product = ProductDetails> {
+  products: P[]
   collections: Collection[]
   banners: Banner[]
   reviews: Review[]
@@ -95,6 +100,9 @@ export interface Catalog {
   settings: Settings
   generatedAt: string
 }
+
+/** The catalogue as the browser gets it: without the long product texts. */
+export type StoreCatalog = Catalog<Product>
 
 /** Server response for a placed order. */
 export interface OrderResult {

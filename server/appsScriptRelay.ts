@@ -28,6 +28,8 @@ const MAX_BODY_CHARS = 20_000
 /** the payment screenshot inside an order (base64) is counted separately */
 const MAX_SCREENSHOT_CHARS = 2_000_000
 const TIMEOUT_MS = 28_000
+/** an order can wait for others and uploads a picture; giving up early shows an error for an order that was saved */
+const ORDER_TIMEOUT_MS = 50_000
 
 const json = (status: number, error: string, code: string): Response =>
   new Response(JSON.stringify({ ok: false, error, code }), {
@@ -53,6 +55,7 @@ export async function forwardToAppsScript(req: Request, target: string | undefin
   const base = target.trim()
 
   let init: RequestInit
+  let timeout = TIMEOUT_MS
   let url = base
   if (req.method === 'GET') {
     const params = new URL(req.url).searchParams
@@ -75,6 +78,7 @@ export async function forwardToAppsScript(req: Request, target: string | undefin
     } catch {
       return json(400, 'Invalid request.', 'bad_request')
     }
+    if (action === 'order') timeout = ORDER_TIMEOUT_MS
     if (!POST_ACTIONS.has(action)) return json(400, 'Unknown action.', 'bad_request')
     if (raw.length - screenshotChars > MAX_BODY_CHARS) return json(400, 'Invalid request.', 'bad_request')
     // text/plain, like the browser used to send, so Apps Script needs no special handling
@@ -85,7 +89,7 @@ export async function forwardToAppsScript(req: Request, target: string | undefin
 
   try {
     // Apps Script answers with a redirect to the result; following it turns a POST into a GET, as in a browser.
-    const res = await fetch(url, { ...init, redirect: 'follow', signal: AbortSignal.timeout(TIMEOUT_MS) })
+    const res = await fetch(url, { ...init, redirect: 'follow', signal: AbortSignal.timeout(timeout) })
     const text = await res.text()
     const trimmed = text.trimStart()
     // an HTML page here means Google refused the call (wrong deployment access, quota, ...), never pass that through

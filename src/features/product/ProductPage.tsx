@@ -20,12 +20,12 @@ import { SizePills } from '@/components/ui/SizePills'
 import { Swatch } from '@/components/ui/Swatch'
 import { FREE_KARACHI } from '@/lib/advance'
 import { useAddToCart } from '@/features/cart/useAddToCart'
-import NotFoundPage from '@/features/pages/NotFoundPage'
 import { ReviewsSection } from '@/features/reviews/ReviewsSection'
 import { WishlistButton } from '@/features/wishlist/WishlistButton'
 import { fillPlaceholders, getMarkdown } from '@/lib/content'
 import { estimateDelivery } from '@/lib/delivery'
 import { formatPrice } from '@/lib/format'
+import { trackViewContent } from '@/lib/pixel'
 import {
   defaultColor,
   discountPercent,
@@ -39,7 +39,7 @@ import {
   variantFor,
 } from '@/lib/product'
 import { completeTheLook, relatedProducts } from '@/lib/recommend'
-import type { Product } from '@/lib/types'
+import type { ProductDetails } from '@/lib/types'
 import { MAX_QTY } from '@/store/cart'
 import { usePrefs } from '@/store/prefs'
 import { useRecentlyViewed } from '@/store/recentlyViewed'
@@ -52,7 +52,7 @@ const SizeGuideDrawer = lazy(() => import('./SizeGuideDrawer'))
 
 const stripHeading = (md: string) => md.replace(/^# .*\n+/, '')
 
-function ProductView({ product }: { product: Product }) {
+function ProductView({ product }: { product: ProductDetails }) {
   const router = useRouter()
   const { settings, catalog, ratingFor } = useStore()
   const addToCart = useAddToCart()
@@ -119,6 +119,13 @@ function ProductView({ product }: { product: Product }) {
   useEffect(() => {
     pushRecent(product.handle)
   }, [pushRecent, product.handle])
+
+  const viewSent = useRef(false)
+  useEffect(() => {
+    if (viewSent.current) return
+    viewSent.current = true
+    trackViewContent(product)
+  }, [product])
 
   // mobile sticky bar: show once the main button has scrolled past the top
   useEffect(() => {
@@ -446,9 +453,6 @@ function ProductView({ product }: { product: Product }) {
   )
 }
 
-export default function ProductPage({ handle }: { handle: string }) {
-  const { productByHandle } = useStore()
-  const product = productByHandle.get(handle)
-  if (!product) return <NotFoundPage />
+export default function ProductPage({ product }: { product: ProductDetails }) {
   return <ProductView key={product.handle} product={product} />
 }

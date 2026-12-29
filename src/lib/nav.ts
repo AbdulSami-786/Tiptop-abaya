@@ -1,4 +1,4 @@
-import type { Catalog } from './types'
+import type { StoreCatalog } from './types'
 import { uniqueSorted } from './product'
 
 export interface NavItem {
@@ -19,7 +19,7 @@ const NAV_PLAN: { handle: string; label: string; mega?: boolean; sale?: boolean 
   { handle: 'sale', label: 'Sale', sale: true },
 ]
 
-export function buildNav(catalog: Catalog): NavItem[] {
+export function buildNav(catalog: StoreCatalog): NavItem[] {
   const byHandle = new Map(catalog.collections.map((c) => [c.handle, c]))
   const items: NavItem[] = []
   for (const n of NAV_PLAN) {
@@ -45,7 +45,7 @@ export interface MegaMenuData {
 const titleCase = (s: string) => s.replace(/\b\w/g, (c) => c.toUpperCase())
 
 /** "By style / By fabric / By colour" built from what is actually in the catalogue. */
-export function buildMegaMenu(catalog: Catalog): MegaMenuData {
+export function buildMegaMenu(catalog: StoreCatalog): MegaMenuData {
   const q = (key: string, value: string) => `/collections/all?${key}=${encodeURIComponent(value)}`
   const adults = catalog.products
   const hex = new Map<string, string>()

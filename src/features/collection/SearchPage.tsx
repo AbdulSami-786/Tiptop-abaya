@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useState, type FormEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
 import Link from 'next/link'
 import { useQueryParams } from '@/hooks/useQueryParams'
 import { Search } from 'lucide-react'
@@ -9,6 +9,7 @@ import { useStore } from '@/providers/storeContext'
 import { Button } from '@/components/ui/Button'
 import { parseFilters, serializeFilters, sortProducts } from '@/lib/filters'
 import { pluralize } from '@/lib/format'
+import { trackSearch } from '@/lib/pixel'
 import { ProductGrid } from './ProductGrid'
 import { SortSelect } from './SortControls'
 
@@ -51,6 +52,13 @@ export default function SearchPage() {
     () => (filters.sort === 'featured' ? found : sortProducts(found, filters.sort)),
     [found, filters.sort],
   )
+
+  const sentFor = useRef('')
+  useEffect(() => {
+    if (q.length < 2 || sentFor.current === q) return
+    sentFor.current = q
+    trackSearch(q, found)
+  }, [q, found])
 
   const onSearch = (text: string) => setParams(serializeFilters(filters, new URLSearchParams({ q: text })))
 

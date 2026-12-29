@@ -4,6 +4,7 @@ import '@fontsource/noto-nastaliq-urdu/400.css'
 import './globals.css'
 import { JsonLd } from '@/components/JsonLd'
 import { SiteLayout } from '@/components/layout/SiteLayout'
+import { toStoreCatalog } from '@/lib/catalog'
 import { getCatalog } from '@/lib/catalog.server'
 import { SITE_URL } from '@/lib/env'
 import { formatPrice } from '@/lib/format'
@@ -123,7 +124,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="en-PK" data-scroll-behavior="smooth" className={`${sans.variable} ${serif.variable}`}>
       <body>
         <JsonLd data={[store, websiteLd(s.name)]} />
-        <AppProviders catalog={catalog}>
+        <AppProviders catalog={toStoreCatalog(catalog)}>
           <SiteLayout>{children}</SiteLayout>
         </AppProviders>
       </body>

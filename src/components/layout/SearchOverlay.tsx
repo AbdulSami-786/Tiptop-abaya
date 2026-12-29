@@ -5,6 +5,7 @@ import { createPortal } from 'react-dom'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { Search, X } from 'lucide-react'
+import { trackSearch } from '@/lib/pixel'
 import { useSearch } from '@/lib/search'
 import { Img } from '@/components/ui/Img'
 import { Price } from '@/components/ui/Price'
@@ -110,7 +111,11 @@ export function SearchOverlay() {
                     <li key={p.handle}>
                       <Link
                         href={`/products/${p.handle}`}
-                        onClick={close}
+                        onClick={() => {
+                          // the other ways out of this panel open /search, which reports the search itself
+                          trackSearch(trimmed, results)
+                          close()
+                        }}
                         className="flex items-center gap-4 py-2 hover:bg-surface"
                       >
                         <div className="w-16 shrink-0 bg-surface">

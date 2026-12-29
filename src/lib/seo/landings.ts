@@ -2,7 +2,7 @@ import type { FaqItem } from '@/lib/content'
 import { ADVANCE_AMOUNT } from '@/lib/advance'
 import { formatPrice } from '@/lib/format'
 import type { StoreSettings } from '@/lib/settings'
-import type { Catalog, Product } from '@/lib/types'
+import type { Product, StoreCatalog } from '@/lib/types'
 
 /**
  * Keyword landing pages ("abaya in Karachi", "black abaya", "Umrah abaya" …).
@@ -503,7 +503,11 @@ export const getLanding = (slug: string): Landing | undefined => LANDINGS.find((
 const uniq = (xs: string[]) => [...new Set(xs.filter(Boolean))]
 
 /** Facts about the live catalogue that landing pages quote. */
-export function landingContext(landing: Landing, catalog: Catalog, settings: StoreSettings): LandingContext {
+export function landingContext(
+  landing: Landing,
+  catalog: StoreCatalog,
+  settings: StoreSettings,
+): LandingContext {
   const matches = catalog.products.filter(landing.match)
   const base = matches.length ? matches : catalog.products
   const prices = base.map((p) => p.price)

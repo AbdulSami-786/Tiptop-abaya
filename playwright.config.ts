@@ -19,6 +19,8 @@ export default defineConfig({
   reporter: [['list']],
   use: {
     baseURL: `http://localhost:${PORT}`,
+    // the tests must never reach Meta: only the calls the site would make are checked
+    launchOptions: { args: ['--host-resolver-rules=MAP connect.facebook.net 127.0.0.1'] },
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },
@@ -30,7 +32,7 @@ export default defineConfig({
     command: `npm run dev -- --port ${PORT}`,
     url: `http://localhost:${PORT}`,
     reuseExistingServer: false,
-    env: { NEXT_PUBLIC_API_URL: '', APPS_SCRIPT_URL: '' },
+    env: { NEXT_PUBLIC_API_URL: '', APPS_SCRIPT_URL: '', NEXT_PUBLIC_META_PIXEL_ID: '1234567890' },
     timeout: 240_000,
   },
 })

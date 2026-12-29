@@ -1,4 +1,4 @@
-import type { Product, Variant } from '@/lib/types'
+import type { ProductDetails, Variant } from '@/lib/types'
 
 let n = 0
 
@@ -8,7 +8,7 @@ export function variant(over: Partial<Variant> = {}): Variant {
 }
 
 /** A product with sensible defaults; pass only what a test cares about. */
-export function product(over: Partial<Product> = {}): Product {
+export function product(over: Partial<ProductDetails> = {}): ProductDetails {
   n += 1
   return {
     id: n,

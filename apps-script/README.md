@@ -170,6 +170,12 @@ Menu items: **TipTop → Reply to the selected website chat…** (click any mess
 The script also adds a `user_id` column to **Orders** by itself, so existing Sheets keep working. Guests can still order; their rows
 just have no `user_id`.
 
+## Which ad an order came from
+
+When a customer arrives through a link with campaign values, the script saves them with the order. It adds these columns to
+**Orders** by itself: `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `fbclid` and `landing_page`.
+They are empty for customers who did not come from such a link in the last 30 days.
+
 ## Advance payment for orders outside Karachi
 
 Karachi orders have free delivery and no advance. Every other city needs a Rs 500 advance by EasyPaisa, with a screenshot.

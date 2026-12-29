@@ -1,6 +1,6 @@
 'use client'
 
-import { useMemo, useRef, useState, type FormEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { useForm, useWatch } from 'react-hook-form'
@@ -12,9 +12,12 @@ import { Img } from '@/components/ui/Img'
 import { OrderTotals } from '@/features/cart/OrderTotals'
 import { useCartLines } from '@/features/cart/useCartLines'
 import { ApiError, isApiConfigured, placeOrder } from '@/lib/api'
+import { readAttribution } from '@/lib/attribution'
+import { clearRequestId, requestIdFor } from '@/lib/checkoutRequest'
 import { IS_DEV } from '@/lib/env'
 import { formatPrice } from '@/lib/format'
 import { formatPkPhone, normalizePkPhone } from '@/lib/phone'
+import { trackAddPaymentInfo, trackInitiateCheckout, trackPurchase } from '@/lib/pixel'
 import type { OrderLineError } from '@/lib/types'
 import { useAuth } from '@/store/auth'
 import { useCart } from '@/store/cart'
@@ -26,13 +29,9 @@ import { checkoutSchema, deliveryCity, OTHER_CITY, type CheckoutValues } from '.
 
 const canOrderOnline = isApiConfigured || IS_DEV
 
-/** crypto.randomUUID only exists on https pages, so this also works on a local network address. */
-const newRequestId = () =>
-  Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, '0')).join('')
-
 export default function CheckoutPage() {
   const router = useRouter()
-  const { settings, catalog } = useStore()
+  const { settings, catalog, productByHandle } = useStore()
   const savedCity = usePrefs((s) => s.city)
   const setSavedCity = usePrefs((s) => s.setCity)
   const clearCart = useCart((s) => s.clear)
@@ -91,7 +90,18 @@ export default function CheckoutPage() {
 
   const [submitting, setSubmitting] = useState(false)
   const lockRef = useRef(false) // blocks a second submit before React re-renders
-  const requestRef = useRef({ content: '', id: '' }) // same order sent again = same id
+
+  // what the Meta Pixel is told about this basket; each step is reported once per visit to the page
+  const pixelLines = lines
+    .filter((l) => !l.problem)
+    .map((l) => ({ id: l.product?.sku ?? l.sku, qty: l.qty, unitPrice: l.lineUnit }))
+  const checkoutSent = useRef(false)
+  const paymentSent = useRef(false)
+  useEffect(() => {
+    if (checkoutSent.current || pixelLines.length === 0) return
+    checkoutSent.current = true
+    trackInitiateCheckout(pixelLines, totals.total)
+  })
   const [serverError, setServerError] = useState('')
   const [lineErrors, setLineErrors] = useState<OrderLineError[]>([])
 
@@ -137,6 +147,10 @@ export default function CheckoutPage() {
     setSubmitting(true)
     setServerError('')
     setLineErrors([])
+    if (!paymentSent.current) {
+      paymentSent.current = true
+      trackAddPaymentInfo(pixelLines, totals.total)
+    }
     try {
       const city = deliveryCity(v.city, v.otherCity)
       const order = {
@@ -153,18 +167,19 @@ export default function CheckoutPage() {
         paymentMethod: v.paymentMethod,
         paymentRef: v.paymentMethod === 'cod' ? '' : v.paymentRef,
       }
-      const content = JSON.stringify(order)
-      if (requestRef.current.content !== content) requestRef.current = { content, id: newRequestId() }
       const result = await placeOrder({
         ...order,
         advance:
           needsAdvance(city) && v.screenshot
             ? { confirmed: v.advanceConfirmed, screenshot: v.screenshot }
             : undefined,
-        requestId: requestRef.current.id,
+        requestId: requestIdFor(JSON.stringify(order)), // same order sent again = same id
+        attribution: readAttribution(),
         honeypot: v.website,
         token: token ?? undefined,
       })
+      clearRequestId()
+      trackPurchase(result, (handle, sku) => productByHandle.get(handle)?.sku ?? sku)
       saveOrder(result)
       clearCart()
       router.replace(`/order/${encodeURIComponent(result.orderId)}`)
