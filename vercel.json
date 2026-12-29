@@ -1,4 +1,48 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": "nextjs"
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "functions": { "api/store.ts": { "maxDuration": 60 } },
+  "redirects": [
+    {
+      "source": "/collections/:collection/products/:slug",
+      "destination": "/products/:slug",
+      "permanent": true
+    },
+    { "source": "/products/:slug([^/]*(?<!-\\d{3}))", "destination": "/collections/all", "permanent": true },
+    {
+      "source": "/collections/:slug((?!(?:all|new-in|everyday-office|everyday|office|occasion|umrah-prayer)$)[^/]+)",
+      "destination": "/collections/all",
+      "permanent": true
+    },
+    { "source": "/collections", "destination": "/collections/all", "permanent": true },
+    { "source": "/2-abayas-deal", "destination": "/collections/all", "permanent": true },
+    { "source": "/pages/contact", "destination": "/pages/faq", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/order/:id", "destination": "/order/_/index.html" },
+    { "source": "/products/:handle", "destination": "/app/index.html" },
+    { "source": "/collections/:handle", "destination": "/app/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" }
+      ]
+    },
+    {
+      "source": "/(products|banners|brand)/(.*)\\.(jpg|jpeg|png|webp|svg)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=86400" }]
+    },
+    {
+      "source": "/(assets|data)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    }
+  ]
 }

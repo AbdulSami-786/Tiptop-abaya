@@ -1,10 +1,8 @@
-'use client'
-
 import { FREE_KARACHI } from '@/lib/advance'
 import { formatPrice } from '@/lib/format'
 import { LANDINGS } from '@/lib/seo/landings'
 import { useId, useState } from 'react'
-import Link from 'next/link'
+import { Link } from '@/router'
 import { Banknote, MapPin, Sparkles, Truck } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { SectionHeader } from '@/components/SectionHeader'

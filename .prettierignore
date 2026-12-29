@@ -1,6 +1,9 @@
 node_modules
 _kit
 .next
+dist
+dist-server
+apps-script/Code.gs
 public
 src/data/catalog.snapshot.json
 package-lock.json

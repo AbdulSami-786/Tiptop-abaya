@@ -5,7 +5,7 @@
  * The browser sends the same Purchase with the same event id (src/lib/pixel.ts) and Meta keeps one of the two.
  */
 import { createHash } from 'node:crypto'
-import { isRealOrder, purchaseEventId, toCustomData } from '../src/lib/metaEvents'
+import { isRealOrder, purchaseEventId, toCustomData } from '../src/lib/metaEvents.js'
 
 const GRAPH_VERSION = 'v26.0'
 const TIMEOUT_MS = 5_000
@@ -29,12 +29,21 @@ function clickId(req: Request, attribution: Json): string {
   return fbclid && fbclid.length <= 500 && at > 0 ? `fb.1.${Math.floor(at)}.${fbclid}` : ''
 }
 
+/** variant SKU → product SKU (the Content ID in the Meta catalogue), as the website sent it with the order. */
+function contentIds(body: Json): Map<string, string> {
+  const items = Array.isArray(body.items) ? body.items.map(obj) : []
+  return new Map(
+    items
+      .map((i) => [str(i.variant_sku), str(i.product_sku)] as const)
+      .filter(([, id]) => /^[\w.-]{1,60}$/.test(id)),
+  )
+}
+
 /** The Purchase event for an answer from Code.gs, or null when there is nothing to report. */
 export function buildPurchase(
   req: Request,
   requestBody: unknown,
   response: unknown,
-  contentId: (handle: string, sku: string) => string,
   now = Date.now(),
 ): Json | null {
   const body = obj(requestBody)
@@ -45,6 +54,7 @@ export function buildPurchase(
   const order = { orderId: str(res.order_id), total: Number(res.total) || 0, items }
   if (!isRealOrder(order)) return null
 
+  const productSku = contentIds(body)
   const customer = obj(body.customer)
   const email = str(customer.email).toLowerCase()
   const phone = str(res.phone).replace(/\D/g, '') // Code.gs returns 923XXXXXXXXX: country code, no plus sign
@@ -69,7 +79,7 @@ export function buildPurchase(
     custom_data: {
       ...toCustomData(
         items.map((i) => ({
-          id: contentId(str(i.handle), str(i.sku)),
+          id: productSku.get(str(i.sku)) ?? str(i.sku),
           qty: Number(i.qty) || 1,
           unitPrice: Number(i.unit_price) || 0,
         })),

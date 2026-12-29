@@ -4,7 +4,7 @@
 const PORT = 5199
 
 /**
- * Smoke tests run against a Next.js dev server started here with NEXT_PUBLIC_API_URL emptied, so the order, login and chat
+ * Smoke tests run against a dev server started here with NEXT_PUBLIC_API_URL emptied, so the order, login and chat
  * calls are simulated in the browser and never touch your real Google Sheet (even though .env holds your real URL).
  */
 export default defineConfig({

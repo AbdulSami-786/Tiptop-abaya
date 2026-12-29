@@ -1,6 +1,4 @@
-'use client'
-
-import Link from 'next/link'
+import { Link } from '@/router'
 import { cn } from '@/lib/cn'
 
 interface Props {

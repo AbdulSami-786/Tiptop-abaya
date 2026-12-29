@@ -1,8 +1,6 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { parseAttribution } from '../src/lib/attribution'
-import { toStoreCatalog } from '../src/lib/catalog'
 import { checkoutSchema } from '../src/features/checkout/schema'
-import { snapshotCatalog } from '../src/lib/snapshot'
 import { createEnv } from './helpers/appsScriptEnv'
 
 const UTM = {
@@ -95,13 +93,4 @@ describe('checkout', () => {
     }).error?.issues
     expect(issues?.map((i) => i.path[0])).toEqual(['name', 'landmark'])
   })
-})
-
-it('the catalogue in every page leaves out the long product texts', () => {
-  const full = snapshotCatalog.catalog
-  const slim = toStoreCatalog(full)
-  expect(slim.products).toHaveLength(full.products.length)
-  expect(slim.products[0]).not.toHaveProperty('description')
-  expect(slim.products[0]).toMatchObject({ sku: full.products[0]!.sku, variants: full.products[0]!.variants })
-  expect(JSON.stringify(slim).length).toBeLessThan(JSON.stringify(full).length * 0.7)
 })

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { LANDINGS, collectionSeoText, getLanding, landingContext } from '../src/lib/seo/landings'
 import { breadcrumbLd, faqLd, itemListLd, productLd, storeLd } from '../src/lib/seo/structuredData'
-import { pageMetadata } from '../src/lib/seo/metadata'
+import { headTags, noIndex, pageMetadata } from '../src/lib/seo/metadata'
 import { readSettings } from '../src/lib/settings'
 import { snapshotCatalog } from '../src/lib/snapshot'
 
@@ -135,14 +135,17 @@ describe('structured data', () => {
 describe('page metadata', () => {
   it('sets title, canonical link (without a query string) and share preview', () => {
     const m = pageMetadata({ title: 'Black Abaya', description: 'd', path: '/black-abaya' })
-    expect(m.title).toBe('Black Abaya')
-    expect(String(m.alternates?.canonical)).toMatch(/\/black-abaya$/)
-    expect((m.openGraph as { locale: string }).locale).toBe('en_PK')
-    expect((m.twitter as { card: string }).card).toBe('summary_large_image')
+    expect(m.title).toBe('Black Abaya | TipTop Abaya House')
+    expect(m.canonical).toMatch(/\/black-abaya$/)
+    expect(m.robots).toMatch(/^index/)
+    const tags = headTags(m).map(([, attrs]) => attrs)
+    expect(tags).toContainEqual({ property: 'og:locale', content: 'en_PK' })
+    expect(tags).toContainEqual({ name: 'twitter:card', content: 'summary_large_image' })
   })
 
   it('keeps private pages out of search results', () => {
-    const m = pageMetadata({ title: 'x', description: 'd', path: '/cart', noindex: true })
-    expect(m.robots).toMatchObject({ index: false })
+    const m = noIndex('Your cart')
+    expect(m.robots).toMatch(/^noindex/)
+    expect(m.canonical).toBeUndefined()
   })
 })

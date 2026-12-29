@@ -1,9 +1,7 @@
-'use client'
-
 import { useMemo, type ReactNode } from 'react'
 import { buildMegaMenu, buildNav } from '@/lib/nav'
 import { readSettings } from '@/lib/settings'
-import type { Review, StoreCatalog } from '@/lib/types'
+import type { Catalog, Review } from '@/lib/types'
 import { StoreContext, type RatingSummary, type StoreData } from './storeContext'
 
 function summarise(reviews: Review[]): RatingSummary {
@@ -12,7 +10,7 @@ function summarise(reviews: Review[]): RatingSummary {
 }
 
 /** Gives every component the catalogue that the server loaded (and refreshes every 5 minutes on the server side). */
-export function StoreProvider({ catalog, children }: { catalog: StoreCatalog; children: ReactNode }) {
+export function StoreProvider({ catalog, children }: { catalog: Catalog; children: ReactNode }) {
   const value = useMemo<StoreData>(() => {
     const byProduct = new Map<string, Review[]>()
     for (const r of catalog.reviews)

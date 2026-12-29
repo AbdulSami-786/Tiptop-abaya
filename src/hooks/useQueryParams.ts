@@ -1,7 +1,5 @@
-'use client'
-
 import { useCallback, useMemo } from 'react'
-import { usePathname, useRouter, useSearchParams } from 'next/navigation'
+import { usePathname, useRouter, useSearchParams } from '@/router'
 
 /**
  * The page's query string as an editable URLSearchParams, plus a setter that replaces the URL without scrolling.

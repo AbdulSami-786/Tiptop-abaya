@@ -1,9 +1,6 @@
-'use client'
-
 import { lazy, Suspense } from 'react'
-import { usePathname } from 'next/navigation'
+import { Link, usePathname } from '@/router'
 import { useQuery } from '@tanstack/react-query'
-import Link from 'next/link'
 import { MessageCircle, X } from 'lucide-react'
 import { cn } from '@/lib/cn'
 import { chatUnread } from '@/lib/api'

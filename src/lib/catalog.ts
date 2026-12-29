@@ -6,17 +6,7 @@
  */
 import { z } from 'zod'
 import { toBool, toList, toNum, toStr } from './coerce'
-import type {
-  Banner,
-  Catalog,
-  City,
-  Collection,
-  ProductDetails,
-  Review,
-  Settings,
-  StoreCatalog,
-  Variant,
-} from './types'
+import type { Banner, Catalog, City, Collection, Product, Review, Settings, Variant } from './types'
 
 type Row = Record<string, unknown>
 
@@ -190,18 +180,6 @@ function parseRows<T>(
 }
 
 /** Accepts the API response (`products` already carry `variants`) or raw tabs (`inventory` joined here). */
-/** Leaves out the long texts that only the product page shows (over a third of the catalogue's size). */
-export function toStoreCatalog(catalog: Catalog): StoreCatalog {
-  return {
-    ...catalog,
-    products: catalog.products.map((p) => {
-      const { description, details, care, modelNote, ...rest } = p
-      void [description, details, care, modelNote]
-      return rest
-    }),
-  }
-}
-
 export function parseCatalog(raw: unknown): Catalog {
   if (!raw || typeof raw !== 'object') throw new Error('Catalogue response is not an object')
   const d = raw as Row
@@ -216,7 +194,7 @@ export function parseCatalog(raw: unknown): Catalog {
     }
   }
 
-  const products: ProductDetails[] = parseRows(
+  const products: Product[] = parseRows(
     'Products',
     d.products,
     (r) => mapProduct(r, inventory),

@@ -7,7 +7,8 @@ export default tseslint.config(
   {
     ignores: [
       '.next',
-      'next-env.d.ts',
+      'dist',
+      'dist-server',
       'node_modules',
       '_kit',
       'public',

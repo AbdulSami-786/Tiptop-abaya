@@ -1,9 +1,8 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
+import { handleStore } from '../server/store'
 import { createEnv } from './helpers/appsScriptEnv'
 
-const later: (() => Promise<void>)[] = []
-vi.mock('server-only', () => ({}))
-vi.mock('next/server', () => ({ after: (task: () => Promise<void>) => later.push(task) }))
+const later: Promise<void>[] = []
 
 const TARGET = 'https://script.google.com/macros/s/EXAMPLE_ID/exec'
 
@@ -22,27 +21,25 @@ async function post(over: Record<string, unknown> = {}, metaFails = false) {
         if (metaFails) throw new Error('offline')
         return Response.json({ events_received: 1 })
       }
-      // the catalogue is "down": the saved copy is used
-      if (init?.method !== 'POST') return new Response('', { status: 500 })
-      return Response.json(env.postRaw(String(init.body)))
+      return Response.json(env.postRaw(String(init?.body)))
     }),
   )
-  const { POST } = await import('../src/app/api/store/route')
-  const res = await POST(
+  const res = await handleStore(
     new Request('https://shop.test/api/store', {
       method: 'POST',
       body: JSON.stringify({
         action: 'order',
         customer: { name: 'TEST Khan', phone: '03001234567', city: 'Karachi', address: 'House 12, Street 4' },
-        items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 1 }],
+        items: [{ variant_sku: 'TT-ABY-001-WHI-58', product_sku: 'TT-ABY-001', qty: 1 }],
         payment_method: 'cod',
         ...over,
       }),
     }),
+    (task) => later.push(task),
   )
   const answer = (await res.json()) as Record<string, unknown>
   const sentBeforeAnswer = meta.length
-  for (const task of later.splice(0)) await task()
+  await Promise.all(later.splice(0))
   return { env, answer, meta, sentBeforeAnswer }
 }
 

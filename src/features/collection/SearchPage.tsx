@@ -1,7 +1,5 @@
-'use client'
-
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
-import Link from 'next/link'
+import { Link } from '@/router'
 import { useQueryParams } from '@/hooks/useQueryParams'
 import { Search } from 'lucide-react'
 import { useSearch } from '@/lib/search'

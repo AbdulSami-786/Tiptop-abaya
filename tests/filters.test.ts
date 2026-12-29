@@ -49,7 +49,7 @@ const sold = product({
 })
 const all = [noor, laila, sold]
 const f = (over: Partial<FilterState>): FilterState => ({ ...EMPTY_FILTERS, ...over })
-const handles = (list: { handle: string }[]) => list.map((p) => p.handle)
+const handles = (list: typeof all) => list.map((p) => p.handle)
 
 describe('URL ⇄ filters', () => {
   it('parses comma-separated values and ignores unknown ones', () => {

@@ -1,5 +1,3 @@
-'use client'
-
 import { Img } from '@/components/ui/Img'
 import { Button } from '@/components/ui/Button'
 import { formatPrice } from '@/lib/format'

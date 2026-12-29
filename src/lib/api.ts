@@ -9,6 +9,7 @@ import type { Attribution } from './attribution'
 import { toBool, toNum, toStr } from './coerce'
 import type { Screenshot } from './screenshot'
 import type {
+  Catalog,
   OrderLineError,
   OrderResult,
   OrderResultItem,
@@ -96,6 +97,17 @@ async function request(
   }
 }
 
+// ---------- catalogue ----------
+/** Today's products, prices and stock from the Sheet. */
+export async function fetchLiveCatalog(): Promise<Catalog> {
+  // the validation code is only downloaded here, after the page is already on screen
+  const [raw, { parseCatalog }] = await Promise.all([
+    request({ method: 'GET', params: { action: 'catalog' } }),
+    import('./catalog'),
+  ])
+  return parseCatalog(raw)
+}
+
 // ---------- orders ----------
 export interface OrderRequest {
   customer: {
@@ -107,7 +119,8 @@ export interface OrderRequest {
     landmark: string
     notes: string
   }
-  items: { sku: string; qty: number; hijab: boolean }[]
+  /** productSku: the product's ID in the Meta catalogue, only used for the Purchase event */
+  items: { sku: string; qty: number; hijab: boolean; productSku?: string }[]
   paymentMethod: PaymentMethod
   paymentRef: string
   /** The advance payment, required for every city except Karachi. */
@@ -166,7 +179,12 @@ export async function placeOrder(req: OrderRequest): Promise<OrderResult> {
         token: req.token ?? '',
         website: req.honeypot,
         customer: req.customer,
-        items: req.items.map((i) => ({ variant_sku: i.sku, qty: i.qty, hijab: i.hijab })),
+        items: req.items.map((i) => ({
+          variant_sku: i.sku,
+          qty: i.qty,
+          hijab: i.hijab,
+          product_sku: i.productSku,
+        })),
         payment_method: req.paymentMethod,
         payment_ref: req.paymentRef,
         request_id: req.requestId,

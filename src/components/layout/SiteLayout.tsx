@@ -1,7 +1,5 @@
-'use client'
-
 import { lazy, Suspense, useEffect, useRef, type ReactNode } from 'react'
-import { usePathname } from 'next/navigation'
+import { usePathname } from '@/router'
 import { ErrorBoundary } from '@/components/ui/ErrorBoundary'
 import { Skeleton } from '@/components/ui/Skeleton'
 import { useUi } from '@/store/ui'

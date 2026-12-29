@@ -1,7 +1,5 @@
-'use client'
-
 import { useEffect } from 'react'
-import { useRouter } from 'next/navigation'
+import { useRouter } from '@/router'
 
 /** Sends the visitor to another page (replacing this one in the history). Renders nothing. */
 export function Redirect({ href }: { href: string }) {

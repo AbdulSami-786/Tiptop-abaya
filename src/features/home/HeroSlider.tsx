@@ -1,7 +1,5 @@
-'use client'
-
 import { useCallback, useEffect, useState } from 'react'
-import Link from 'next/link'
+import { Link } from '@/router'
 import useEmblaCarousel from 'embla-carousel-react'
 import { Pause, Play } from 'lucide-react'
 import { ButtonLink } from '@/components/ui/Button'

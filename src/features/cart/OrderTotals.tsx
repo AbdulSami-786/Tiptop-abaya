@@ -1,5 +1,3 @@
-'use client'
-
 import { ADVANCE_ACCOUNT } from '@/lib/advance'
 import { formatPrice } from '@/lib/format'
 import type { Totals } from '@/lib/pricing'

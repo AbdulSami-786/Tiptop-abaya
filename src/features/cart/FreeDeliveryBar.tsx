@@ -1,5 +1,3 @@
-'use client'
-
 import { Truck } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { FREE_KARACHI } from '@/lib/advance'

@@ -1,7 +1,5 @@
-'use client'
-
 import { LANDINGS } from '@/lib/seo/landings'
-import Link from 'next/link'
+import { Link } from '@/router'
 import { useStore } from '@/providers/storeContext'
 import { NewsletterForm } from '@/components/NewsletterForm'
 import { Accordion } from '@/components/ui/Accordion'

@@ -1,5 +1,3 @@
-'use client'
-
 import { ButtonLink } from '@/components/ui/Button'
 
 export default function NotFoundPage() {

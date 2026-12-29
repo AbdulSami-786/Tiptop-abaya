@@ -1,6 +1,4 @@
-'use client'
-
-import Link from 'next/link'
+import { Link } from '@/router'
 import { useStore } from '@/providers/storeContext'
 import { Img } from '@/components/ui/Img'
 import { Swatch } from '@/components/ui/Swatch'

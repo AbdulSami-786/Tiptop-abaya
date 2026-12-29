@@ -1,7 +1,7 @@
 import type { Config } from 'tailwindcss'
 
 export default {
-  content: ['./src/**/*.{ts,tsx}'],
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
     extend: {
       colors: {
@@ -15,8 +15,8 @@ export default {
         ok: '#2F6B4F',
       },
       fontFamily: {
-        serif: ['var(--font-serif)', '"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['var(--font-sans)', 'Jost', 'system-ui', 'sans-serif'],
+        serif: ['"Cormorant Garamond"', '"Cormorant Fallback"', 'Georgia', 'serif'],
+        sans: ['Jost', '"Jost Fallback"', 'system-ui', 'sans-serif'],
         urdu: ['"Noto Nastaliq Urdu"', 'serif'],
       },
       letterSpacing: { brand: '0.12em' },

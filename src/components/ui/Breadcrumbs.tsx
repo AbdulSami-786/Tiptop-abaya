@@ -1,6 +1,4 @@
-'use client'
-
-import Link from 'next/link'
+import { Link } from '@/router'
 import type { Crumb } from '@/lib/seo/structuredData'
 
 export function Breadcrumbs({ items }: { items: Crumb[] }) {

@@ -1,6 +1,4 @@
-'use client'
-
-import Link from 'next/link'
+import { Link } from '@/router'
 import { useMemo } from 'react'
 import { useStore } from '@/providers/storeContext'
 import { Accordion } from '@/components/ui/Accordion'

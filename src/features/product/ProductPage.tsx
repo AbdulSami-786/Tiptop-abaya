@@ -1,8 +1,5 @@
-'use client'
-
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactElement } from 'react'
-import Link from 'next/link'
-import { useRouter } from 'next/navigation'
+import { Link, useRouter } from '@/router'
 import { Banknote, Ruler, ShieldCheck, Truck } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { Markdown } from '@/components/Markdown'
@@ -20,6 +17,7 @@ import { SizePills } from '@/components/ui/SizePills'
 import { Swatch } from '@/components/ui/Swatch'
 import { FREE_KARACHI } from '@/lib/advance'
 import { useAddToCart } from '@/features/cart/useAddToCart'
+import NotFoundPage from '@/features/pages/NotFoundPage'
 import { ReviewsSection } from '@/features/reviews/ReviewsSection'
 import { WishlistButton } from '@/features/wishlist/WishlistButton'
 import { fillPlaceholders, getMarkdown } from '@/lib/content'
@@ -39,7 +37,7 @@ import {
   variantFor,
 } from '@/lib/product'
 import { completeTheLook, relatedProducts } from '@/lib/recommend'
-import type { ProductDetails } from '@/lib/types'
+import type { Product } from '@/lib/types'
 import { MAX_QTY } from '@/store/cart'
 import { usePrefs } from '@/store/prefs'
 import { useRecentlyViewed } from '@/store/recentlyViewed'
@@ -52,7 +50,7 @@ const SizeGuideDrawer = lazy(() => import('./SizeGuideDrawer'))
 
 const stripHeading = (md: string) => md.replace(/^# .*\n+/, '')
 
-function ProductView({ product }: { product: ProductDetails }) {
+function ProductView({ product }: { product: Product }) {
   const router = useRouter()
   const { settings, catalog, ratingFor } = useStore()
   const addToCart = useAddToCart()
@@ -453,6 +451,9 @@ function ProductView({ product }: { product: ProductDetails }) {
   )
 }
 
-export default function ProductPage({ product }: { product: ProductDetails }) {
+export default function ProductPage({ handle }: { handle: string }) {
+  const { productByHandle } = useStore()
+  const product = productByHandle.get(handle)
+  if (!product) return <NotFoundPage />
   return <ProductView key={product.handle} product={product} />
 }

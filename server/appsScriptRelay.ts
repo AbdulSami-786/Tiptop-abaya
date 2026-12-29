@@ -1,7 +1,7 @@
 /**
  * Server-side relay between the website and the Google Apps Script web app.
  *
- * The real Apps Script address lives ONLY in the server environment variable APPS_SCRIPT_URL (Vercel / Netlify
+ * The real Apps Script address lives ONLY in the server environment variable APPS_SCRIPT_URL (Vercel
  * settings, or .env for local development). The browser talks to `/api/store` and never sees that address,
  * so it is not part of any JavaScript file the visitor downloads.
  *

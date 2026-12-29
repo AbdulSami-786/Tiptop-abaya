@@ -1,5 +1,3 @@
-'use client'
-
 import { Heart } from 'lucide-react'
 import { cn } from '@/lib/cn'
 import { useWishlist } from '@/store/wishlist'

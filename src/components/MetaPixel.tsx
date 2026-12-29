@@ -1,7 +1,5 @@
-'use client'
-
 import { useEffect } from 'react'
-import { usePathname } from 'next/navigation'
+import { usePathname } from '@/router'
 import { captureAttribution } from '@/lib/attribution'
 import { trackPageView } from '@/lib/pixel'
 

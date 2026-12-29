@@ -1,5 +1,3 @@
-'use client'
-
 import type { ReactNode } from 'react'
 import { Skeleton } from '@/components/ui/Skeleton'
 import { useHydrated } from '@/store/hydrate'

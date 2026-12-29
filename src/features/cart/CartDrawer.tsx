@@ -1,6 +1,4 @@
-'use client'
-
-import Link from 'next/link'
+import { Link } from '@/router'
 import { Banknote, ShoppingBag } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { Drawer } from '@/components/ui/Drawer'

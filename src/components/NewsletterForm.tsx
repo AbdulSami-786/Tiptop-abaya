@@ -1,5 +1,3 @@
-'use client'
-
 import { useId, useState, type FormEvent } from 'react'
 import { ApiError, subscribeNewsletter } from '@/lib/api'
 import { cn } from '@/lib/cn'

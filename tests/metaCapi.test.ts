@@ -4,7 +4,6 @@ import { buildPurchase, sendToMeta } from '../server/metaCapi'
 import { createEnv } from './helpers/appsScriptEnv'
 
 const sha = (v: string) => createHash('sha256').update(v).digest('hex')
-const contentId = (handle: string, sku: string) => (handle === 'classic-abaya-001' ? 'TT-ABY-001' : sku)
 const req = (headers: Record<string, string> = {}) =>
   new Request('https://shop.test/api/store', { method: 'POST', headers })
 
@@ -20,7 +19,7 @@ function place(over: Record<string, unknown> = {}) {
       city: 'Karachi',
       address: 'House 12, Street 4, Main Road',
     },
-    items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 2, hijab: false }],
+    items: [{ variant_sku: 'TT-ABY-001-WHI-58', product_sku: 'TT-ABY-001', qty: 2, hijab: false }],
     payment_method: 'cod',
     request_id: 'a1b2c3d4e5f6a7b8c9d0',
     ...over,
@@ -42,7 +41,7 @@ describe('Conversions API: Purchase', () => {
       }),
       body,
       res,
-      contentId,
+
       1_800_000_000_000,
     )!
     expect(event).toMatchObject({
@@ -74,19 +73,19 @@ describe('Conversions API: Purchase', () => {
 
   it('rebuilds the click id from the saved ad click when there is no cookie', () => {
     const { body, send } = place({ attribution: { fbclid: 'ABC', clicked_at: 1700 } })
-    expect(buildPurchase(req(), body, send(), contentId)).toMatchObject({
+    expect(buildPurchase(req(), body, send())).toMatchObject({
       user_data: { fbc: 'fb.1.1700.ABC' },
     })
   })
 
   it('is not sent for a failed order, a bot, or anything that is not an order', () => {
     const failed = place({ items: [{ variant_sku: 'NOPE', qty: 1 }] })
-    expect(buildPurchase(req(), failed.body, failed.send(), contentId)).toBeNull()
+    expect(buildPurchase(req(), failed.body, failed.send())).toBeNull()
     const bot = place({ website: 'http://spam' })
     const answer = bot.send()
     expect(answer.ok).toBe(true)
-    expect(buildPurchase(req(), bot.body, answer, contentId)).toBeNull()
-    expect(buildPurchase(req(), { action: 'login' }, { ok: true }, contentId)).toBeNull()
+    expect(buildPurchase(req(), bot.body, answer)).toBeNull()
+    expect(buildPurchase(req(), { action: 'login' }, { ok: true })).toBeNull()
   })
 
   it('the same checkout sent twice is one order and one event', () => {
@@ -95,8 +94,8 @@ describe('Conversions API: Purchase', () => {
     const second = send()
     expect(second.order_id).toBe(first.order_id)
     expect(env.sheet('Orders').records()).toHaveLength(1)
-    expect(buildPurchase(req(), body, first, contentId)).not.toBeNull()
-    expect(buildPurchase(req(), body, second, contentId)).toBeNull()
+    expect(buildPurchase(req(), body, first)).not.toBeNull()
+    expect(buildPurchase(req(), body, second)).toBeNull()
   })
 })
 

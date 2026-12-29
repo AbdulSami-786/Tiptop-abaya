@@ -1,5 +1,3 @@
-'use client'
-
 import { Check } from 'lucide-react'
 import { Drawer } from '@/components/ui/Drawer'
 import { cn } from '@/lib/cn'

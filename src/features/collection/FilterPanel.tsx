@@ -1,5 +1,3 @@
-'use client'
-
 import type { ReactElement } from 'react'
 import { Accordion } from '@/components/ui/Accordion'
 import { SizePills } from '@/components/ui/SizePills'

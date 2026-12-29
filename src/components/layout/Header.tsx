@@ -1,8 +1,5 @@
-'use client'
-
 import { useEffect, useId, useRef, useState } from 'react'
-import Link from 'next/link'
-import { usePathname } from 'next/navigation'
+import { Link, usePathname } from '@/router'
 import { ChevronDown, Heart, Menu, Search, ShoppingBag, User } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { Img } from '@/components/ui/Img'

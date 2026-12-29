@@ -1,5 +1,3 @@
-'use client'
-
 import { useCallback, useMemo } from 'react'
 import { useQueryParams } from '@/hooks/useQueryParams'
 import { EMPTY_FILTERS, parseFilters, serializeFilters, type FilterState } from '@/lib/filters'

@@ -1,8 +1,5 @@
-'use client'
-
 import { useEffect, useMemo, useRef, useState, type FormEvent } from 'react'
-import Link from 'next/link'
-import { useRouter } from 'next/navigation'
+import { Link, useRouter } from '@/router'
 import { useForm, useWatch } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { Lock } from 'lucide-react'
@@ -163,7 +160,7 @@ export default function CheckoutPage() {
           landmark: v.landmark,
           notes: v.notes,
         },
-        items: lines.map((l) => ({ sku: l.sku, qty: l.qty, hijab: l.hijab })),
+        items: lines.map((l) => ({ sku: l.sku, qty: l.qty, hijab: l.hijab, productSku: l.product?.sku })),
         paymentMethod: v.paymentMethod,
         paymentRef: v.paymentMethod === 'cod' ? '' : v.paymentRef,
       }

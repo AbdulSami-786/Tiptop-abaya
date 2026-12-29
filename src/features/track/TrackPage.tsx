@@ -1,7 +1,5 @@
-'use client'
-
 import { useState } from 'react'
-import { useSearchParams } from 'next/navigation'
+import { useSearchParams } from '@/router'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { Check } from 'lucide-react'

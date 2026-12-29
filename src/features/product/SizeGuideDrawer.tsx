@@ -1,5 +1,3 @@
-'use client'
-
 import { useMemo, useState } from 'react'
 import { Drawer } from '@/components/ui/Drawer'
 import { Markdown } from '@/components/Markdown'

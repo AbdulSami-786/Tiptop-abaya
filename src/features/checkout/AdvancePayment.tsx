@@ -1,5 +1,3 @@
-'use client'
-
 import { useState, type ChangeEvent } from 'react'
 import { Check, Copy, Upload } from 'lucide-react'
 import { Button } from '@/components/ui/Button'

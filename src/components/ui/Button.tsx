@@ -1,7 +1,5 @@
-'use client'
-
 import { forwardRef, type AnchorHTMLAttributes, type ButtonHTMLAttributes, type ComponentProps } from 'react'
-import Link from 'next/link'
+import { Link } from '@/router'
 import { Loader2 } from 'lucide-react'
 import { cn } from '@/lib/cn'
 import { buttonClasses, type ButtonVariant } from './buttonStyles'

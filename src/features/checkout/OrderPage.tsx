@@ -1,5 +1,3 @@
-'use client'
-
 import { CheckCircle2 } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { ButtonLink } from '@/components/ui/Button'

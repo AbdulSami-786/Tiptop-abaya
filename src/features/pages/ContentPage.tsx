@@ -1,5 +1,3 @@
-'use client'
-
 import { useMemo } from 'react'
 import { MessageCircle } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'

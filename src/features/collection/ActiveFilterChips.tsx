@@ -1,5 +1,3 @@
-'use client'
-
 import { X } from 'lucide-react'
 import { formatPrice } from '@/lib/format'
 import type { FilterState } from '@/lib/filters'

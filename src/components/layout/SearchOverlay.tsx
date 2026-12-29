@@ -1,9 +1,6 @@
-'use client'
-
 import { useDeferredValue, useMemo, useRef, useState, type FormEvent } from 'react'
 import { createPortal } from 'react-dom'
-import Link from 'next/link'
-import { useRouter } from 'next/navigation'
+import { Link, useRouter } from '@/router'
 import { Search, X } from 'lucide-react'
 import { trackSearch } from '@/lib/pixel'
 import { useSearch } from '@/lib/search'

@@ -1,6 +1,4 @@
-'use client'
-
-import Link from 'next/link'
+import { Link } from '@/router'
 import { X } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { Img } from '@/components/ui/Img'

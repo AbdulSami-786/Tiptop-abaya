@@ -1,7 +1,5 @@
-'use client'
-
-import { Suspense, useMemo, useState } from 'react'
-import Link from 'next/link'
+import { useMemo, useState } from 'react'
+import { BrowserOnly, Link } from '@/router'
 import { Grid2x2, Grid3x3, SlidersHorizontal } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { Accordion } from '@/components/ui/Accordion'
@@ -240,7 +238,7 @@ function CollectionView({ collection, filters, setFilters, clearFilters, listKey
   )
 }
 
-/** Reads the filters from the address bar. Only rendered in the browser (see the Suspense fallback below). */
+/** Reads the filters from the address bar. Only rendered in the browser (see the fallback below). */
 function LiveCollection({ collection }: { collection: Collection }) {
   const { filters, setFilters, clearFilters, key } = useListingFilters()
   return (
@@ -260,10 +258,10 @@ export default function CollectionPage({ handle }: { handle: string }) {
   const { collectionByHandle } = useStore()
   const collection = handle === 'all' ? ALL_COLLECTION : collectionByHandle.get(handle)
   if (!collection) return <NotFoundPage />
-  // The server (and search engines) get the full, unfiltered listing as real HTML; once the page is in the browser
+  // The ready-made page (and search engines) get the full, unfiltered listing as real HTML; once the page is in the browser
   // the filters from the address bar (?size=…&sort=…) are applied on top.
   return (
-    <Suspense
+    <BrowserOnly
       fallback={
         <CollectionView
           collection={collection}
@@ -275,6 +273,6 @@ export default function CollectionPage({ handle }: { handle: string }) {
       }
     >
       <LiveCollection key={collection.handle} collection={collection} />
-    </Suspense>
+    </BrowserOnly>
   )
 }

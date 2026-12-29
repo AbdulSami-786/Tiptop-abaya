@@ -1,5 +1,3 @@
-'use client'
-
 import { formatPrice } from '@/lib/format'
 
 interface Props {

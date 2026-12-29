@@ -1,5 +1,3 @@
-'use client'
-
 import type { SVGProps } from 'react'
 
 /** lucide-react no longer ships brand logos, so the few we need are inlined. */
