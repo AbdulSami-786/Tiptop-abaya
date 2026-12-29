@@ -169,6 +169,7 @@ export interface Env {
   order(over?: Record<string, unknown>): Record<string, unknown>
   setStock(sku: string, stock: number, backorder?: boolean): void
   setSetting(key: string, value: Cell): void
+  setProperty(key: string, value: string): void
 }
 
 const TABS = [
@@ -361,6 +362,7 @@ export function createEnv(options: EnvOptions = {}): Env {
       env.sheet('Inventory').set('variant_sku', sku, 'stock', stock)
       env.sheet('Inventory').set('variant_sku', sku, 'allow_backorder', backorder)
     },
+    setProperty: (k: string, v: string) => void props.set(k, v),
     setSetting: (key, value) => env.sheet('Settings').set('key', key, 'value', value),
   }
   if (!options.blank) env.setStock('TT-ABY-001-WHI-58', 10) // known baseline for tests

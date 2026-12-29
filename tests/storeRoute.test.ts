@@ -75,3 +75,27 @@ describe('POST /api/store', () => {
     expect(env.sheet('Orders').records()).toHaveLength(1)
   })
 })
+
+describe('GET /api/store?action=catalog', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals()
+    vi.unstubAllEnvs()
+  })
+  const cacheOf = async (answer: unknown) => {
+    vi.stubEnv('APPS_SCRIPT_URL', TARGET)
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () => Response.json(answer)),
+    )
+    const res = await handleStore(new Request('https://shop.test/api/store?action=catalog'), () => {})
+    return res.headers.get('cache-control')
+  }
+
+  it('is shared for seconds only, so a change in the Sheet shows at once', async () => {
+    expect(await cacheOf({ ok: true, products: [] })).toContain('s-maxage=10,')
+  })
+
+  it('never keeps an error', async () => {
+    expect(await cacheOf({ ok: false, error: 'x' })).toBe('no-store')
+  })
+})

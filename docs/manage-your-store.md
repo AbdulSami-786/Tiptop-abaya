@@ -1,7 +1,7 @@
 # How to manage your store from Google Sheets
 
 You do not need to touch any code to run the shop. Everything you change lives in **one Google Sheet**.
-Open it any time from Google Drive. Changes show on the website within about **5 minutes**.
+Open it any time from Google Drive. Changes show on the website within a **minute**.
 
 > Do not rename the tabs or the column headings (the first row). The website looks for them by name.
 
@@ -166,7 +166,7 @@ A **promo** row with no pictures shows as a clean dark strip with the words you 
 
 | Problem                                                       | Fix                                                                                                                                              |
 | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| I changed something and the website still shows the old thing | Wait 5 minutes, or **TipTop → Refresh catalog cache**, then reload the website.                                                                  |
+| I changed something and the website still shows the old thing | Wait a minute, or **TipTop → Refresh catalog cache**, then reload the website.                                                                  |
 | A product is missing                                          | Is **`active` ticked** in Products, and does it have rows in **Inventory**?                                                                      |
 | A size shows "sold out"                                       | Check **stock** for that exact colour and size in Inventory.                                                                                     |
 | A colour's photos do not change                               | The photo file names need `-colourname-` in them (see "Photos").                                                                                 |

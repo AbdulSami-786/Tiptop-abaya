@@ -6,8 +6,9 @@ type Row = Record<string, unknown>
 
 function dashboard() {
   const env = createEnv()
+  env.setProperty('ADMIN_PASSWORD', 'a-long-test-password')
   const call = (body: Row) => env.postRaw(JSON.stringify(body)) as Res
-  const token = call({ action: 'admin_login', password: '1234' }).token
+  const token = call({ action: 'admin_login', password: 'a-long-test-password' }).token
   return { env, call, admin: (action: string, body: Row = {}) => call({ action, token, ...body }) }
 }
 
@@ -17,6 +18,15 @@ describe('dashboard backend inside Code.gs', () => {
     expect(call({ action: 'admin_login', password: 'wrong' })).toMatchObject({ ok: false, code: 'auth' })
     for (const token of [undefined, '', 'admin.9999999999.x.y'])
       expect(call({ action: 'admin_data', token })).toMatchObject({ ok: false, code: 'auth' })
+  })
+
+  it('lets nobody in while no password is set', () => {
+    const env = createEnv()
+    for (const password of ['1234', '', undefined])
+      expect(env.postRaw(JSON.stringify({ action: 'admin_login', password }))).toMatchObject({
+        ok: false,
+        code: 'auth',
+      })
   })
 
   it('shows orders with their campaign, but no password data', () => {

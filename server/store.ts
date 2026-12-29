@@ -2,8 +2,11 @@ import { forwardToAppsScript } from './appsScriptRelay.js'
 import { appsScriptUrl } from './config.js'
 import { buildPurchase, isCapiConfigured, sendToMeta } from './metaCapi.js'
 
-/** Vercel keeps the catalogue for 5 minutes, so visitors get it at once and Google is asked at most that often. */
-const CATALOG_CACHE = 'public, max-age=0, s-maxage=300, stale-while-revalidate=3600'
+/**
+ * A change in the Sheet must show at once. Vercel keeps the catalogue for only 10 seconds, so that many visitors at the
+ * same moment are one question to Google. After a minute without visitors nothing old is shown at all.
+ */
+const CATALOG_CACHE = 'public, max-age=0, s-maxage=10, stale-while-revalidate=50'
 
 /**
  * The only door between the website and the Google Sheet. The browser talks to /api/store; the real Apps Script
@@ -22,7 +25,7 @@ export async function handleStore(req: Request, later: (work: Promise<void>) => 
   const res = await forwardToAppsScript(req, appsScriptUrl())
   if (req.method === 'GET' && isCatalogRequest(req) && res.ok) {
     const text = await res.text()
-    const complete = /^\s*\{\s*"ok"\s*:\s*true/.test(text) // an error must not be kept for 5 minutes
+    const complete = /^\s*\{\s*"ok"\s*:\s*true/.test(text) // an error must not be kept
     return new Response(text, {
       headers: {
         'Content-Type': 'application/json; charset=utf-8',

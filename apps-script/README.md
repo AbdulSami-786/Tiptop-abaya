@@ -150,7 +150,7 @@ starting with `private_`, `secret_` or `token_` is also hidden from the website.
 | Cancel an order                                                 | **TipTop → Cancel selected order and restock** (puts the items back in stock).                                                                                                                                                                |
 | Force the website to refresh now                                | **TipTop → Refresh catalog cache**. (Edits also refresh it automatically.)                                                                                                                                                                    |
 
-The website caches the catalogue for up to 5 minutes, so a change can take a few minutes to appear on a visitor's screen.
+A change in the Sheet appears on the website within a minute, usually in seconds.
 
 ---
 
@@ -222,7 +222,7 @@ chat id in **Script properties**, add the `script.external_request` scope to `ap
 | Opening the URL asks you to sign in           | **Who has access** must be **Anyone**, not "Anyone with Google account". Edit the deployment.                                                            |
 | `Authorization required` or no e-mails arrive | Run any TipTop menu item once, or in the editor choose a function and press ▶ Run, then accept the permissions again (new scopes need a fresh approval). |
 | I changed `Code.gs` but nothing changed       | You did not publish a **new version** (see the warning above).                                                                                           |
-| Website shows old products                    | Wait 5 minutes, or **TipTop → Refresh catalog cache**.                                                                                                   |
+| Website shows old products                    | Wait a minute, or **TipTop → Refresh catalog cache**.                                                                                                   |
 | A city shows "Feb 3" instead of "2–3"         | Sheets turned it into a date. Type `2–3` (long dash) or `2 to 3`; the script still understands the date.                                                 |
 | Browser console shows a CORS error            | The deployment is not set to **Anyone**, or the URL in `.env` is the editor URL (must end in `/exec`).                                                   |
 | An order says "Orders are not set up yet"     | The tab must be named exactly `Orders`.                                                                                                                  |

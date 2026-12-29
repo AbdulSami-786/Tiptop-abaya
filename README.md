@@ -5,7 +5,7 @@ A fast, mobile-first store for **TipTop Abaya House** (Pakistan, PKR, Cash on De
 - **Front end:** **React 19 + Vite** (every page is written as ready-made HTML at build time, for SEO) + TypeScript + Tailwind CSS. No UI kit, a small set of dependencies.
 - **Database and admin panel:** a **Google Sheet** (Products, Inventory, Orders, Settings …).
 - **API:** a **Google Apps Script** web app bound to that Sheet ([apps-script/Code.gs](apps-script/Code.gs)).
-- **Hosting:** Vercel. Pages are plain files; the browser loads today's prices and stock from the Sheet (kept for 5 minutes). No ISR is used.
+- **Hosting:** Vercel. Pages are plain files; the browser loads today's prices and stock from the Sheet (kept for 10 seconds). No ISR is used.
 
 > **Two guides for the shop owner (no coding needed)**
 >
@@ -74,7 +74,7 @@ Prices are never trusted from the browser: the script re-reads every price and t
 4. **Deploy.** Then add your domain under **Settings → Domains**.
 5. Submit `https://your-domain/sitemap.xml` in Google Search Console.
 
-**How catalogue updates reach the site.** Visitors always get the newest catalogue from the Sheet within about 5 minutes
+**How catalogue updates reach the site.** Visitors get the newest catalogue from the Sheet within a minute, usually in seconds
 (the page first shows the copy saved at build time, then refreshes it). Google results and WhatsApp previews read the
 ready-made HTML, so there a changed price or a new product shows up after the next deploy. Photos you add to `public/products/images/` and
 text changes in `content/*.md` need a new deploy (push to GitHub). To refresh the saved copy automatically, create a

@@ -9,7 +9,7 @@ function summarise(reviews: Review[]): RatingSummary {
   return { average: reviews.reduce((s, r) => s + r.rating, 0) / reviews.length, count: reviews.length }
 }
 
-/** Gives every component the catalogue that the server loaded (and refreshes every 5 minutes on the server side). */
+/** Gives every component the catalogue (src/main.tsx keeps it up to date). */
 export function StoreProvider({ catalog, children }: { catalog: Catalog; children: ReactNode }) {
   const value = useMemo<StoreData>(() => {
     const byProduct = new Map<string, Review[]>()

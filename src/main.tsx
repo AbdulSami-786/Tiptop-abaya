@@ -27,14 +27,26 @@ function Live({ built }: { built: Catalog }) {
   const [catalog, setCatalog] = useState(built)
   useEffect(() => {
     if (!isApiConfigured) return
-    fetchLiveCatalog()
-      .then((live) => {
-        if (live.products.length > 0 && content(live) !== content(built))
+    let shown = content(built)
+    let asked = 0
+    const refresh = () => {
+      if (document.hidden || Date.now() - asked < 10_000) return
+      asked = Date.now()
+      fetchLiveCatalog()
+        .then((live) => {
+          const next = content(live)
+          if (live.products.length === 0 || next === shown) return
+          shown = next
           startTransition(() => setCatalog(live))
-      })
-      .catch(() => {
-        // the Sheet cannot be reached: the built copy stays, and the server checks every order anyway
-      })
+        })
+        .catch(() => {
+          // the Sheet cannot be reached: the last copy stays, and the server checks every order anyway
+        })
+    }
+    refresh()
+    // someone who comes back to an open tab (from WhatsApp, Instagram …) also gets today's prices and stock
+    document.addEventListener('visibilitychange', refresh)
+    return () => document.removeEventListener('visibilitychange', refresh)
   }, [built])
   return <App catalog={catalog} />
 }

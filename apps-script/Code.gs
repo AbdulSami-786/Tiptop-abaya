@@ -2162,7 +2162,7 @@ function menuReplaceProducts() {
       done.inventory +
       ' Inventory rows written (' +
       stock +
-      ' in stock each).\nThe website shows the new products within about 5 minutes.',
+      ' in stock each).\nThe website shows the new products in about a minute.',
   )
 }
 
@@ -2680,14 +2680,13 @@ function menuResetPassword() {
  * The admin API for the dashboard (dashboard/index.html). A separate Admin.gs file is no longer needed.
  *
  * Password: Script property ADMIN_PASSWORD (Project Settings → Script properties).
- * If it is not set, the password is "1234": set your own, because the dashboard shows every customer's details.
+ * Until it is set nobody can log in, because the dashboard shows every customer's details.
  * A new password works at once and ends old logins.
  *
  * Every action needs a valid admin token (from admin_login), except admin_login itself.
  * Wrong passwords are rate-limited (5 per 10 minutes for everyone together).
  */
 var ADMIN = {
-  DEFAULT_PASSWORD: '1234',
   TOKEN_HOURS: 12,
   LOGIN_PER_WINDOW: 5,
   LOGIN_WINDOW_SEC: 600,
@@ -2731,12 +2730,15 @@ function adminLocked_(fn, body) {
 
 function adminPassword_() {
   var p = PropertiesService.getScriptProperties().getProperty('ADMIN_PASSWORD')
-  return p ? String(p) : ADMIN.DEFAULT_PASSWORD
+  return p ? String(p) : ''
 }
 
 function adminLogin_(body) {
   if (rateCount_('admin_login', 'all') >= ADMIN.LOGIN_PER_WINDOW) {
     return fail_('Too many wrong attempts. Please wait 10 minutes.', 'rate_limited')
+  }
+  if (!adminPassword_()) {
+    return fail_('No password is set yet. Add ADMIN_PASSWORD in Apps Script: Project Settings > Script properties.', 'auth')
   }
   var given = toStr_(body.password)
   if (!given || !safeEqual_(given, adminPassword_())) {
