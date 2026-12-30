@@ -1,6 +1,6 @@
 import { Truck } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
-import { FREE_KARACHI } from '@/lib/advance'
+import { FREE_KARACHI } from '@/lib/karachi'
 import { formatPrice } from '@/lib/format'
 import type { Totals } from '@/lib/pricing'
 

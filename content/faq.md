@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 **Do you offer Cash on Delivery?**
-Yes, Cash on Delivery is available all over Pakistan. Outside Karachi we ask for a Rs 500 advance to confirm your order, and you pay the rest on delivery.
+Yes, Cash on Delivery is available all over Pakistan. No advance payment is needed: you pay when your order arrives.
 
 **How long does delivery take?**
 Ready-to-ship items usually arrive in 4–11 working days depending on your city (choose your city on any product page to see your estimate). Made-to-order items take about 10–12 working days.

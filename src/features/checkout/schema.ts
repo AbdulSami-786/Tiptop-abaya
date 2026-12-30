@@ -1,7 +1,5 @@
 import { z } from 'zod'
-import { needsAdvance } from '@/lib/advance'
 import { isValidPkPhone } from '@/lib/phone'
-import type { Screenshot } from '@/lib/screenshot'
 
 export const OTHER_CITY = '__other__'
 
@@ -36,9 +34,6 @@ export const checkoutSchema = z
     notes: z.string().trim().max(300, 'Notes are too long'),
     paymentMethod: z.enum(['cod', 'bank', 'jazzcash', 'easypaisa']),
     paymentRef: z.string().trim().max(60, 'Transaction ID is too long'),
-    /** advance payment (every city except Karachi) */
-    screenshot: z.custom<Screenshot | null>(),
-    advanceConfirmed: z.boolean(),
     /** honeypot */
     website: z.string(),
   })
@@ -52,22 +47,6 @@ export const checkoutSchema = z
         path: ['paymentRef'],
         message: 'Please enter the transaction ID from your payment',
       })
-    }
-    if (needsAdvance(deliveryCity(v.city, v.otherCity))) {
-      if (!v.screenshot?.data) {
-        ctx.addIssue({
-          code: 'custom',
-          path: ['screenshot'],
-          message: 'Please upload your Rs 500 payment screenshot',
-        })
-      }
-      if (!v.advanceConfirmed) {
-        ctx.addIssue({
-          code: 'custom',
-          path: ['advanceConfirmed'],
-          message: 'Please confirm that you have transferred Rs 500',
-        })
-      }
     }
   })
 

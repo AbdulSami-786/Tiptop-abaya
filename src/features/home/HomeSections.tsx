@@ -1,4 +1,4 @@
-import { FREE_KARACHI } from '@/lib/advance'
+import { FREE_KARACHI } from '@/lib/karachi'
 import { formatPrice } from '@/lib/format'
 import { LANDINGS } from '@/lib/seo/landings'
 import { useId, useState } from 'react'

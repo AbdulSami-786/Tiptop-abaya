@@ -1,5 +1,4 @@
 import type { FaqItem } from '@/lib/content'
-import { ADVANCE_AMOUNT } from '@/lib/advance'
 import { formatPrice } from '@/lib/format'
 import type { StoreSettings } from '@/lib/settings'
 import type { Catalog, Product } from '@/lib/types'
@@ -67,7 +66,7 @@ const freeOver = (c: LandingContext, text: string) =>
 const commonFaqs = (c: LandingContext): FaqItem[] => [
   {
     question: 'Do you offer cash on delivery?',
-    answer: `Yes. Cash on Delivery is available at ${c.name}. In Karachi you pay the rider when the parcel reaches you. In other cities you pay a small advance first and the rest on delivery.`,
+    answer: `Yes. Cash on Delivery is available at ${c.name}. You pay the rider when the parcel reaches you, in Karachi and in every other city we deliver to.`,
   },
   {
     question: 'What is the delivery charge?',
@@ -75,7 +74,8 @@ const commonFaqs = (c: LandingContext): FaqItem[] => [
   },
   {
     question: 'Do I need to pay an advance?',
-    answer: `Not in Karachi. For other cities we ask for a ${formatPrice(ADVANCE_AMOUNT)} advance to confirm the order. It is part of your total, and you pay the rest on delivery.`,
+    answer:
+      'No. With Cash on Delivery you pay the full amount when your order arrives, in Karachi and in every other city.',
   },
 ]
 

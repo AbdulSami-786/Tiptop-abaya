@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { isKarachi, needsAdvance } from '../src/lib/advance'
+import { isKarachi } from '../src/lib/karachi'
 import { readSettings } from '../src/lib/settings'
 import { CONTENT_PAGES, getMarkdown } from '../src/lib/content'
-import { createEnv, SCREENSHOT } from './helpers/appsScriptEnv'
+import { createEnv } from './helpers/appsScriptEnv'
 
 const PENDING = 'Advance Payment Pending Verification'
 const customer = (city: string, phone = '0300 1234567') => ({
@@ -17,6 +17,7 @@ const customer = (city: string, phone = '0300 1234567') => ({
 const none = { advance_confirmed: undefined, advance_screenshot: undefined }
 const REQ = 'a1b2c3d4e5f6a7b8c9d0'
 
+// No order needs an advance now. A customer with the old checkout page still open may send one that is already paid.
 describe('advance payment (server)', () => {
   it('Karachi: free delivery, no advance, no screenshot needed', () => {
     const env = createEnv()
@@ -40,7 +41,7 @@ describe('advance payment (server)', () => {
   })
 
   it.each(['Hyderabad', 'Lahore', 'Chitral'])(
-    '%s: Rs 500 advance, screenshot saved with the order',
+    '%s: an advance sent by the old checkout page is saved with the order',
     (city) => {
       const env = createEnv()
       env.sheet('Products').set('handle', 'classic-abaya-001', 'price', 3000)
@@ -78,12 +79,17 @@ describe('advance payment (server)', () => {
     ['an empty screenshot', { advance_screenshot: { data: '' } }],
     ['a file that is not a picture', { advance_screenshot: { data: 'PGh0bWw+'.repeat(10) } }],
     ['no confirmation', { advance_confirmed: false }],
-  ])('blocks an order outside Karachi with %s and changes nothing', (_n, over) => {
+  ])('takes an order outside Karachi with %s as plain Cash on Delivery', (_n, over) => {
     const env = createEnv()
-    const stock = env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-58')!.stock
-    expect(env.order(over)).toMatchObject({ ok: false, code: 'advance_required' })
-    expect(env.sheet('Orders').records()).toHaveLength(0)
-    expect(env.sheet('Inventory').find('variant_sku', 'TT-ABY-001-WHI-58')!.stock).toBe(stock)
+    const res = env.order(over)
+    expect(res).toMatchObject({ ok: true, delivery_fee: 299, advance_amount: 0, balance_due: res.total })
+    expect(env.sheet('Orders').records()[0]).toMatchObject({
+      advance_amount: 0,
+      advance_method: '',
+      payment_status: 'No Advance Required',
+      payment_screenshot: '',
+    })
+    expect(env.mails[0].htmlBody).not.toContain('Meezan')
     expect(env.driveFiles).toHaveLength(0)
   })
 
@@ -137,7 +143,7 @@ describe('advance payment (server)', () => {
   })
 })
 
-describe('advance payment (website)', () => {
+describe('Karachi and store texts (website)', () => {
   it('knows Karachi however it is typed, on the website and the server', () => {
     const env = createEnv()
     const server = env.api as unknown as { isKarachi_(c: string): boolean }
@@ -149,9 +155,6 @@ describe('advance payment (website)', () => {
       expect(isKarachi(c), c).toBe(false)
       expect(server.isKarachi_(c), c).toBe(false)
     }
-    expect(needsAdvance('')).toBe(false)
-    expect(needsAdvance('Hyderabad')).toBe(true)
-    expect(SCREENSHOT.length % 4).toBe(0)
   })
 
   it('never shows a 7-day exchange or return, even when the Settings tab still has it', () => {

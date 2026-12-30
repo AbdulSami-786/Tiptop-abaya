@@ -33,9 +33,8 @@ You will see a **TipTop** menu at the top of the Sheet. It has the buttons for o
 
 A new row appears in **Orders** with status **New** (yellow), and an email goes to the address in `Settings → order_notify_email`.
 
-**Orders outside Karachi** come with a Rs 500 Meezan Bank advance and show `Advance Payment Pending Verification` in the `payment_status` column.
-Open the link in `payment_screenshot`, check that the money is really in your Meezan Bank account, then click the row and choose
-**TipTop → Advance received: mark selected order Verified**. Collect only `balance_due` on delivery. Karachi orders need no advance.
+No order needs an advance payment. Only older orders can show `Advance Payment Pending Verification` in the `payment_status` column:
+for those, check the `payment_screenshot` link and your Meezan Bank account, then collect only `balance_due` on delivery.
 
 1. Click the order's row.
 2. Phone the customer to confirm if needed (or **TipTop → Open WhatsApp chat with customer** if you prefer WhatsApp; that is only for you, the website itself has no WhatsApp).
@@ -166,7 +165,7 @@ A **promo** row with no pictures shows as a clean dark strip with the words you 
 
 | Problem                                                       | Fix                                                                                                                                              |
 | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| I changed something and the website still shows the old thing | Wait a minute, or **TipTop → Refresh catalog cache**, then reload the website.                                                                  |
+| I changed something and the website still shows the old thing | Wait a minute, or **TipTop → Refresh catalog cache**, then reload the website.                                                                   |
 | A product is missing                                          | Is **`active` ticked** in Products, and does it have rows in **Inventory**?                                                                      |
 | A size shows "sold out"                                       | Check **stock** for that exact colour and size in Inventory.                                                                                     |
 | A colour's photos do not change                               | The photo file names need `-colourname-` in them (see "Photos").                                                                                 |

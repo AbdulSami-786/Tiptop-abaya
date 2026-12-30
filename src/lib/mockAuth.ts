@@ -4,7 +4,6 @@
  * It is loaded with a dynamic import and is never used in a production build.
  * Data lives in localStorage; the "password hash" is NOT secure, it only exists to make the forms testable.
  */
-import { ADVANCE_PENDING, needsAdvance } from './advance'
 import { ApiError } from './api'
 import type { AccountOrder, AccountUser, ChatMessage, OrderRequest } from './api'
 import { calculateTotals } from './pricing'
@@ -183,12 +182,6 @@ async function simulateOrder(req: OrderRequest): Promise<OrderResult> {
   await sleep(700)
   // set by e2e/pixel.spec.ts
   if ((window as { __failOrder?: boolean }).__failOrder) throw new ApiError('Simulated failure')
-  if (needsAdvance(req.customer.city) && !(req.advance?.confirmed && req.advance.screenshot.data))
-    throw new ApiError(
-      'Orders outside Karachi need a Rs 500 advance payment. Please upload your payment screenshot (JPG or PNG).',
-      [],
-      'advance_required',
-    )
   const cat = snapshotCatalog.catalog
   const s = readSettings(cat.settings)
   const lines: OrderResultItem[] = []
@@ -236,9 +229,6 @@ async function simulateOrder(req: OrderRequest): Promise<OrderResult> {
     subtotal: totals.subtotal,
     deliveryFee: totals.deliveryFee,
     codFee: totals.codFee,
-    advanceAmount: totals.advanceAmount,
-    balanceDue: totals.balanceDue,
-    paymentStatus: totals.advanceAmount ? ADVANCE_PENDING : 'No Advance Required',
     eta: '4-6 working days',
     paymentMethod: req.paymentMethod,
     items: lines,

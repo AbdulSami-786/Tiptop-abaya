@@ -4,7 +4,7 @@ import { createEnv } from './helpers/appsScriptEnv'
 
 const TARGET = 'https://script.google.com/macros/s/EXAMPLE_ID/exec'
 
-/** The website's own API client → the relay → the real Code.gs with a fake Sheet and Drive. */
+/** The website's own API client → the relay → the real Code.gs with a fake Sheet. */
 async function connect() {
   const env = createEnv()
   vi.stubEnv('NEXT_PUBLIC_API_URL', '/api/store')
@@ -40,37 +40,18 @@ const request = (city: string) => ({
   honeypot: '',
   requestId: 'a1b2c3d4e5f6a7b8c9d0',
 })
-const advance = {
-  confirmed: true,
-  // as large as a real phone screenshot
-  screenshot: { name: 'p.png', type: 'image/jpeg' as const, data: `/9j/${'A'.repeat(600_000)}` },
-}
-
-describe('order flow: website → relay → Code.gs → Sheet and Drive', () => {
-  it.each(['Hyderabad', 'Lahore'])('%s: the uploaded screenshot is linked to its own order', async (city) => {
+describe('order flow: website → relay → Code.gs → Sheet', () => {
+  it.each([
+    ['Karachi', 0],
+    ['Hyderabad', 299],
+    ['Lahore', 299],
+  ])('%s: Cash on Delivery with no advance, delivery Rs %i', async (city, fee) => {
     const { env, placeOrder } = await connect()
-    const order = await placeOrder({ ...request(city), advance })
-    expect(order).toMatchObject({
-      advanceAmount: 500,
-      balanceDue: order.total - 500,
-      paymentStatus: 'Advance Payment Pending Verification',
-    })
-    expect(env.driveFiles).toMatchObject([{ name: `${order.orderId}.jpg`, bytes: 450_003 }])
-    const row = env.sheet('Orders').find('order_id', order.orderId)!
-    expect(row).toMatchObject({ city, advance_amount: 500, balance_due: order.total - 500 })
-    expect(String(row.payment_screenshot)).toContain(order.orderId)
-  })
-
-  it('Karachi: order goes through with free delivery and no advance', async () => {
-    const { env, placeOrder } = await connect()
-    const order = await placeOrder(request('Karachi'))
-    expect(order).toMatchObject({ deliveryFee: 0, advanceAmount: 0, balanceDue: order.total })
-    expect(env.sheet('Orders').records()).toHaveLength(1)
-  })
-
-  it('outside Karachi without the advance: refused by the server', async () => {
-    const { env, placeOrder } = await connect()
-    await expect(placeOrder(request('Hyderabad'))).rejects.toMatchObject({ code: 'advance_required' })
-    expect(env.sheet('Orders').records()).toHaveLength(0)
+    const order = await placeOrder(request(city))
+    expect(order).toMatchObject({ deliveryFee: fee, total: order.subtotal + fee })
+    expect(env.sheet('Orders').records()).toMatchObject([
+      { city, advance_amount: 0, balance_due: order.total, payment_status: 'No Advance Required' },
+    ])
+    expect(env.driveFiles).toHaveLength(0)
   })
 })

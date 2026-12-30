@@ -1,5 +1,5 @@
 import type { PricingConfig } from './pricing'
-import { FREE_KARACHI } from './advance'
+import { FREE_KARACHI } from './karachi'
 import { toBool, toNum } from './coerce'
 import type { PaymentMethod, Settings } from './types'
 

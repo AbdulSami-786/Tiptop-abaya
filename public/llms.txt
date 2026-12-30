@@ -4,7 +4,7 @@
 
 ## Key facts
 - Currency: PKR
-- Payment: Cash on Delivery all over Pakistan; orders outside Karachi need a Rs 500 advance by bank transfer (Meezan Bank)
+- Payment: Cash on Delivery all over Pakistan, no advance payment
 - Delivery charges: free in Karachi; other cities Rs 299 per order
 - Ready-to-ship: dispatched in 2-3 working days, then 2-8 working days to arrive
 - Made-to-order: about 10-12 working days including delivery

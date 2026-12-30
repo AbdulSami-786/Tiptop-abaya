@@ -1,4 +1,4 @@
-import { ADVANCE_AMOUNT, isKarachi, needsAdvance } from './advance'
+import { isKarachi } from './karachi'
 import type { PaymentMethod } from './types'
 
 export interface PricingConfig {
@@ -28,10 +28,6 @@ export interface Totals {
   freeDeliveryRemaining: number
   /** free because the order goes to Karachi */
   freeInKarachi: boolean
-  /** paid before the order is placed; part of the total, not an extra charge */
-  advanceAmount: number
-  /** total minus the advance */
-  balanceDue: number
 }
 
 /**
@@ -56,7 +52,6 @@ export function calculateTotals(
   const codFee = hasItems && method === 'cod' ? cfg.codFee : 0
   const discount = 0
   const total = subtotal + deliveryFee + codFee - discount
-  const advanceAmount = hasItems && needsAdvance(city) ? ADVANCE_AMOUNT : 0
   return {
     itemsSubtotal,
     addonsTotal,
@@ -69,7 +64,5 @@ export function calculateTotals(
     freeDeliveryRemaining:
       hasItems && freeEnabled && !qualifiesForFreeDelivery ? cfg.freeDeliveryThreshold - subtotal : 0,
     freeInKarachi,
-    advanceAmount,
-    balanceDue: Math.max(0, total - advanceAmount),
   }
 }

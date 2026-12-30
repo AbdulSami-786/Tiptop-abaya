@@ -50,33 +50,19 @@ describe('calculateTotals', () => {
     expect(t.freeDeliveryRemaining).toBe(0)
   })
 
-  it('Karachi: free delivery below the threshold and no advance', () => {
+  it('Karachi: free delivery below the threshold', () => {
     expect(calculateTotals([{ unitPrice: 3990, qty: 1 }], cfg, 'cod', 'Karachi')).toMatchObject({
       deliveryFee: 0,
       total: 3990,
-      advanceAmount: 0,
-      balanceDue: 3990,
       freeInKarachi: true,
     })
   })
 
-  it('outside Karachi: Rs 500 advance that is part of the total, with the usual delivery charge', () => {
+  it('outside Karachi: the usual delivery charge', () => {
     expect(calculateTotals([{ unitPrice: 3990, qty: 1 }], cfg, 'cod', 'Hyderabad')).toMatchObject({
       deliveryFee: 200,
       total: 4190,
-      advanceAmount: 500,
-      balanceDue: 3690,
     })
-    expect(calculateTotals([{ unitPrice: 6000, qty: 1 }], cfg, 'cod', 'Lahore')).toMatchObject({
-      deliveryFee: 0,
-      total: 6000,
-      advanceAmount: 500,
-      balanceDue: 5500,
-    })
-  })
-
-  it('asks for no advance before a city is chosen', () => {
-    expect(calculateTotals([{ unitPrice: 3990, qty: 1 }], cfg).advanceAmount).toBe(0)
   })
 
   it('charges nothing for an empty cart', () => {

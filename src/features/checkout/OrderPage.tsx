@@ -2,7 +2,6 @@ import { CheckCircle2 } from 'lucide-react'
 import { useStore } from '@/providers/storeContext'
 import { ButtonLink } from '@/components/ui/Button'
 import { OrderTotals } from '@/features/cart/OrderTotals'
-import { ADVANCE_ACCOUNT, ADVANCE_PENDING } from '@/lib/advance'
 import { formatPrice } from '@/lib/format'
 import { formatPkPhone } from '@/lib/phone'
 import { useLastOrder } from '@/store/lastOrder'
@@ -47,24 +46,12 @@ export default function OrderPage({ orderId }: { orderId: string }) {
         </p>
       </div>
 
-      {order.advanceAmount > 0 && (
-        <div className="mt-8 border border-gold bg-surface p-5 text-sm">
-          <p className="font-medium">{order.paymentStatus || ADVANCE_PENDING}</p>
-          <p className="mt-1 text-muted">
-            We received your payment screenshot. We will confirm your order once we have checked your{' '}
-            {formatPrice(order.advanceAmount)} {ADVANCE_ACCOUNT.method} payment.
-            {!needsPayment &&
-              ` The remaining ${formatPrice(order.balanceDue)} is paid in cash when your order arrives.`}
-          </p>
-        </div>
-      )}
-
       {needsPayment && payment && (
         <div className="mt-8 border border-gold bg-surface p-5 text-sm">
           <p className="font-medium">Payment pending verification</p>
           <p className="mt-1 text-muted">
             We will confirm your order once we have checked your {payment.label} payment of{' '}
-            {formatPrice(order.balanceDue ?? order.total)}. If you have not paid yet, please send it to:
+            {formatPrice(order.total)}. If you have not paid yet, please send it to:
           </p>
           <dl className="mt-3 space-y-1">
             {payment.details.map((d) => (
@@ -106,10 +93,7 @@ export default function OrderPage({ orderId }: { orderId: string }) {
               </li>
             ))}
           </ul>
-          <OrderTotals
-            totals={order}
-            balanceLabel={needsPayment ? 'Remaining to pay' : 'Remaining on delivery'}
-          />
+          <OrderTotals totals={order} />
         </div>
       </div>
 

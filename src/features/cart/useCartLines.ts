@@ -29,7 +29,7 @@ export interface CartSummary {
 
 /**
  * Cart lines joined with the live catalogue: prices, photos, stock and per-line problems.
- * Delivery and the advance depend on the city: the one given, or else the visitor's saved city.
+ * The delivery charge depends on the city: the one given, or else the visitor's saved city.
  */
 export function useCartLines(method: PaymentMethod = 'cod', forCity?: string): CartSummary {
   const savedCity = usePrefs((s) => s.city)

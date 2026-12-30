@@ -7,7 +7,6 @@
 import { API_URL, IS_DEV } from './env'
 import type { Attribution } from './attribution'
 import { toBool, toNum, toStr } from './coerce'
-import type { Screenshot } from './screenshot'
 import type {
   Catalog,
   OrderLineError,
@@ -31,7 +30,7 @@ export class ApiError extends Error {
 
 type Json = Record<string, unknown>
 const TIMEOUT_MS = 25_000
-/** an order can carry a payment screenshot, which takes longer on a slow phone connection */
+/** saving an order takes longer than reading, above all on a slow phone connection */
 const ORDER_TIMEOUT_MS = 60_000
 
 export const isApiConfigured = API_URL !== ''
@@ -123,8 +122,6 @@ export interface OrderRequest {
   items: { sku: string; qty: number; hijab: boolean; productSku?: string }[]
   paymentMethod: PaymentMethod
   paymentRef: string
-  /** The advance payment, required for every city except Karachi. */
-  advance?: { confirmed: boolean; screenshot: Screenshot }
   /** Same value when the same checkout is sent again, so a retry never creates a second order. */
   requestId: string
   /** Which ad the visitor came from, saved in the Orders tab. */
@@ -153,9 +150,6 @@ function mapOrder(d: Json): OrderResult {
     subtotal: toNum(d.subtotal) ?? 0,
     deliveryFee: toNum(d.delivery_fee) ?? 0,
     codFee: toNum(d.cod_fee) ?? 0,
-    advanceAmount: toNum(d.advance_amount) ?? 0,
-    balanceDue: toNum(d.balance_due) ?? toNum(d.total) ?? 0,
-    paymentStatus: toStr(d.payment_status),
     eta: toStr(d.eta),
     paymentMethod: (toStr(d.payment_method) || 'cod') as PaymentMethod,
     items,
@@ -189,12 +183,6 @@ export async function placeOrder(req: OrderRequest): Promise<OrderResult> {
         payment_ref: req.paymentRef,
         request_id: req.requestId,
         ...(req.attribution ? { attribution: req.attribution } : {}),
-        ...(req.advance
-          ? {
-              advance_confirmed: req.advance.confirmed,
-              advance_screenshot: { data: req.advance.screenshot.data },
-            }
-          : {}),
       },
     },
     ORDER_TIMEOUT_MS,

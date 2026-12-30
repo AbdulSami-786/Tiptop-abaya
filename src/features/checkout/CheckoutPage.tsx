@@ -20,8 +20,7 @@ import { useAuth } from '@/store/auth'
 import { useCart } from '@/store/cart'
 import { useLastOrder } from '@/store/lastOrder'
 import { usePrefs } from '@/store/prefs'
-import { FREE_KARACHI, isKarachi, needsAdvance } from '@/lib/advance'
-import { AdvancePayment } from './AdvancePayment'
+import { FREE_KARACHI, isKarachi } from '@/lib/karachi'
 import { checkoutSchema, deliveryCity, OTHER_CITY, type CheckoutValues } from './schema'
 
 const canOrderOnline = isApiConfigured || IS_DEV
@@ -70,8 +69,6 @@ export default function CheckoutPage() {
       notes: '',
       paymentMethod: 'cod',
       paymentRef: '',
-      screenshot: null,
-      advanceConfirmed: false,
       website: '',
     },
   })
@@ -79,10 +76,7 @@ export default function CheckoutPage() {
   const method = useWatch({ control, name: 'paymentMethod' })
   const city = useWatch({ control, name: 'city' })
   const otherCity = useWatch({ control, name: 'otherCity' })
-  const screenshot = useWatch({ control, name: 'screenshot' })
-  const advanceConfirmed = useWatch({ control, name: 'advanceConfirmed' })
   const toCity = deliveryCity(city, otherCity)
-  const advanceNeeded = needsAdvance(toCity)
   const { lines, totals, hasProblems } = useCartLines(method, toCity)
 
   const [submitting, setSubmitting] = useState(false)
@@ -166,10 +160,6 @@ export default function CheckoutPage() {
       }
       const result = await placeOrder({
         ...order,
-        advance:
-          needsAdvance(city) && v.screenshot
-            ? { confirmed: v.advanceConfirmed, screenshot: v.screenshot }
-            : undefined,
         requestId: requestIdFor(JSON.stringify(order)), // same order sent again = same id
         attribution: readAttribution(),
         honeypot: v.website,
@@ -191,9 +181,7 @@ export default function CheckoutPage() {
 
   const focusFirstError = (errs: typeof errors) => {
     const first = Object.keys(errs)[0] as keyof CheckoutValues | undefined
-    if (first === 'screenshot') document.getElementById('co-screenshot')?.focus()
-    else if (first === 'advanceConfirmed') document.getElementById('co-advance-confirmed')?.focus()
-    else if (first) setFocus(first)
+    if (first) setFocus(first)
   }
 
   if (lines.length === 0) {
@@ -307,17 +295,7 @@ export default function CheckoutPage() {
               </select>
               {err('city')}
               <div aria-live="polite">
-                {isKarachi(toCity) && (
-                  <p className="mt-2 text-sm font-medium text-ok">
-                    {FREE_KARACHI}. No advance payment needed.
-                  </p>
-                )}
-                {advanceNeeded && (
-                  <p className="mt-2 text-sm">
-                    Orders outside Karachi need a Rs 500 advance by bank transfer (Meezan Bank). See the
-                    payment section below.
-                  </p>
-                )}
+                {isKarachi(toCity) && <p className="mt-2 text-sm font-medium text-ok">{FREE_KARACHI}</p>}
               </div>
             </div>
             {city === OTHER_CITY && (
@@ -408,8 +386,7 @@ export default function CheckoutPage() {
                   {checked && p.method !== 'cod' && (
                     <div className="space-y-4 border-t border-line bg-surface p-4">
                       <p className="text-sm">
-                        Send {formatPrice(totals.balanceDue)} to the account below, then enter the transaction
-                        ID.
+                        Send {formatPrice(totals.total)} to the account below, then enter the transaction ID.
                       </p>
                       <dl className="space-y-1 text-sm">
                         {p.details.map((d) => (
@@ -441,23 +418,7 @@ export default function CheckoutPage() {
               )
             })}
             {option?.method === 'cod' && (
-              <p className="text-[13px] text-muted">
-                {advanceNeeded
-                  ? `Pay the remaining ${formatPrice(totals.balanceDue)} in cash when your order arrives.`
-                  : 'Pay in cash when your order arrives.'}
-              </p>
-            )}
-            {advanceNeeded && (
-              <AdvancePayment
-                balance={totals.balanceDue}
-                balanceOnDelivery={method === 'cod'}
-                screenshot={screenshot}
-                onScreenshot={(s) => setValue('screenshot', s, { shouldValidate: !!s })}
-                confirmed={advanceConfirmed}
-                onConfirmed={(v) => setValue('advanceConfirmed', v, { shouldValidate: v })}
-                screenshotError={errors.screenshot?.message}
-                confirmedError={errors.advanceConfirmed?.message}
-              />
+              <p className="text-[13px] text-muted">Pay in cash when your order arrives.</p>
             )}
           </fieldset>
 
@@ -507,10 +468,7 @@ export default function CheckoutPage() {
               ))}
             </ul>
 
-            <OrderTotals
-              totals={totals}
-              balanceLabel={method === 'cod' ? 'Remaining on delivery' : 'Remaining to pay'}
-            />
+            <OrderTotals totals={totals} />
 
             {(serverError || lineErrors.length > 0) && (
               <div role="alert" className="space-y-2 border border-sale/40 bg-white p-3 text-sm text-sale">

@@ -34,7 +34,8 @@ var TAB = {
 var ORDER_STATUSES = ['New', 'Confirmed', 'Dispatched', 'Delivered', 'Cancelled', 'Returned']
 var PAYMENT_METHODS = ['cod', 'bank', 'jazzcash', 'easypaisa']
 
-// Orders outside Karachi need this advance (PKR). Karachi: free delivery and no advance. Keep in step with src/lib/advance.ts.
+// No order needs an advance any more. These are only for older orders, and for a customer who still has the old
+// checkout page open and has already paid: that payment is saved with the order.
 var ADVANCE_AMOUNT = 500
 var ADVANCE_METHOD = 'Meezan Bank'
 var PAYMENT_STATUS = {
@@ -656,7 +657,7 @@ function rememberOrder_(requestId, response) {
   }
 }
 
-/** "Karachi", " karachi ", "Karachi, Sindh" → true. Every other city needs the advance. */
+/** "Karachi", " karachi ", "Karachi, Sindh" → true. Karachi gets free delivery. Keep in step with src/lib/karachi.ts. */
 function isKarachi_(city) {
   return /^karachi(city|sindh|pakistan)*$/.test(
     toStr_(city)
@@ -744,25 +745,9 @@ function validateOrderInput_(body) {
   if (paymentRef.length > 60)
     return fail_('The transaction ID is too long.', 'validation', { field: 'payment_ref' })
 
-  // outside Karachi: no order without the advance payment screenshot
-  var screenshot = null
-  if (!isKarachi_(city)) {
-    screenshot = parseScreenshot_(body.advance_screenshot)
-    if (!screenshot)
-      return fail_(
-        'Orders outside Karachi need a Rs ' +
-          ADVANCE_AMOUNT +
-          ' advance payment. Please upload your payment screenshot (JPG or PNG).',
-        'advance_required',
-        { field: 'advance_screenshot' },
-      )
-    if (body.advance_confirmed !== true)
-      return fail_(
-        'Please confirm that you have transferred the Rs ' + ADVANCE_AMOUNT + ' advance.',
-        'advance_required',
-        { field: 'advance_confirmed' },
-      )
-  }
+  // never required: only the old checkout page still sends one (see ADVANCE_AMOUNT)
+  var screenshot =
+    !isKarachi_(city) && body.advance_confirmed === true ? parseScreenshot_(body.advance_screenshot) : null
   var requestId = toStr_(body.request_id)
   if (!/^[A-Za-z0-9-]{16,64}$/.test(requestId)) requestId = ''
 
@@ -916,9 +901,9 @@ function placeOrderLocked_(input) {
   var discount = 0
   var total = subtotal + deliveryFee + codFee - discount
   // the advance is part of the total, not an extra charge
-  var advance = karachi ? 0 : ADVANCE_AMOUNT
+  var advance = input.screenshot ? ADVANCE_AMOUNT : 0
   var balance = Math.max(0, total - advance)
-  var paymentStatus = karachi ? PAYMENT_STATUS.NONE : PAYMENT_STATUS.PENDING
+  var paymentStatus = advance ? PAYMENT_STATUS.PENDING : PAYMENT_STATUS.NONE
 
   // 5) estimated delivery
   var eta
@@ -941,7 +926,7 @@ function placeOrderLocked_(input) {
   })
   var orderId = makeOrderId_(existingIds)
   var screenshotUrl = ''
-  if (!karachi) {
+  if (input.screenshot) {
     try {
       screenshotUrl = saveScreenshot_(orderId, input.screenshot)
     } catch (err) {

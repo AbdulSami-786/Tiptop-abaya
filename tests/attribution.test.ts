@@ -87,8 +87,6 @@ describe('checkout', () => {
       notes: '',
       paymentMethod: 'cod',
       paymentRef: '',
-      screenshot: null,
-      advanceConfirmed: false,
       website: '',
     }).error?.issues
     expect(issues?.map((i) => i.path[0])).toEqual(['name', 'landmark'])

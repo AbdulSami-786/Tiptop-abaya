@@ -145,7 +145,7 @@ starting with `private_`, `secret_` or `token_` is also hidden from the website.
 | Show bank / JazzCash / Easypaisa at checkout                    | Fill in its details in **Settings**. Leave them empty to hide the option.                                                                                                                                                                     |
 | Approve a review                                                | In **Reviews** tick `approved` (and `verified` if you matched it to an order).                                                                                                                                                                |
 | Process an order                                                | **Orders** tab → click the order row → **TipTop → Mark selected order Confirmed**, then **Dispatched…** (it asks for the courier tracking number).                                                                                            |
-| Check an advance payment (orders outside Karachi)               | **Orders** tab → open the `payment_screenshot` link and check your Meezan Bank account → click the row → **TipTop → Advance received: mark selected order Verified**. **Orders awaiting payment verification** lists all that are waiting.      |
+| Check an advance payment (older orders only)                    | **Orders** tab → open the `payment_screenshot` link and check your Meezan Bank account → click the row → **TipTop → Advance received: mark selected order Verified**. **Orders awaiting payment verification** lists all that are waiting.    |
 | Contact the customer on WhatsApp (your own phone)               | Click the order row → **TipTop → Open WhatsApp chat with customer** (message is pre-filled).                                                                                                                                                  |
 | Cancel an order                                                 | **TipTop → Cancel selected order and restock** (puts the items back in stock).                                                                                                                                                                |
 | Force the website to refresh now                                | **TipTop → Refresh catalog cache**. (Edits also refresh it automatically.)                                                                                                                                                                    |
@@ -176,21 +176,13 @@ When a customer arrives through a link with campaign values, the script saves th
 **Orders** by itself: `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`, `utm_term`, `fbclid` and `landing_page`.
 They are empty for customers who did not come from such a link in the last 30 days.
 
-## Advance payment for orders outside Karachi
+## Advance payment (older orders only)
 
-Karachi orders have free delivery and no advance. Every other city needs a Rs 500 advance by bank transfer (Meezan Bank), with a screenshot.
-The script refuses an order outside Karachi without one. It adds these columns to **Orders** by itself: `advance_amount`,
-`advance_method`, `balance_due`, `payment_status` and `payment_screenshot`. Screenshots are saved in a private Google Drive folder,
-**TipTop Payment Screenshots**, named after the order number.
+Orders no longer need an advance: Karachi has free delivery, other cities pay `delivery_fee`, and everyone can pay on delivery.
+The columns `advance_amount`, `advance_method`, `balance_due`, `payment_status` and `payment_screenshot` stay in **Orders** for
+older orders, together with the private Drive folder **TipTop Payment Screenshots**. New orders show `No Advance Required`.
 
-**Updating an existing store** (the script now also needs Google Drive access):
-
-1. Paste the new `Code.gs` **and** the new `appsscript.json`, then save.
-2. In the editor choose the function `authorizeDrive`, press ▶ Run and allow the new permission. Without this, orders outside Karachi fail.
-3. Reload the Sheet and run **TipTop → Formatting & validation only** for the payment status dropdown and colours.
-4. Publish it (next line), then deploy the website straight after.
-
-The amount is in `ADVANCE_AMOUNT` (`Code.gs`) and `src/lib/advance.ts`, and the account details are in `src/lib/advance.ts`.
+**Publish the new `Code.gs` before you deploy the website.** The older script refuses orders outside Karachi without an advance.
 
 **After pasting a new Code.gs you must publish it:** Deploy → **Manage deployments** → pencil icon → Version: **New version** → Deploy.
 The web-app URL stays the same.
@@ -222,7 +214,7 @@ chat id in **Script properties**, add the `script.external_request` scope to `ap
 | Opening the URL asks you to sign in           | **Who has access** must be **Anyone**, not "Anyone with Google account". Edit the deployment.                                                            |
 | `Authorization required` or no e-mails arrive | Run any TipTop menu item once, or in the editor choose a function and press ▶ Run, then accept the permissions again (new scopes need a fresh approval). |
 | I changed `Code.gs` but nothing changed       | You did not publish a **new version** (see the warning above).                                                                                           |
-| Website shows old products                    | Wait a minute, or **TipTop → Refresh catalog cache**.                                                                                                   |
+| Website shows old products                    | Wait a minute, or **TipTop → Refresh catalog cache**.                                                                                                    |
 | A city shows "Feb 3" instead of "2–3"         | Sheets turned it into a date. Type `2–3` (long dash) or `2 to 3`; the script still understands the date.                                                 |
 | Browser console shows a CORS error            | The deployment is not set to **Anyone**, or the URL in `.env` is the editor URL (must end in `/exec`).                                                   |
 | An order says "Orders are not set up yet"     | The tab must be named exactly `Orders`.                                                                                                                  |
