@@ -62,7 +62,7 @@ describe('catalogue', () => {
       reviews: { id: string }[]
       settings: Record<string, string>
     }
-    expect(catalog.products).toHaveLength(350)
+    expect(catalog.products).toHaveLength(351)
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-003')).toBeUndefined()
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(1)
     expect(catalog.reviews.map((r) => r.id)).toEqual(['R1'])
@@ -493,7 +493,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
         'Users',
       ].sort(),
     ) // Sheet1 is removed
-    expect(env.sheet('Products').records()).toHaveLength(351)
+    expect(env.sheet('Products').records()).toHaveLength(352)
     expect(env.sheet('Cities').records().length).toBeGreaterThan(20)
     expect(env.sheet('Orders').values[0]).toContain('order_id')
     expect(env.alerts.join('\n')).toContain('Created:')
@@ -508,7 +508,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     expect(mine).toHaveLength(expected.length)
     expect(mine.map((r) => r.variant_sku).sort()).toEqual(expected.map((r) => r.variant_sku).sort())
     const catalog = env.get({ action: 'catalog' }) as { products: unknown[] }
-    expect(catalog.products).toHaveLength(351)
+    expect(catalog.products).toHaveLength(352)
     const res = env.order({ items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 1, hijab: false }] }) as {
       ok: boolean
     }

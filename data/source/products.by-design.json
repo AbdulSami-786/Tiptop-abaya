@@ -3044,6 +3044,45 @@
         "products/images/abaya-046-mauve-1.jpg"
       ],
       "sort_order": 1
+    },
+    {
+      "id": 47,
+      "handle": "design-47",
+      "title": "Design 47",
+      "sku": "TT-ABY-047",
+      "category": "Occasion",
+      "style": "Embroidered",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Mustard",
+          "hex": "#8a6128"
+        }
+      ],
+      "sizes": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "price_pkr": 0,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-047-mustard-1.jpg"
+      ],
+      "sort_order": 1
     }
   ]
 }

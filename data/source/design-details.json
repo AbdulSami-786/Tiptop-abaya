@@ -417,6 +417,16 @@
       "chest_in": null,
       "work": "Handmade cut dana work on the sleeves",
       "free_scarf": true
+    },
+    {
+      "id": 47,
+      "name": "Side Chak 4 Pieces",
+      "website_name": "Side Chak 4-Piece Abaya",
+      "price_pkr": 9000,
+      "fabric": "Maila Nida",
+      "length_in": 58,
+      "chest_in": 26,
+      "pieces": 4
     }
   ]
 }

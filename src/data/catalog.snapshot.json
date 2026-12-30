@@ -1,6 +1,6 @@
 {
  "ok": true,
- "generated_at": "2026-12-28T14:05:52.436Z",
+ "generated_at": "2026-12-30T16:53:37.154Z",
  "products": [
   {
    "id": "1",
@@ -8776,6 +8776,31 @@
    "active": "TRUE",
    "sort_order": "1",
    "model_note": ""
+  },
+  {
+   "id": "352",
+   "handle": "side-chak-4-piece-abaya-352",
+   "title": "Side Chak 4-Piece Abaya 352",
+   "sku": "TT-ABY-352",
+   "category": "Occasion",
+   "style": "Embroidered",
+   "fabric": "Maila Nida",
+   "colors": "Mustard",
+   "color_hex": "#8a6128",
+   "sizes": "58",
+   "price": "9000",
+   "compare_at_price": "",
+   "stock_status": "ready_to_ship",
+   "delivery_note": "Ships in 2–3 working days",
+   "badges": "New",
+   "description": "Side Chak 4-Piece Abaya 352 from TipTop Abaya House, in Mustard. Maila Nida fabric. 4-piece set. Available in size 58 (length 58, chest 26).",
+   "details": "Design: Side Chak 4 Pieces|Style: Embroidered|Fabric: Maila Nida|Colour: Mustard|Length: 58|Chest: 26|Set: 4 pieces",
+   "care": "Hand wash or gentle machine wash in cold water|Wash dark colours separately|Iron inside out on low heat",
+   "images": "/products/images/abaya-047-mustard-1.jpg",
+   "featured": "TRUE",
+   "active": "TRUE",
+   "sort_order": "1",
+   "model_note": ""
   }
  ],
  "inventory": [
@@ -11583,6 +11608,14 @@
    "variant_sku": "TT-ABY-351-MAU-58",
    "handle": "sleeve-cut-dana-abaya-351",
    "color": "Mauve",
+   "size": "58",
+   "stock": "6",
+   "allow_backorder": "FALSE"
+  },
+  {
+   "variant_sku": "TT-ABY-352-MUS-58",
+   "handle": "side-chak-4-piece-abaya-352",
+   "color": "Mustard",
    "size": "58",
    "stock": "6",
    "allow_backorder": "FALSE"
