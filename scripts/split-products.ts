@@ -50,6 +50,10 @@ interface DesignDetail {
   chest_in: number | null
   /** Set when the design is sold as a set, e.g. 4. The "Hijab: sold separately" line is then left out. */
   pieces?: number
+  /** Extra selling point, e.g. handmade work. Shown in the description and the details. */
+  work?: string
+  /** The scarf comes free. The site then hides the paid "Add matching hijab" option (see includesFreeScarf). */
+  free_scarf?: boolean
 }
 const detailById = new Map<number, DesignDetail>(
   (
@@ -92,6 +96,14 @@ for (const design of file.products) {
     const sizeNote = detail.chest_in
       ? `length ${detail.length_in}, chest ${detail.chest_in}`
       : `length ${detail.length_in}`
+    const extras = [
+      detail.fabric && `${detail.fabric} fabric.`,
+      detail.work && `${detail.work}.`,
+      detail.pieces && `${detail.pieces}-piece set.`,
+      detail.free_scarf && 'Scarf free with this abaya.',
+    ]
+      .filter(Boolean)
+      .join(' ')
     out.push({
       ...base,
       id: seq,
@@ -102,14 +114,19 @@ for (const design of file.products) {
       price_pkr: detail.price_pkr,
       colors: [color],
       sizes: size ? [size] : design.sizes,
-      description: `${title} from TipTop Abaya House, in ${color.name}. ${detail.fabric} fabric.${detail.pieces ? ` ${detail.pieces}-piece set.` : ''} Available in size ${size} (${sizeNote}).`,
+      description: `${title} from TipTop Abaya House, in ${color.name}. ${extras} Available in size ${size} (${sizeNote}).`,
       details: [
         `Design: ${detail.name}`,
         `Style: ${design.style}`,
-        `Fabric: ${detail.fabric}`,
+        ...(detail.work ? [`Work: ${detail.work}`] : []),
+        ...(detail.fabric ? [`Fabric: ${detail.fabric}`] : []),
         `Colour: ${color.name}`,
         ...measures,
-        detail.pieces ? `Set: ${detail.pieces} pieces` : 'Hijab: sold separately',
+        detail.free_scarf
+          ? 'Scarf: free'
+          : detail.pieces
+            ? `Set: ${detail.pieces} pieces`
+            : 'Hijab: sold separately',
       ],
       images,
     })

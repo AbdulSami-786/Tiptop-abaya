@@ -406,6 +406,17 @@
       "length_in": 58,
       "chest_in": 26,
       "pieces": 4
+    },
+    {
+      "id": 46,
+      "name": "Sleeve Cut Dana",
+      "website_name": "Sleeve Cut Dana Abaya",
+      "price_pkr": 8000,
+      "fabric": "",
+      "length_in": 58,
+      "chest_in": null,
+      "work": "Handmade cut dana work on the sleeves",
+      "free_scarf": true
     }
   ]
 }

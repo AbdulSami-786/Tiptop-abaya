@@ -55,6 +55,8 @@ The customer can follow these steps on your website under **Track your order** (
 - Change **price** to the new price.
 - For a "sale" look, put the old price in **compare_at_price** (it must be **higher** than price). The site shows the old price crossed out and a "-20%" tag, and the product appears under **Sale**.
 - To end the sale, clear **compare_at_price** again.
+- **New Year Sale** row on the home page: it shows every product with `New Year Sale` in **badges**. Remove the badge from all of them and the row disappears. Set **price** back to the full price too.
+- **Free scarf:** write `Scarf: free` in **details**. The website then says the scarf is free and does not offer the paid hijab for that abaya.
 
 ### 3. Update stock
 

@@ -64,6 +64,12 @@ export function hasBadge(p: Product, badge: string): boolean {
   return p.badges.some((b) => b.toLowerCase() === badge.toLowerCase())
 }
 
+/** Badge that puts a product in the "New Year Sale" row on the home page. */
+export const NEW_YEAR_SALE = 'New Year Sale'
+
+/** The details list says "Scarf: free", so the paid matching hijab is not offered for this abaya. */
+export const includesFreeScarf = (p: Product): boolean => p.details.some((d) => /^scarf:\s*free\b/i.test(d))
+
 export function uniqueSorted(values: string[]): string[] {
   return [...new Set(values.filter(Boolean))].sort((a, b) => a.localeCompare(b))
 }

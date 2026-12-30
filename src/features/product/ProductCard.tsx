@@ -13,6 +13,7 @@ import { useAddToCart } from '@/features/cart/useAddToCart'
 import { WishlistButton } from '@/features/wishlist/WishlistButton'
 import { cn } from '@/lib/cn'
 import {
+  NEW_YEAR_SALE,
   defaultColor,
   discountPercent,
   imagesForColor,
@@ -105,8 +106,10 @@ export function ProductCard({
   const pct = discountPercent(product)
   const [front, back] = imagesForColor(product, color)
   const url = `/products/${product.handle}`
-  // the -% badge already says "sale"
-  const labels = product.badges.filter((b) => b.toLowerCase() !== 'sale').slice(0, 2)
+  // the -% badge already says "sale", and a long label would cover the model's face on a phone
+  const labels = product.badges
+    .filter((b) => b.toLowerCase() !== 'sale' && !(pct > 0 && b === NEW_YEAR_SALE))
+    .slice(0, 2)
   const swatches = product.colors.slice(0, MAX_SWATCHES)
   const extraColors = product.colors.length - swatches.length
   const quickAddable = !soldOut

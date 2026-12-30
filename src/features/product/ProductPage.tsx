@@ -27,6 +27,7 @@ import { trackViewContent } from '@/lib/pixel'
 import {
   defaultColor,
   discountPercent,
+  includesFreeScarf,
   imagesForColor,
   isColorAvailable,
   isMadeToOrder,
@@ -265,7 +266,12 @@ function ProductView({ product }: { product: Product }) {
 
             {product.modelNote && <p className="mt-4 text-sm italic text-muted">{product.modelNote}</p>}
 
-            {settings.pricing.hijabAddonPrice > 0 && (
+            {includesFreeScarf(product) && (
+              <p className="mt-5 border border-line bg-white p-3 text-sm font-medium text-ok">
+                Scarf free with this abaya
+              </p>
+            )}
+            {settings.pricing.hijabAddonPrice > 0 && !includesFreeScarf(product) && (
               <label className="mt-5 flex cursor-pointer items-center gap-3 border border-line bg-white p-3 text-sm">
                 <input
                   type="checkbox"

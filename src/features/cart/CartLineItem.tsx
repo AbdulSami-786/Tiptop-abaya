@@ -4,6 +4,7 @@ import { useStore } from '@/providers/storeContext'
 import { Img } from '@/components/ui/Img'
 import { QuantityStepper } from '@/components/ui/QuantityStepper'
 import { formatPrice } from '@/lib/format'
+import { includesFreeScarf } from '@/lib/product'
 import { useCart } from '@/store/cart'
 import type { PricedLine } from './useCartLines'
 
@@ -21,6 +22,7 @@ export function CartLineItem({ line, onNavigate, readOnly }: Props) {
   const toggleHijab = useCart((s) => s.toggleHijab)
   const { settings } = useStore()
   const addon = settings.pricing.hijabAddonPrice
+  const freeScarf = !!line.product && includesFreeScarf(line.product)
   const url = `/products/${line.handle}`
 
   return (
@@ -65,7 +67,8 @@ export function CartLineItem({ line, onNavigate, readOnly }: Props) {
           )}
         </div>
 
-        {!readOnly && addon > 0 && (
+        {freeScarf && <p className="mt-1 text-[13px] text-ok">Scarf free</p>}
+        {!readOnly && addon > 0 && (!freeScarf || line.hijab) && (
           <label className="mt-2 flex cursor-pointer items-center gap-2 text-[13px]">
             <input
               type="checkbox"

@@ -2968,6 +2968,82 @@
         "products/images/abaya-045-ivory-1.jpg"
       ],
       "sort_order": 1
+    },
+    {
+      "id": 46,
+      "handle": "design-46",
+      "title": "Design 46",
+      "sku": "TT-ABY-046",
+      "category": "Occasion",
+      "style": "Embroidered",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Teal",
+          "hex": "#3d6b67"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#3d3d40"
+        },
+        {
+          "name": "Sea Green",
+          "hex": "#7fa8a2"
+        },
+        {
+          "name": "Olive",
+          "hex": "#5a6247"
+        },
+        {
+          "name": "Taupe",
+          "hex": "#8b7564"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#e8dfcd"
+        },
+        {
+          "name": "Mustard",
+          "hex": "#8f6526"
+        },
+        {
+          "name": "Steel Blue",
+          "hex": "#42617a"
+        },
+        {
+          "name": "Mauve",
+          "hex": "#705f62"
+        }
+      ],
+      "sizes": [
+        "58"
+      ],
+      "price_pkr": 0,
+      "compare_at_price_pkr": 10000,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New Year Sale"
+      ],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-046-teal-1.jpg",
+        "products/images/abaya-046-charcoal-1.jpg",
+        "products/images/abaya-046-sea-green-1.jpg",
+        "products/images/abaya-046-olive-1.jpg",
+        "products/images/abaya-046-taupe-1.jpg",
+        "products/images/abaya-046-ivory-1.jpg",
+        "products/images/abaya-046-mustard-1.jpg",
+        "products/images/abaya-046-steel-blue-1.jpg",
+        "products/images/abaya-046-mauve-1.jpg"
+      ],
+      "sort_order": 1
     }
   ]
 }

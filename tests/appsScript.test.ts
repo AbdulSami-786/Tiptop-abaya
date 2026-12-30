@@ -62,7 +62,7 @@ describe('catalogue', () => {
       reviews: { id: string }[]
       settings: Record<string, string>
     }
-    expect(catalog.products).toHaveLength(341)
+    expect(catalog.products).toHaveLength(350)
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-003')).toBeUndefined()
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(1)
     expect(catalog.reviews.map((r) => r.id)).toEqual(['R1'])
@@ -493,7 +493,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
         'Users',
       ].sort(),
     ) // Sheet1 is removed
-    expect(env.sheet('Products').records()).toHaveLength(342)
+    expect(env.sheet('Products').records()).toHaveLength(351)
     expect(env.sheet('Cities').records().length).toBeGreaterThan(20)
     expect(env.sheet('Orders').values[0]).toContain('order_id')
     expect(env.alerts.join('\n')).toContain('Created:')
@@ -508,7 +508,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     expect(mine).toHaveLength(expected.length)
     expect(mine.map((r) => r.variant_sku).sort()).toEqual(expected.map((r) => r.variant_sku).sort())
     const catalog = env.get({ action: 'catalog' }) as { products: unknown[] }
-    expect(catalog.products).toHaveLength(342)
+    expect(catalog.products).toHaveLength(351)
     const res = env.order({ items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 1, hijab: false }] }) as {
       ok: boolean
     }
@@ -564,11 +564,11 @@ describe('add new products only', () => {
     const products = env.sheet('Products')
     const inventory = env.sheet('Inventory')
     const total = products.records().length
-    const isNew = (v: Cell) => String(v).startsWith('side-chak-4-piece-abaya-')
+    const isNew = (v: Cell) => String(v).startsWith('sleeve-cut-dana-abaya-')
     // the Sheet as it was before the new arrivals, with the owner's own edits
     products.values = products.values.filter((r) => !isNew(r[1]))
     inventory.values = inventory.values.filter((r) => !isNew(r[1]))
-    expect(products.records()).toHaveLength(total - 6)
+    expect(products.records()).toHaveLength(total - 9)
     products.set('handle', 'classic-abaya-001', 'price', 1234)
     inventory.set('variant_sku', 'TT-ABY-001-WHI-58', 'stock', 2)
 
@@ -576,8 +576,11 @@ describe('add new products only', () => {
     expect(products.records()).toHaveLength(total)
     expect(products.find('handle', 'classic-abaya-001')?.price).toBe(1234)
     expect(inventory.find('variant_sku', 'TT-ABY-001-WHI-58')?.stock).toBe(2)
-    expect(products.find('handle', 'side-chak-4-piece-abaya-337')?.price).toBe(9000)
-    expect(inventory.records().filter((r) => isNew(r.handle))).toHaveLength(6)
+    const added = products.find('handle', 'sleeve-cut-dana-abaya-343')
+    expect(added?.price).toBe(8000)
+    expect(added?.compare_at_price).toBe(10000)
+    expect(added?.badges).toBe('New Year Sale')
+    expect(inventory.records().filter((r) => isNew(r.handle))).toHaveLength(9)
 
     env.call('menuAddNewProducts')
     expect(products.records()).toHaveLength(total)
