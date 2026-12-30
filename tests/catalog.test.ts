@@ -109,7 +109,7 @@ describe('sample catalogue (the data the store ships with)', () => {
   it('reads settings, hiding payment methods whose details are blank', () => {
     const s = readSettings(catalog.settings)
     expect(s.payments.map((p) => p.method)).toEqual(['cod'])
-    expect(s.pricing.deliveryFee).toBe(299)
+    expect(s.pricing.deliveryFee).toBe(300)
     expect(s.pricing.freeDeliveryThreshold).toBe(0)
     const withBank = readSettings({
       ...catalog.settings,

@@ -39,7 +39,7 @@ export const CONTENT_PAGES: ContentPage[] = [
     title: 'Shipping & delivery',
     seoTitle: 'Shipping & Delivery Across Pakistan',
     description:
-      'Free delivery in Karachi. Other cities: Rs 299 per order. Ready-to-ship abayas dispatch in 2–3 working days.',
+      'Free delivery in Karachi. Other cities: Rs 300 per order. Ready-to-ship abayas dispatch in 2–3 working days.',
   },
   {
     slug: 'returns',

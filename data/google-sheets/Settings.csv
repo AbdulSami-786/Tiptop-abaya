@@ -6,11 +6,11 @@ order_notify_email,,New-order e-mails go here. Leave empty to use the Google acc
 whatsapp_number,923116177782,"Optional. Your own number, only used by the TipTop menu ""Open WhatsApp chat with customer"" (digits, e.g. 923001234567)."
 phone_display,+92 311 6177782,"Phone number shown in the footer, e.g. 0300 1234567 (optional)."
 business_hours,"Mon–Sat, 11am – 8pm",Shown in the footer.
-delivery_fee,299,Delivery charge per order in PKR.
+delivery_fee,300,Delivery charge per order in PKR.
 free_delivery_threshold,0,Orders at or above this subtotal (PKR) ship free. Use 0 to disable free delivery.
 cod_fee,0,Extra charge for Cash on Delivery in PKR (0 = none).
 hijab_addon_price,499,"Price of the optional matching hijab, per abaya, in PKR."
-announcement_1,Rs 299 delivery outside Karachi,Announcement bar rotates through announcement_1 to 3. Leave blank to skip one.
+announcement_1,Rs 300 delivery outside Karachi,Announcement bar rotates through announcement_1 to 3. Leave blank to skip one.
 announcement_2,Cash on Delivery available nationwide,
 announcement_3,Free Delivery in Karachi,
 store_address,"House # 1001, Block-8, Azizabad, F.B Area Near Moor Park, Karachi",Shop address shown in the footer and in the search-engine data (optional).

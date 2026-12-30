@@ -315,7 +315,7 @@ const settings: Cell[][] = [
   ],
   ['phone_display', '+92 311 6177782', 'Phone number shown in the footer, e.g. 0300 1234567 (optional).'],
   ['business_hours', 'Mon–Sat, 11am – 8pm', 'Shown in the footer.'],
-  ['delivery_fee', 299, 'Delivery charge per order in PKR.'],
+  ['delivery_fee', 300, 'Delivery charge per order in PKR.'],
   [
     'free_delivery_threshold',
     0,
@@ -325,7 +325,7 @@ const settings: Cell[][] = [
   ['hijab_addon_price', 499, 'Price of the optional matching hijab, per abaya, in PKR.'],
   [
     'announcement_1',
-    'Rs 299 delivery outside Karachi',
+    'Rs 300 delivery outside Karachi',
     'Announcement bar rotates through announcement_1 to 3. Leave blank to skip one.',
   ],
   ['announcement_2', 'Cash on Delivery available nationwide', ''],

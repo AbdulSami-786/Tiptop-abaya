@@ -43,8 +43,8 @@ const request = (city: string) => ({
 describe('order flow: website → relay → Code.gs → Sheet', () => {
   it.each([
     ['Karachi', 0],
-    ['Hyderabad', 299],
-    ['Lahore', 299],
+    ['Hyderabad', 300],
+    ['Lahore', 300],
   ])('%s: Cash on Delivery with no advance, delivery Rs %i', async (city, fee) => {
     const { env, placeOrder } = await connect()
     const order = await placeOrder(request(city))

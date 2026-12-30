@@ -112,7 +112,7 @@ describe('placing an order', () => {
     expect(res.ok).toBe(true)
     expect(res.items[0].unit_price).toBe(PRICE)
     expect(res.subtotal).toBe(PRICE * 2)
-    expect(res.total).toBe(PRICE * 2 + 299) // only Karachi is free, also for big orders
+    expect(res.total).toBe(PRICE * 2 + 300) // only Karachi is free, also for big orders
     expect(res.order_id).toMatch(/^TT-\d{6}-[A-HJ-NP-Z2-9]{4}$/)
   })
 
@@ -143,8 +143,8 @@ describe('placing an order', () => {
       total: number
       delivery_fee: number
     }
-    expect(plain.delivery_fee).toBe(299)
-    expect(plain.total).toBe(CHEAP + 299)
+    expect(plain.delivery_fee).toBe(300)
+    expect(plain.total).toBe(CHEAP + 300)
 
     const env2 = createEnv()
     env2.setSetting('free_delivery_threshold', 4900) // between 4,500 and 4,999
@@ -164,7 +164,7 @@ describe('placing an order', () => {
     env.setSetting('cod_fee', 150)
     const cod = env.order() as { cod_fee: number; total: number }
     expect(cod.cod_fee).toBe(150)
-    expect(cod.total).toBe(PRICE + 299 + 150)
+    expect(cod.total).toBe(PRICE + 300 + 150)
 
     const bank = env.order({
       payment_method: 'bank',
@@ -177,11 +177,11 @@ describe('placing an order', () => {
       },
     }) as { cod_fee: number; total: number }
     expect(bank.cod_fee).toBe(0)
-    expect(bank.total).toBe(PRICE + 299)
+    expect(bank.total).toBe(PRICE + 300)
   })
 
   it('matches the front-end price calculation exactly', () => {
-    const cfg = { deliveryFee: 299, freeDeliveryThreshold: 0, codFee: 150, hijabAddonPrice: 499 }
+    const cfg = { deliveryFee: 300, freeDeliveryThreshold: 0, codFee: 150, hijabAddonPrice: 499 }
     const cases: { qty: number; hijab: boolean; method: 'cod' | 'bank' }[] = [
       { qty: 1, hijab: false, method: 'cod' },
       { qty: 2, hijab: true, method: 'cod' },

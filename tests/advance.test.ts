@@ -48,10 +48,10 @@ describe('advance payment (server)', () => {
       const res = env.order({ customer: customer(city), advance_amount: 200 })
       expect(res).toMatchObject({
         ok: true,
-        delivery_fee: 299,
-        total: 3299,
+        delivery_fee: 300,
+        total: 3300,
         advance_amount: 500,
-        balance_due: 2799,
+        balance_due: 2800,
         payment_status: PENDING,
       })
       const id = String(res.order_id)
@@ -61,11 +61,11 @@ describe('advance payment (server)', () => {
       const row = env.sheet('Orders').find('order_id', id)!
       expect(row).toMatchObject({
         city,
-        delivery_fee: 299,
+        delivery_fee: 300,
         payment_method: 'cod',
         advance_amount: 500,
         advance_method: 'Meezan Bank',
-        balance_due: 2799,
+        balance_due: 2800,
         payment_status: PENDING,
       })
       expect(String(row.payment_screenshot)).toContain(id)
@@ -82,7 +82,7 @@ describe('advance payment (server)', () => {
   ])('takes an order outside Karachi with %s as plain Cash on Delivery', (_n, over) => {
     const env = createEnv()
     const res = env.order(over)
-    expect(res).toMatchObject({ ok: true, delivery_fee: 299, advance_amount: 0, balance_due: res.total })
+    expect(res).toMatchObject({ ok: true, delivery_fee: 300, advance_amount: 0, balance_due: res.total })
     expect(env.sheet('Orders').records()[0]).toMatchObject({
       advance_amount: 0,
       advance_method: '',

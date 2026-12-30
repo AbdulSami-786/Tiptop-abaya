@@ -73,7 +73,7 @@ test('a valid order reaches the thank-you page and empties the cart (simulated A
 })
 
 for (const city of ['Hyderabad', 'Lahore']) {
-  test(`${city}: Cash on Delivery with no advance, delivery Rs 299 (simulated API)`, async ({ page }) => {
+  test(`${city}: Cash on Delivery with no advance, delivery Rs 300 (simulated API)`, async ({ page }) => {
     await openFirstProductFromHome(page)
     const drawer = await addToCartWithSize(page)
     await drawer.getByRole('link', { name: 'Checkout' }).click()
@@ -83,7 +83,7 @@ for (const city of ['Hyderabad', 'Lahore']) {
 
     // the delivery charge follows the city
     const citySelect = page.getByLabel('City', { exact: true })
-    const fee = page.getByText('Rs 299', { exact: true }).filter({ visible: true })
+    const fee = page.getByText('Rs 300', { exact: true }).filter({ visible: true })
     await citySelect.selectOption('Karachi')
     await expect(fee).toHaveCount(0)
     await citySelect.selectOption(city)

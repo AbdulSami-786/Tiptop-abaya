@@ -87,7 +87,7 @@ export function readSettings(s: Settings): StoreSettings {
       .map((a) => (promisesReturn(a) ? FREE_KARACHI : a))
       .filter((a, i, all) => a && all.indexOf(a) === i),
     pricing: {
-      deliveryFee: toNum(s.delivery_fee) ?? 299,
+      deliveryFee: toNum(s.delivery_fee) ?? 300,
       freeDeliveryThreshold: toNum(s.free_delivery_threshold) ?? 0,
       codFee: toNum(s.cod_fee) ?? 0,
       hijabAddonPrice: toNum(s.hijab_addon_price) ?? 0,
