@@ -9,6 +9,7 @@
  * data/source/products.json. The real name, price, fabric, length and chest of each design come from
  * data/source/design-details.json (design id N matches the photos abaya-NNN-*.jpg). A design flagged
  * "group_photos" (for example the front and the back of the same abaya) stays ONE product with all its photos.
+ * Products listed in data/source/removed-products.json are left out, but keep their number, so no other SKU changes.
  * After this run `npm run sheets:csv && npm run sheets:seed`.
  */
 import { copyFileSync, existsSync, readFileSync, writeFileSync } from 'node:fs'
@@ -71,6 +72,15 @@ const slug = (s: string) =>
     .replace(/^-+|-+$/g, '')
 const pad = (n: number) => String(n).padStart(3, '0')
 
+const removed = new Map(
+  (
+    JSON.parse(readFileSync(join(root, 'data/source/removed-products.json'), 'utf8')) as {
+      sku: string
+      title: string
+    }[]
+  ).map((r) => [r.sku, r.title]),
+)
+
 const out: Src[] = []
 let seq = 0
 for (const design of file.products) {
@@ -87,6 +97,12 @@ for (const design of file.products) {
     seq += 1
     const n = pad(seq)
     const title = `${detail.website_name} ${n}`
+    const removedTitle = removed.get(`TT-ABY-${n}`)
+    if (removedTitle !== undefined) {
+      if (removedTitle !== title) throw new Error(`TT-ABY-${n} is "${title}", not "${removedTitle}"`)
+      removed.delete(`TT-ABY-${n}`)
+      continue
+    }
     // The size is the standard length, e.g. "58": each abaya is one size, chosen by the shop owner.
     const size = String(detail.length_in ?? '')
     const measures = [
@@ -133,6 +149,7 @@ for (const design of file.products) {
   }
 }
 
+if (removed.size) throw new Error(`Removed products not found: ${[...removed.keys()].join(', ')}`)
 const handles = new Set(out.map((p) => p.handle))
 if (handles.size !== out.length) throw new Error('Duplicate handles')
 writeFileSync(target, JSON.stringify({ ...file, products: out }, null, 2) + '\n', 'utf8')

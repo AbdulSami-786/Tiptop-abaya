@@ -3088,6 +3088,70 @@
         "products/images/abaya-047-black-1.jpg"
       ],
       "sort_order": 1
+    },
+    {
+      "id": 48,
+      "handle": "design-48",
+      "title": "Design 48",
+      "sku": "TT-ABY-048",
+      "category": "Office",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Royal Blue",
+          "hex": "#384e8b"
+        },
+        {
+          "name": "Teal",
+          "hex": "#4e6159"
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
+        },
+        {
+          "name": "Lilac",
+          "hex": "#d2c0ca"
+        },
+        {
+          "name": "Maroon",
+          "hex": "#642b32"
+        },
+        {
+          "name": "Powder Blue",
+          "hex": "#b4bfd0"
+        }
+      ],
+      "sizes": [
+        "52",
+        "54",
+        "56",
+        "58"
+      ],
+      "price_pkr": 0,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "",
+      "details": [],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-048-royal-blue-1.jpg",
+        "products/images/abaya-048-teal-1.jpg",
+        "products/images/abaya-048-black-1.jpg",
+        "products/images/abaya-048-lilac-1.jpg",
+        "products/images/abaya-048-maroon-1.jpg",
+        "products/images/abaya-048-powder-blue-1.jpg"
+      ],
+      "sort_order": 1
     }
   ]
 }

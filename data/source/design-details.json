@@ -427,6 +427,16 @@
       "length_in": 58,
       "chest_in": 26,
       "pieces": 4
+    },
+    {
+      "id": 48,
+      "name": "Pintex Upper",
+      "website_name": "Pintex Upper Abaya",
+      "price_pkr": 7499,
+      "fabric": "",
+      "length_in": 56,
+      "chest_in": null,
+      "work": "Pintex pleats with small embroidered motifs on the front"
     }
   ]
 }

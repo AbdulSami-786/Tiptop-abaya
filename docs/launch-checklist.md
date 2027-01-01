@@ -33,7 +33,7 @@ Tick each box as you go.
 
 ## 3. Products and photos
 
-- [ ] The 353 products already use **your real photos, names, prices, fabrics, lengths and chest sizes** (from the WhatsApp group). Still drafts: **sizes (52–58), stock (6 per variant), categories and colour names**. Replace them in the **Products** and **Inventory** tabs (see [manage-your-store.md](manage-your-store.md)). Check each colour name against its photo, and confirm which lengths you really sell (the listed standard length is 54–58 in).
+- [ ] The 279 products already use **your real photos, names, prices, fabrics, lengths and chest sizes** (from the WhatsApp group). Still drafts: **sizes (52–58), stock (6 per variant), categories and colour names**. Replace them in the **Products** and **Inventory** tabs (see [manage-your-store.md](manage-your-store.md)). Check each colour name against its photo, and confirm which lengths you really sell (the listed standard length is 54–58 in).
 - [ ] Add fabric to each product (it is blank for now), and any badges such as `Best Seller` only when true.
 - [ ] Check **prices, sizes, colours, fabric, care instructions** for every product.
 - [ ] Check the **size guide** (`content/size-guide.md`): measurements in inches and the Urdu text.

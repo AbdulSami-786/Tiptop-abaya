@@ -113,6 +113,13 @@ export class FakeSheet {
   getSheetId() {
     return 42
   }
+  deleteRows(row: number, count: number) {
+    this.values.splice(row - 1, count)
+  }
+  copyTo(ss: { addCopy(name: string, values: Cell[][]): void }) {
+    const values = this.values.map((r) => [...r])
+    return { setName: (name: string) => ss.addCopy(name, values) }
+  }
   setFrozenRows() {}
   setConditionalFormatRules() {}
 
@@ -208,6 +215,7 @@ export function createEnv(options: EnvOptions = {}): Env {
       sheets.set(name, sh)
       return sh
     },
+    addCopy: (name: string, values: Cell[][]) => void sheets.set(name, new FakeSheet(name, values)),
     deleteSheet: (sh: FakeSheet) => void sheets.delete(sh.getName()),
   }
   // builders such as SpreadsheetApp.newDataValidation().requireCheckbox().build(): any chain is fine

@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { calculateTotals } from '../src/lib/pricing'
 import { createEnv, SCREENSHOT, type Cell } from './helpers/appsScriptEnv'
@@ -62,7 +63,7 @@ describe('catalogue', () => {
       reviews: { id: string }[]
       settings: Record<string, string>
     }
-    expect(catalog.products).toHaveLength(352)
+    expect(catalog.products).toHaveLength(278)
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-003')).toBeUndefined()
     expect(catalog.products.find((p) => p.handle === 'classic-abaya-001')?.variants.length).toBe(1)
     expect(catalog.reviews.map((r) => r.id)).toEqual(['R1'])
@@ -493,7 +494,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
         'Users',
       ].sort(),
     ) // Sheet1 is removed
-    expect(env.sheet('Products').records()).toHaveLength(353)
+    expect(env.sheet('Products').records()).toHaveLength(279)
     expect(env.sheet('Cities').records().length).toBeGreaterThan(20)
     expect(env.sheet('Orders').values[0]).toContain('order_id')
     expect(env.alerts.join('\n')).toContain('Created:')
@@ -508,7 +509,7 @@ describe('building the Sheet from the menu (no CSV import)', () => {
     expect(mine).toHaveLength(expected.length)
     expect(mine.map((r) => r.variant_sku).sort()).toEqual(expected.map((r) => r.variant_sku).sort())
     const catalog = env.get({ action: 'catalog' }) as { products: unknown[] }
-    expect(catalog.products).toHaveLength(353)
+    expect(catalog.products).toHaveLength(279)
     const res = env.order({ items: [{ variant_sku: 'TT-ABY-001-WHI-58', qty: 1, hijab: false }] }) as {
       ok: boolean
     }
@@ -587,6 +588,65 @@ describe('add new products only', () => {
   })
 })
 
+describe('delete discontinued products', () => {
+  const removed = JSON.parse(readFileSync('data/source/removed-products.json', 'utf8')) as {
+    sku: string
+    title: string
+  }[]
+  /** The Sheet as it is before the clean-up: the discontinued products are scattered between the others. */
+  const before = () => {
+    const env = createEnv()
+    const products = env.sheet('Products')
+    const inventory = env.sheet('Inventory')
+    removed.forEach((r, i) => {
+      const handle = r.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')
+      const row = products.values[0].map((h) => ({ handle, title: r.title, sku: r.sku })[String(h)] ?? '')
+      products.values.splice(1 + i * 2 + (i % 3), 0, row)
+      inventory.values.splice(1 + i * 2 + (i % 3), 0, [`${r.sku}-X-58`, handle, 'X', 58, 6, false])
+    })
+    return env
+  }
+
+  it('deletes exactly the 80 listed products and their stock, after a backup', () => {
+    const clean = createEnv()
+    const env = before()
+    const orders = env.sheet('Orders').records()
+    expect(removed).toHaveLength(80)
+    expect(env.sheet('Products').records()).toHaveLength(359)
+
+    env.call('menuDeleteDiscontinued')
+    expect(env.sheet('Products').records()).toEqual(clean.sheet('Products').records())
+    expect(env.sheet('Inventory').records()).toEqual(clean.sheet('Inventory').records())
+    expect(env.sheet('Orders').records()).toEqual(orders)
+    const text = env.alerts.join('\n')
+    expect(text).toContain('80 products and 80 Inventory rows deleted. 279 products are left.')
+    for (const tab of ['Products', 'Inventory']) {
+      const name = new RegExp(`Backup ${tab} [^,\\n]+`).exec(text)![0]
+      expect(env.sheet(name).records()).toHaveLength(359)
+    }
+
+    // they do not come back, and running it again changes nothing
+    env.call('menuAddNewProducts')
+    env.call('menuDeleteDiscontinued')
+    expect(env.sheet('Products').records()).toHaveLength(279)
+    expect(env.alerts.at(-1)).toContain('already gone')
+  })
+
+  it('changes nothing when a title differs or a product is missing', () => {
+    const renamed = before()
+    renamed.sheet('Products').set('sku', removed[0].sku, 'title', 'Another abaya')
+    const missing = before()
+    missing.sheet('Products').values = missing.sheet('Products').values.filter((r) => r[3] !== removed[5].sku)
+    for (const env of [renamed, missing]) {
+      const total = env.sheet('Products').records().length
+      env.call('menuDeleteDiscontinued')
+      expect(env.alerts.at(-1)).toContain('Nothing was deleted')
+      expect(env.sheet('Products').records()).toHaveLength(total)
+      expect(env.sheet('Inventory').records()).toHaveLength(359)
+    }
+  })
+})
+
 describe('replace all products (one photo = one product)', () => {
   it('rewrites Products and Inventory but keeps orders, and every product has one photo and one colour', () => {
     const env = createEnv()
@@ -599,7 +659,7 @@ describe('replace all products (one photo = one product)', () => {
     expect(env.alerts.join('\n')).toMatch(/Done\. \d+ products and \d+ Inventory rows/)
 
     const products = env.sheet('Products').records()
-    expect(products.length).toBeGreaterThan(300)
+    expect(products.length).toBeGreaterThan(250)
     for (const p of products) {
       // one photo per product, except one abaya shown front and back
       expect(String(p.images).split('|').length).toBeLessThanOrEqual(

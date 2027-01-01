@@ -249,47 +249,6 @@
       ]
     },
     {
-      "id": 7,
-      "handle": "button-front-abaya-007",
-      "title": "Button-Front Abaya 007",
-      "sku": "TT-ABY-007",
-      "category": "Office",
-      "style": "Button-front",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Sage",
-          "hex": "#9db39a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Button-Front Abaya 007 from TipTop Abaya House, in Sage. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Boti Cut Dana",
-        "Style: Button-front",
-        "Fabric: Maila Nida",
-        "Colour: Sage",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-002-sage-1.jpg"
-      ]
-    },
-    {
       "id": 8,
       "handle": "button-front-abaya-008",
       "title": "Button-Front Abaya 008",
@@ -410,47 +369,6 @@
       ],
       "images": [
         "products/images/abaya-002-aubergine-1.jpg"
-      ]
-    },
-    {
-      "id": 11,
-      "handle": "button-front-abaya-011",
-      "title": "Button-Front Abaya 011",
-      "sku": "TT-ABY-011",
-      "category": "Office",
-      "style": "Button-front",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Powder Blue",
-          "hex": "#b9cfe3"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Button-Front Abaya 011 from TipTop Abaya House, in Powder Blue. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Boti Cut Dana",
-        "Style: Button-front",
-        "Fabric: Maila Nida",
-        "Colour: Powder Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-002-powder-blue-1.jpg"
       ]
     },
     {
@@ -659,47 +577,6 @@
       ]
     },
     {
-      "id": 17,
-      "handle": "floral-embroidered-abaya-017",
-      "title": "Floral Embroidered Abaya 017",
-      "sku": "TT-ABY-017",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Olive",
-          "hex": "#6c6a30"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Floral Embroidered Abaya 017 from TipTop Abaya House, in Olive. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: 3 Bunch Cut Dana",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Olive",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-003-olive-1.jpg"
-      ]
-    },
-    {
       "id": 18,
       "handle": "floral-embroidered-abaya-018",
       "title": "Floral Embroidered Abaya 018",
@@ -741,47 +618,6 @@
       ]
     },
     {
-      "id": 19,
-      "handle": "floral-embroidered-abaya-019",
-      "title": "Floral Embroidered Abaya 019",
-      "sku": "TT-ABY-019",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#3d2a24"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Floral Embroidered Abaya 019 from TipTop Abaya House, in Chocolate. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: 3 Bunch Cut Dana",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Chocolate",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-003-chocolate-1.jpg"
-      ]
-    },
-    {
       "id": 20,
       "handle": "floral-embroidered-abaya-020",
       "title": "Floral Embroidered Abaya 020",
@@ -820,47 +656,6 @@
       ],
       "images": [
         "products/images/abaya-003-mauve-1.jpg"
-      ]
-    },
-    {
-      "id": 21,
-      "handle": "floral-embroidered-abaya-021",
-      "title": "Floral Embroidered Abaya 021",
-      "sku": "TT-ABY-021",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Dusty Blue",
-          "hex": "#7a93b4"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Floral Embroidered Abaya 021 from TipTop Abaya House, in Dusty Blue. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: 3 Bunch Cut Dana",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Dusty Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-003-dusty-blue-1.jpg"
       ]
     },
     {
@@ -946,47 +741,6 @@
       ]
     },
     {
-      "id": 24,
-      "handle": "open-front-abaya-024",
-      "title": "Open-Front Abaya 024",
-      "sku": "TT-ABY-024",
-      "category": "Office",
-      "style": "Open-front",
-      "fabric": "Chiffon upper, Maila Nida inner",
-      "colors": [
-        {
-          "name": "Indigo",
-          "hex": "#3b3a8a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Open-Front Abaya 024 from TipTop Abaya House, in Indigo. Chiffon upper, Maila Nida inner fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Chiffon Upper Cut Dana",
-        "Style: Open-front",
-        "Fabric: Chiffon upper, Maila Nida inner",
-        "Colour: Indigo",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-004-indigo-1.jpg"
-      ]
-    },
-    {
       "id": 25,
       "handle": "open-front-abaya-025",
       "title": "Open-Front Abaya 025",
@@ -1025,129 +779,6 @@
       ],
       "images": [
         "products/images/abaya-004-brown-1.jpg"
-      ]
-    },
-    {
-      "id": 26,
-      "handle": "open-front-abaya-026",
-      "title": "Open-Front Abaya 026",
-      "sku": "TT-ABY-026",
-      "category": "Office",
-      "style": "Open-front",
-      "fabric": "Chiffon upper, Maila Nida inner",
-      "colors": [
-        {
-          "name": "Charcoal",
-          "hex": "#3b3b40"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Open-Front Abaya 026 from TipTop Abaya House, in Charcoal. Chiffon upper, Maila Nida inner fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Chiffon Upper Cut Dana",
-        "Style: Open-front",
-        "Fabric: Chiffon upper, Maila Nida inner",
-        "Colour: Charcoal",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-004-charcoal-1.jpg"
-      ]
-    },
-    {
-      "id": 27,
-      "handle": "open-front-abaya-027",
-      "title": "Open-Front Abaya 027",
-      "sku": "TT-ABY-027",
-      "category": "Office",
-      "style": "Open-front",
-      "fabric": "Chiffon upper, Maila Nida inner",
-      "colors": [
-        {
-          "name": "Sky Blue",
-          "hex": "#86b4e0"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Open-Front Abaya 027 from TipTop Abaya House, in Sky Blue. Chiffon upper, Maila Nida inner fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Chiffon Upper Cut Dana",
-        "Style: Open-front",
-        "Fabric: Chiffon upper, Maila Nida inner",
-        "Colour: Sky Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-004-sky-blue-1.jpg"
-      ]
-    },
-    {
-      "id": 28,
-      "handle": "open-front-abaya-028",
-      "title": "Open-Front Abaya 028",
-      "sku": "TT-ABY-028",
-      "category": "Office",
-      "style": "Open-front",
-      "fabric": "Chiffon upper, Maila Nida inner",
-      "colors": [
-        {
-          "name": "Sage",
-          "hex": "#9db39a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Open-Front Abaya 028 from TipTop Abaya House, in Sage. Chiffon upper, Maila Nida inner fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Chiffon Upper Cut Dana",
-        "Style: Open-front",
-        "Fabric: Chiffon upper, Maila Nida inner",
-        "Colour: Sage",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-004-sage-1.jpg"
       ]
     },
     {
@@ -1271,47 +902,6 @@
       ],
       "images": [
         "products/images/abaya-005-blush-1.jpg"
-      ]
-    },
-    {
-      "id": 32,
-      "handle": "textured-abaya-032",
-      "title": "Textured Abaya 032",
-      "sku": "TT-ABY-032",
-      "category": "Everyday",
-      "style": "Textured",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Textured Abaya 032 from TipTop Abaya House, in Black. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Daman Cut Dana",
-        "Style: Textured",
-        "Fabric: Maila Nida",
-        "Colour: Black",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-005-black-1.jpg"
       ]
     },
     {
@@ -1561,47 +1151,6 @@
       ]
     },
     {
-      "id": 39,
-      "handle": "flared-abaya-039",
-      "title": "Flared Abaya 039",
-      "sku": "TT-ABY-039",
-      "category": "Everyday",
-      "style": "Flared",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Rose",
-          "hex": "#d98b9d"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 3499,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Flared Abaya 039 from TipTop Abaya House, in Rose. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Dubai Plain",
-        "Style: Flared",
-        "Fabric: Maila Nida",
-        "Colour: Rose",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-006-rose-1.jpg"
-      ]
-    },
-    {
       "id": 40,
       "handle": "flared-abaya-040",
       "title": "Flared Abaya 040",
@@ -1681,47 +1230,6 @@
       ],
       "images": [
         "products/images/abaya-006-royal-blue-1.jpg"
-      ]
-    },
-    {
-      "id": 42,
-      "handle": "flared-abaya-042",
-      "title": "Flared Abaya 042",
-      "sku": "TT-ABY-042",
-      "category": "Everyday",
-      "style": "Flared",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Mocha",
-          "hex": "#8a6a5a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 3499,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Flared Abaya 042 from TipTop Abaya House, in Mocha. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Dubai Plain",
-        "Style: Flared",
-        "Fabric: Maila Nida",
-        "Colour: Mocha",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-006-mocha-1.jpg"
       ]
     },
     {
@@ -1889,47 +1397,6 @@
       ]
     },
     {
-      "id": 47,
-      "handle": "flared-abaya-047",
-      "title": "Flared Abaya 047",
-      "sku": "TT-ABY-047",
-      "category": "Everyday",
-      "style": "Flared",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#3d2a24"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 3499,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Flared Abaya 047 from TipTop Abaya House, in Chocolate. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Dubai Plain",
-        "Style: Flared",
-        "Fabric: Maila Nida",
-        "Colour: Chocolate",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-006-chocolate-1.jpg"
-      ]
-    },
-    {
       "id": 48,
       "handle": "flared-abaya-048",
       "title": "Flared Abaya 048",
@@ -2012,47 +1479,6 @@
       ]
     },
     {
-      "id": 50,
-      "handle": "flared-abaya-050",
-      "title": "Flared Abaya 050",
-      "sku": "TT-ABY-050",
-      "category": "Everyday",
-      "style": "Flared",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Ivory",
-          "hex": "#e8dfcd"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 3499,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Flared Abaya 050 from TipTop Abaya House, in Ivory. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Dubai Plain",
-        "Style: Flared",
-        "Fabric: Maila Nida",
-        "Colour: Ivory",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-006-ivory-1.jpg"
-      ]
-    },
-    {
       "id": 51,
       "handle": "flared-abaya-051",
       "title": "Flared Abaya 051",
@@ -2091,46 +1517,6 @@
       ],
       "images": [
         "products/images/abaya-006-teal-1.jpg"
-      ]
-    },
-    {
-      "id": 52,
-      "handle": "beaded-sleeve-abaya-052",
-      "title": "Beaded Sleeve Abaya 052",
-      "sku": "TT-ABY-052",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Beaded Sleeve Abaya 052 from TipTop Abaya House, in Black. Maila Nida fabric. Available in size 58 (length 58).",
-      "details": [
-        "Design: EMD Beggi",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Black",
-        "Length: 58",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-007-black-1.jpg"
       ]
     },
     {
@@ -2659,129 +2045,6 @@
       ]
     },
     {
-      "id": 66,
-      "handle": "relaxed-abaya-066",
-      "title": "Relaxed Abaya 066",
-      "sku": "TT-ABY-066",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Purple",
-          "hex": "#6e3b8e"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4999,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Relaxed Abaya 066 from TipTop Abaya House, in Purple. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: EMD Upper",
-        "Style: Classic",
-        "Fabric: Georgette",
-        "Colour: Purple",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-009-purple-1.jpg"
-      ]
-    },
-    {
-      "id": 67,
-      "handle": "relaxed-abaya-067",
-      "title": "Relaxed Abaya 067",
-      "sku": "TT-ABY-067",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Royal Blue",
-          "hex": "#2a4db0"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4999,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Relaxed Abaya 067 from TipTop Abaya House, in Royal Blue. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: EMD Upper",
-        "Style: Classic",
-        "Fabric: Georgette",
-        "Colour: Royal Blue",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-009-royal-blue-1.jpg"
-      ]
-    },
-    {
-      "id": 68,
-      "handle": "relaxed-abaya-068",
-      "title": "Relaxed Abaya 068",
-      "sku": "TT-ABY-068",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Dusty Pink",
-          "hex": "#c3949a"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4999,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Relaxed Abaya 068 from TipTop Abaya House, in Dusty Pink. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: EMD Upper",
-        "Style: Classic",
-        "Fabric: Georgette",
-        "Colour: Dusty Pink",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-009-dusty-pink-1.jpg"
-      ]
-    },
-    {
       "id": 69,
       "handle": "relaxed-abaya-069",
       "title": "Relaxed Abaya 069",
@@ -2820,47 +2083,6 @@
       ],
       "images": [
         "products/images/abaya-009-caramel-1.jpg"
-      ]
-    },
-    {
-      "id": 70,
-      "handle": "relaxed-abaya-070",
-      "title": "Relaxed Abaya 070",
-      "sku": "TT-ABY-070",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Khaki",
-          "hex": "#a39463"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4999,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Relaxed Abaya 070 from TipTop Abaya House, in Khaki. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: EMD Upper",
-        "Style: Classic",
-        "Fabric: Georgette",
-        "Colour: Khaki",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-009-khaki-1.jpg"
       ]
     },
     {
@@ -2946,47 +2168,6 @@
       ]
     },
     {
-      "id": 73,
-      "handle": "relaxed-abaya-073",
-      "title": "Relaxed Abaya 073",
-      "sku": "TT-ABY-073",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Teal",
-          "hex": "#1f7b80"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4999,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Relaxed Abaya 073 from TipTop Abaya House, in Teal. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: EMD Upper",
-        "Style: Classic",
-        "Fabric: Georgette",
-        "Colour: Teal",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-009-teal-1.jpg"
-      ]
-    },
-    {
       "id": 74,
       "handle": "relaxed-abaya-074",
       "title": "Relaxed Abaya 074",
@@ -3025,88 +2206,6 @@
       ],
       "images": [
         "products/images/abaya-009-chocolate-1.jpg"
-      ]
-    },
-    {
-      "id": 75,
-      "handle": "relaxed-abaya-075",
-      "title": "Relaxed Abaya 075",
-      "sku": "TT-ABY-075",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Moss",
-          "hex": "#55693a"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4999,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Relaxed Abaya 075 from TipTop Abaya House, in Moss. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: EMD Upper",
-        "Style: Classic",
-        "Fabric: Georgette",
-        "Colour: Moss",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-009-moss-1.jpg"
-      ]
-    },
-    {
-      "id": 76,
-      "handle": "relaxed-abaya-076",
-      "title": "Relaxed Abaya 076",
-      "sku": "TT-ABY-076",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Dusty Blue",
-          "hex": "#7a93b4"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4999,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Relaxed Abaya 076 from TipTop Abaya House, in Dusty Blue. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: EMD Upper",
-        "Style: Classic",
-        "Fabric: Georgette",
-        "Colour: Dusty Blue",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-009-dusty-blue-1.jpg"
       ]
     },
     {
@@ -3517,88 +2616,6 @@
       ],
       "images": [
         "products/images/abaya-012-black-1.jpg"
-      ]
-    },
-    {
-      "id": 87,
-      "handle": "zip-neck-abaya-087",
-      "title": "Zip-Neck Abaya 087",
-      "sku": "TT-ABY-087",
-      "category": "Office",
-      "style": "Classic",
-      "fabric": "Nida",
-      "colors": [
-        {
-          "name": "Dusty Blue",
-          "hex": "#7a93b4"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Zip-Neck Abaya 087 from TipTop Abaya House, in Dusty Blue. Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Full Zipper",
-        "Style: Classic",
-        "Fabric: Nida",
-        "Colour: Dusty Blue",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-012-dusty-blue-1.jpg"
-      ]
-    },
-    {
-      "id": 88,
-      "handle": "zip-neck-abaya-088",
-      "title": "Zip-Neck Abaya 088",
-      "sku": "TT-ABY-088",
-      "category": "Office",
-      "style": "Classic",
-      "fabric": "Nida",
-      "colors": [
-        {
-          "name": "Aubergine",
-          "hex": "#3d1f3a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Zip-Neck Abaya 088 from TipTop Abaya House, in Aubergine. Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Full Zipper",
-        "Style: Classic",
-        "Fabric: Nida",
-        "Colour: Aubergine",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-012-aubergine-1.jpg"
       ]
     },
     {
@@ -4170,47 +3187,6 @@
       ]
     },
     {
-      "id": 103,
-      "handle": "embroidered-cuff-abaya-103",
-      "title": "Embroidered Cuff Abaya 103",
-      "sku": "TT-ABY-103",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Dusty Blue",
-          "hex": "#7a93b4"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Cuff Abaya 103 from TipTop Abaya House, in Dusty Blue. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Half Body EMD",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Dusty Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-014-dusty-blue-1.jpg"
-      ]
-    },
-    {
       "id": 104,
       "handle": "embroidered-cuff-abaya-104",
       "title": "Embroidered Cuff Abaya 104",
@@ -4334,328 +3310,6 @@
       ]
     },
     {
-      "id": 107,
-      "handle": "embroidered-cuff-abaya-107",
-      "title": "Embroidered Cuff Abaya 107",
-      "sku": "TT-ABY-107",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Mint",
-          "hex": "#b8d8cb"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Cuff Abaya 107 from TipTop Abaya House, in Mint. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Half Body EMD",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Mint",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-014-mint-1.jpg"
-      ]
-    },
-    {
-      "id": 108,
-      "handle": "embroidered-cuff-abaya-108",
-      "title": "Embroidered Cuff Abaya 108",
-      "sku": "TT-ABY-108",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Dusty Pink",
-          "hex": "#c3949a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Cuff Abaya 108 from TipTop Abaya House, in Dusty Pink. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Half Body EMD",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Dusty Pink",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-014-dusty-pink-1.jpg"
-      ]
-    },
-    {
-      "id": 109,
-      "handle": "embellished-butterfly-abaya-109",
-      "title": "Embellished Butterfly Abaya 109",
-      "sku": "TT-ABY-109",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Charcoal",
-          "hex": "#3b3b40"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 109 from TipTop Abaya House, in Charcoal. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Charcoal",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-charcoal-1.jpg"
-      ]
-    },
-    {
-      "id": 110,
-      "handle": "embellished-butterfly-abaya-110",
-      "title": "Embellished Butterfly Abaya 110",
-      "sku": "TT-ABY-110",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Plum",
-          "hex": "#4b2546"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 110 from TipTop Abaya House, in Plum. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Plum",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-plum-1.jpg"
-      ]
-    },
-    {
-      "id": 111,
-      "handle": "embellished-butterfly-abaya-111",
-      "title": "Embellished Butterfly Abaya 111",
-      "sku": "TT-ABY-111",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Sand",
-          "hex": "#bfa07a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 111 from TipTop Abaya House, in Sand. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Sand",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-sand-1.jpg"
-      ]
-    },
-    {
-      "id": 112,
-      "handle": "embellished-butterfly-abaya-112",
-      "title": "Embellished Butterfly Abaya 112",
-      "sku": "TT-ABY-112",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Silver",
-          "hex": "#b3b6bd"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 112 from TipTop Abaya House, in Silver. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Silver",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-silver-1.jpg"
-      ]
-    },
-    {
-      "id": 113,
-      "handle": "embellished-butterfly-abaya-113",
-      "title": "Embellished Butterfly Abaya 113",
-      "sku": "TT-ABY-113",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 113 from TipTop Abaya House, in Black. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Black",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-black-1.jpg"
-      ]
-    },
-    {
-      "id": 114,
-      "handle": "embellished-butterfly-abaya-114",
-      "title": "Embellished Butterfly Abaya 114",
-      "sku": "TT-ABY-114",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Silver",
-          "hex": "#b3b6bd"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 114 from TipTop Abaya House, in Silver. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Silver",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-silver-2.jpg"
-      ]
-    },
-    {
       "id": 115,
       "handle": "embellished-butterfly-abaya-115",
       "title": "Embellished Butterfly Abaya 115",
@@ -4693,46 +3347,6 @@
       ],
       "images": [
         "products/images/abaya-015-chocolate-1.jpg"
-      ]
-    },
-    {
-      "id": 116,
-      "handle": "embellished-butterfly-abaya-116",
-      "title": "Embellished Butterfly Abaya 116",
-      "sku": "TT-ABY-116",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 116 from TipTop Abaya House, in Black. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Black",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-black-2.jpg"
       ]
     },
     {
@@ -4776,46 +3390,6 @@
       ]
     },
     {
-      "id": 118,
-      "handle": "embellished-butterfly-abaya-118",
-      "title": "Embellished Butterfly Abaya 118",
-      "sku": "TT-ABY-118",
-      "category": "Occasion",
-      "style": "Butterfly",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Slate",
-          "hex": "#5f6f8c"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embellished Butterfly Abaya 118 from TipTop Abaya House, in Slate. Zoom Nida fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Heart Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Zoom Nida",
-        "Colour: Slate",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-015-slate-1.jpg"
-      ]
-    },
-    {
       "id": 119,
       "handle": "niqab-set-abaya-119",
       "title": "Niqab Set Abaya 119",
@@ -4854,47 +3428,6 @@
       ],
       "images": [
         "products/images/abaya-016-slate-1.jpg"
-      ]
-    },
-    {
-      "id": 120,
-      "handle": "niqab-set-abaya-120",
-      "title": "Niqab Set Abaya 120",
-      "sku": "TT-ABY-120",
-      "category": "Umrah & Prayer",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4399,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Set Abaya 120 from TipTop Abaya House, in Black. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: Plain Join Upper",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Black",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-016-black-1.jpg"
       ]
     },
     {
@@ -5226,47 +3759,6 @@
       ]
     },
     {
-      "id": 129,
-      "handle": "everyday-abaya-129",
-      "title": "Everyday Abaya 129",
-      "sku": "TT-ABY-129",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Dusty Blue",
-          "hex": "#7a93b4"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Everyday Abaya 129 from TipTop Abaya House, in Dusty Blue. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Khuji Cut Dana",
-        "Style: Classic",
-        "Fabric: Maila Nida",
-        "Colour: Dusty Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-017-dusty-blue-1.jpg"
-      ]
-    },
-    {
       "id": 130,
       "handle": "everyday-abaya-130",
       "title": "Everyday Abaya 130",
@@ -5387,47 +3879,6 @@
       ],
       "images": [
         "products/images/abaya-017-moss-1.jpg"
-      ]
-    },
-    {
-      "id": 133,
-      "handle": "flared-cuff-abaya-133",
-      "title": "Flared Cuff Abaya 133",
-      "sku": "TT-ABY-133",
-      "category": "Office",
-      "style": "Flared",
-      "fabric": "Romantic Nida",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Flared Cuff Abaya 133 from TipTop Abaya House, in Black. Romantic Nida fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: Cut Dana Maxi",
-        "Style: Flared",
-        "Fabric: Romantic Nida",
-        "Colour: Black",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-018-black-1.jpg"
       ]
     },
     {
@@ -5923,46 +4374,6 @@
       ]
     },
     {
-      "id": 146,
-      "handle": "niqab-cape-abaya-146",
-      "title": "Niqab Cape Abaya 146",
-      "sku": "TT-ABY-146",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Maroon",
-          "hex": "#47121f"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 146 from TipTop Abaya House, in Maroon. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Maroon",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-maroon-1.jpg"
-      ]
-    },
-    {
       "id": 147,
       "handle": "niqab-cape-abaya-147",
       "title": "Niqab Cape Abaya 147",
@@ -6000,46 +4411,6 @@
       ],
       "images": [
         "products/images/abaya-020-navy-1.jpg"
-      ]
-    },
-    {
-      "id": 148,
-      "handle": "niqab-cape-abaya-148",
-      "title": "Niqab Cape Abaya 148",
-      "sku": "TT-ABY-148",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#3d2a24"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 148 from TipTop Abaya House, in Chocolate. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Chocolate",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-chocolate-1.jpg"
       ]
     },
     {
@@ -6083,166 +4454,6 @@
       ]
     },
     {
-      "id": 150,
-      "handle": "niqab-cape-abaya-150",
-      "title": "Niqab Cape Abaya 150",
-      "sku": "TT-ABY-150",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Plum",
-          "hex": "#4b2546"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 150 from TipTop Abaya House, in Plum. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Plum",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-plum-1.jpg"
-      ]
-    },
-    {
-      "id": 151,
-      "handle": "niqab-cape-abaya-151",
-      "title": "Niqab Cape Abaya 151",
-      "sku": "TT-ABY-151",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Forest",
-          "hex": "#233f30"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 151 from TipTop Abaya House, in Forest. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Forest",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-forest-1.jpg"
-      ]
-    },
-    {
-      "id": 152,
-      "handle": "niqab-cape-abaya-152",
-      "title": "Niqab Cape Abaya 152",
-      "sku": "TT-ABY-152",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Grey",
-          "hex": "#808085"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 152 from TipTop Abaya House, in Grey. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Grey",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-grey-2.jpg"
-      ]
-    },
-    {
-      "id": 153,
-      "handle": "niqab-cape-abaya-153",
-      "title": "Niqab Cape Abaya 153",
-      "sku": "TT-ABY-153",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Royal Blue",
-          "hex": "#2a4db0"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 153 from TipTop Abaya House, in Royal Blue. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Royal Blue",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-royal-blue-1.jpg"
-      ]
-    },
-    {
       "id": 154,
       "handle": "niqab-cape-abaya-154",
       "title": "Niqab Cape Abaya 154",
@@ -6283,86 +4494,6 @@
       ]
     },
     {
-      "id": 155,
-      "handle": "niqab-cape-abaya-155",
-      "title": "Niqab Cape Abaya 155",
-      "sku": "TT-ABY-155",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Sand",
-          "hex": "#bfa07a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 155 from TipTop Abaya House, in Sand. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Sand",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-sand-1.jpg"
-      ]
-    },
-    {
-      "id": 156,
-      "handle": "niqab-cape-abaya-156",
-      "title": "Niqab Cape Abaya 156",
-      "sku": "TT-ABY-156",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Emerald",
-          "hex": "#1d6a52"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 156 from TipTop Abaya House, in Emerald. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Emerald",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-emerald-1.jpg"
-      ]
-    },
-    {
       "id": 157,
       "handle": "niqab-cape-abaya-157",
       "title": "Niqab Cape Abaya 157",
@@ -6400,166 +4531,6 @@
       ],
       "images": [
         "products/images/abaya-020-royal-blue-2.jpg"
-      ]
-    },
-    {
-      "id": 158,
-      "handle": "niqab-cape-abaya-158",
-      "title": "Niqab Cape Abaya 158",
-      "sku": "TT-ABY-158",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Turquoise",
-          "hex": "#33b1b6"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 158 from TipTop Abaya House, in Turquoise. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Turquoise",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-turquoise-1.jpg"
-      ]
-    },
-    {
-      "id": 159,
-      "handle": "niqab-cape-abaya-159",
-      "title": "Niqab Cape Abaya 159",
-      "sku": "TT-ABY-159",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Maroon",
-          "hex": "#47121f"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 159 from TipTop Abaya House, in Maroon. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Maroon",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-maroon-2.jpg"
-      ]
-    },
-    {
-      "id": 160,
-      "handle": "niqab-cape-abaya-160",
-      "title": "Niqab Cape Abaya 160",
-      "sku": "TT-ABY-160",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Forest",
-          "hex": "#233f30"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 160 from TipTop Abaya House, in Forest. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Forest",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-forest-2.jpg"
-      ]
-    },
-    {
-      "id": 161,
-      "handle": "niqab-cape-abaya-161",
-      "title": "Niqab Cape Abaya 161",
-      "sku": "TT-ABY-161",
-      "category": "Occasion",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#3d2a24"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Niqab Cape Abaya 161 from TipTop Abaya House, in Chocolate. Georgette fabric. Available in size 54 (length 54).",
-      "details": [
-        "Design: Mala Abaya",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Chocolate",
-        "Length: 54",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-020-chocolate-2.jpg"
       ]
     },
     {
@@ -6723,47 +4694,6 @@
       ],
       "images": [
         "products/images/abaya-021-lilac-1.jpg"
-      ]
-    },
-    {
-      "id": 166,
-      "handle": "hooded-abaya-166",
-      "title": "Hooded Abaya 166",
-      "sku": "TT-ABY-166",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Dusty Pink",
-          "hex": "#c3949a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Hooded Abaya 166 from TipTop Abaya House, in Dusty Pink. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: New Printex Cut Dana",
-        "Style: Classic",
-        "Fabric: Maila Nida",
-        "Colour: Dusty Pink",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-021-dusty-pink-1.jpg"
       ]
     },
     {
@@ -7341,47 +5271,6 @@
       ]
     },
     {
-      "id": 181,
-      "handle": "embroidered-cuff-abaya-181",
-      "title": "Embroidered Cuff Abaya 181",
-      "sku": "TT-ABY-181",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Blush",
-          "hex": "#e6c3bf"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Cuff Abaya 181 from TipTop Abaya House, in Blush. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Pocket EMD",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Blush",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-023-blush-1.jpg"
-      ]
-    },
-    {
       "id": 182,
       "handle": "embroidered-cuff-abaya-182",
       "title": "Embroidered Cuff Abaya 182",
@@ -7502,47 +5391,6 @@
       ],
       "images": [
         "products/images/abaya-023-rose-1.jpg"
-      ]
-    },
-    {
-      "id": 185,
-      "handle": "embroidered-cuff-abaya-185",
-      "title": "Embroidered Cuff Abaya 185",
-      "sku": "TT-ABY-185",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Dusty Blue",
-          "hex": "#7a93b4"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Cuff Abaya 185 from TipTop Abaya House, in Dusty Blue. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Pocket EMD",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Dusty Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-023-dusty-blue-1.jpg"
       ]
     },
     {
@@ -7707,46 +5555,6 @@
       ],
       "images": [
         "products/images/abaya-023-black-1.jpg"
-      ]
-    },
-    {
-      "id": 190,
-      "handle": "butterfly-abaya-190",
-      "title": "Butterfly Abaya 190",
-      "sku": "TT-ABY-190",
-      "category": "Everyday",
-      "style": "Butterfly",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Slate",
-          "hex": "#5f6f8c"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Butterfly Abaya 190 from TipTop Abaya House, in Slate. Maila Nida fabric. Available in size 58 (length 58).",
-      "details": [
-        "Design: Printex Beggi Cut Dana",
-        "Style: Butterfly",
-        "Fabric: Maila Nida",
-        "Colour: Slate",
-        "Length: 58",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-024-slate-1.jpg"
       ]
     },
     {
@@ -9053,88 +6861,6 @@
       ]
     },
     {
-      "id": 223,
-      "handle": "embroidered-cuff-abaya-223",
-      "title": "Embroidered Cuff Abaya 223",
-      "sku": "TT-ABY-223",
-      "category": "Everyday",
-      "style": "Embroidered",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Blush",
-          "hex": "#e6c3bf"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 5500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Cuff Abaya 223 from TipTop Abaya House, in Blush. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: Sleeve EMD",
-        "Style: Embroidered",
-        "Fabric: Georgette",
-        "Colour: Blush",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-027-blush-1.jpg"
-      ]
-    },
-    {
-      "id": 224,
-      "handle": "embroidered-cuff-abaya-224",
-      "title": "Embroidered Cuff Abaya 224",
-      "sku": "TT-ABY-224",
-      "category": "Everyday",
-      "style": "Embroidered",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Indigo",
-          "hex": "#3b3a8a"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 5500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Cuff Abaya 224 from TipTop Abaya House, in Indigo. Georgette fabric. Available in size 56 (length 56, chest 25).",
-      "details": [
-        "Design: Sleeve EMD",
-        "Style: Embroidered",
-        "Fabric: Georgette",
-        "Colour: Indigo",
-        "Length: 56",
-        "Chest: 25",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-027-indigo-1.jpg"
-      ]
-    },
-    {
       "id": 225,
       "handle": "embroidered-cuff-abaya-225",
       "title": "Embroidered Cuff Abaya 225",
@@ -9585,46 +7311,6 @@
       ]
     },
     {
-      "id": 236,
-      "handle": "prayer-set-abaya-236",
-      "title": "Prayer Set Abaya 236",
-      "sku": "TT-ABY-236",
-      "category": "Umrah & Prayer",
-      "style": "Prayer set",
-      "fabric": "Nida",
-      "colors": [
-        {
-          "name": "Brown",
-          "hex": "#6b4a3a"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Prayer Set Abaya 236 from TipTop Abaya House, in Brown. Nida fabric. Available in size 56 (length 56).",
-      "details": [
-        "Design: Saudi Jilbab",
-        "Style: Prayer set",
-        "Fabric: Nida",
-        "Colour: Brown",
-        "Length: 56",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-029-brown-1.jpg"
-      ]
-    },
-    {
       "id": 237,
       "handle": "prayer-set-abaya-237",
       "title": "Prayer Set Abaya 237",
@@ -9702,46 +7388,6 @@
       ],
       "images": [
         "products/images/abaya-029-burgundy-1.jpg"
-      ]
-    },
-    {
-      "id": 239,
-      "handle": "prayer-set-abaya-239",
-      "title": "Prayer Set Abaya 239",
-      "sku": "TT-ABY-239",
-      "category": "Umrah & Prayer",
-      "style": "Prayer set",
-      "fabric": "Nida",
-      "colors": [
-        {
-          "name": "Navy",
-          "hex": "#1c2748"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Prayer Set Abaya 239 from TipTop Abaya House, in Navy. Nida fabric. Available in size 56 (length 56).",
-      "details": [
-        "Design: Saudi Jilbab",
-        "Style: Prayer set",
-        "Fabric: Nida",
-        "Colour: Navy",
-        "Length: 56",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-029-navy-1.jpg"
       ]
     },
     {
@@ -9949,170 +7595,6 @@
       ]
     },
     {
-      "id": 245,
-      "handle": "button-front-abaya-245",
-      "title": "Button-Front Abaya 245",
-      "sku": "TT-ABY-245",
-      "category": "Office",
-      "style": "Button-front",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Plum",
-          "hex": "#4b2546"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Button-Front Abaya 245 from TipTop Abaya House, in Plum. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Sleeve EMD",
-        "Style: Button-front",
-        "Fabric: Maila Nida",
-        "Colour: Plum",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-030-plum-1.jpg"
-      ]
-    },
-    {
-      "id": 246,
-      "handle": "button-front-abaya-246",
-      "title": "Button-Front Abaya 246",
-      "sku": "TT-ABY-246",
-      "category": "Office",
-      "style": "Button-front",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Dusty Blue",
-          "hex": "#7a93b4"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Button-Front Abaya 246 from TipTop Abaya House, in Dusty Blue. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Sleeve EMD",
-        "Style: Button-front",
-        "Fabric: Maila Nida",
-        "Colour: Dusty Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-030-dusty-blue-1.jpg"
-      ]
-    },
-    {
-      "id": 247,
-      "handle": "button-front-abaya-247",
-      "title": "Button-Front Abaya 247",
-      "sku": "TT-ABY-247",
-      "category": "Office",
-      "style": "Button-front",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Royal Blue",
-          "hex": "#2a4db0"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Button-Front Abaya 247 from TipTop Abaya House, in Royal Blue. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Sleeve EMD",
-        "Style: Button-front",
-        "Fabric: Maila Nida",
-        "Colour: Royal Blue",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-030-royal-blue-1.jpg"
-      ]
-    },
-    {
-      "id": 248,
-      "handle": "button-front-abaya-248",
-      "title": "Button-Front Abaya 248",
-      "sku": "TT-ABY-248",
-      "category": "Office",
-      "style": "Button-front",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 6500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Button-Front Abaya 248 from TipTop Abaya House, in Black. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Sleeve EMD",
-        "Style: Button-front",
-        "Fabric: Maila Nida",
-        "Colour: Black",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-030-black-1.jpg"
-      ]
-    },
-    {
       "id": 249,
       "handle": "scarf-abaya-249",
       "title": "Scarf Abaya 249",
@@ -10151,47 +7633,6 @@
       ],
       "images": [
         "products/images/abaya-031-olive-1.jpg"
-      ]
-    },
-    {
-      "id": 250,
-      "handle": "scarf-abaya-250",
-      "title": "Scarf Abaya 250",
-      "sku": "TT-ABY-250",
-      "category": "Everyday",
-      "style": "Classic",
-      "fabric": "Shamir",
-      "colors": [
-        {
-          "name": "Purple",
-          "hex": "#6e3b8e"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2000,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Scarf Abaya 250 from TipTop Abaya House, in Purple. Shamir fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Shamir",
-        "Style: Classic",
-        "Fabric: Shamir",
-        "Colour: Purple",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-031-purple-1.jpg"
       ]
     },
     {
@@ -10564,47 +8005,6 @@
       ]
     },
     {
-      "id": 260,
-      "handle": "embroidered-abaya-260",
-      "title": "Embroidered Abaya 260",
-      "sku": "TT-ABY-260",
-      "category": "Occasion",
-      "style": "Embroidered",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "Magenta",
-          "hex": "#a3226f"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 9000,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [],
-      "description": "Embroidered Abaya 260 from TipTop Abaya House, in Magenta. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Side Chak Cut Dana",
-        "Style: Embroidered",
-        "Fabric: Maila Nida",
-        "Colour: Magenta",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-032-magenta-1.jpg"
-      ]
-    },
-    {
       "id": 261,
       "handle": "embroidered-abaya-261",
       "title": "Embroidered Abaya 261",
@@ -10899,49 +8299,6 @@
       ],
       "images": [
         "products/images/abaya-033-sage-1.jpg"
-      ]
-    },
-    {
-      "id": 268,
-      "handle": "ombre-abaya-268",
-      "title": "Ombre Abaya 268",
-      "sku": "TT-ABY-268",
-      "category": "Occasion",
-      "style": "Ombré",
-      "fabric": "Butter Silk",
-      "colors": [
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 5000,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Ombre Abaya 268 from TipTop Abaya House, in Black. Butter Silk fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Plain Tie and Dye",
-        "Style: Ombré",
-        "Fabric: Butter Silk",
-        "Colour: Black",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-033-black-1.jpg"
       ]
     },
     {
@@ -11461,49 +8818,6 @@
       ]
     },
     {
-      "id": 281,
-      "handle": "ombre-abaya-281",
-      "title": "Ombre Abaya 281",
-      "sku": "TT-ABY-281",
-      "category": "Occasion",
-      "style": "Ombré",
-      "fabric": "Butter Silk",
-      "colors": [
-        {
-          "name": "Olive",
-          "hex": "#6c6a30"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 5000,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Ombre Abaya 281 from TipTop Abaya House, in Olive. Butter Silk fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Plain Tie and Dye",
-        "Style: Ombré",
-        "Fabric: Butter Silk",
-        "Colour: Olive",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-033-olive-1.jpg"
-      ]
-    },
-    {
       "id": 282,
       "handle": "ombre-abaya-282",
       "title": "Ombre Abaya 282",
@@ -11630,49 +8944,6 @@
       ],
       "images": [
         "products/images/abaya-033-lilac-1.jpg"
-      ]
-    },
-    {
-      "id": 285,
-      "handle": "ombre-abaya-285",
-      "title": "Ombre Abaya 285",
-      "sku": "TT-ABY-285",
-      "category": "Occasion",
-      "style": "Ombré",
-      "fabric": "Butter Silk",
-      "colors": [
-        {
-          "name": "Moss",
-          "hex": "#55693a"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 5000,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Ombre Abaya 285 from TipTop Abaya House, in Moss. Butter Silk fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Plain Tie and Dye",
-        "Style: Ombré",
-        "Fabric: Butter Silk",
-        "Colour: Moss",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-033-moss-1.jpg"
       ]
     },
     {
@@ -12192,49 +9463,6 @@
       ]
     },
     {
-      "id": 298,
-      "handle": "niqab-set-abaya-298",
-      "title": "Niqab Set Abaya 298",
-      "sku": "TT-ABY-298",
-      "category": "Umrah & Prayer",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Mauve",
-          "hex": "#94708d"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Niqab Set Abaya 298 from TipTop Abaya House, in Mauve. Georgette fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Turkish Upper",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Mauve",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-035-mauve-1.jpg"
-      ]
-    },
-    {
       "id": 299,
       "handle": "niqab-set-abaya-299",
       "title": "Niqab Set Abaya 299",
@@ -12278,135 +9506,6 @@
       ]
     },
     {
-      "id": 300,
-      "handle": "niqab-set-abaya-300",
-      "title": "Niqab Set Abaya 300",
-      "sku": "TT-ABY-300",
-      "category": "Umrah & Prayer",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Slate",
-          "hex": "#5f6f8c"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Niqab Set Abaya 300 from TipTop Abaya House, in Slate. Georgette fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Turkish Upper",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Slate",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-035-slate-1.jpg"
-      ]
-    },
-    {
-      "id": 301,
-      "handle": "niqab-set-abaya-301",
-      "title": "Niqab Set Abaya 301",
-      "sku": "TT-ABY-301",
-      "category": "Umrah & Prayer",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Sage",
-          "hex": "#9db39a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Niqab Set Abaya 301 from TipTop Abaya House, in Sage. Georgette fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Turkish Upper",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Sage",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-035-sage-1.jpg"
-      ]
-    },
-    {
-      "id": 302,
-      "handle": "niqab-set-abaya-302",
-      "title": "Niqab Set Abaya 302",
-      "sku": "TT-ABY-302",
-      "category": "Umrah & Prayer",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Sand",
-          "hex": "#bfa07a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Niqab Set Abaya 302 from TipTop Abaya House, in Sand. Georgette fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Turkish Upper",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Sand",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-035-sand-1.jpg"
-      ]
-    },
-    {
       "id": 303,
       "handle": "niqab-set-abaya-303",
       "title": "Niqab Set Abaya 303",
@@ -12447,49 +9546,6 @@
       ],
       "images": [
         "products/images/abaya-035-peach-1.jpg"
-      ]
-    },
-    {
-      "id": 304,
-      "handle": "niqab-set-abaya-304",
-      "title": "Niqab Set Abaya 304",
-      "sku": "TT-ABY-304",
-      "category": "Umrah & Prayer",
-      "style": "Niqab set",
-      "fabric": "Georgette",
-      "colors": [
-        {
-          "name": "Chocolate",
-          "hex": "#3d2a24"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 4500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Niqab Set Abaya 304 from TipTop Abaya House, in Chocolate. Georgette fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Turkish Upper",
-        "Style: Niqab set",
-        "Fabric: Georgette",
-        "Colour: Chocolate",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-035-chocolate-1.jpg"
       ]
     },
     {
@@ -12748,49 +9804,6 @@
       ],
       "images": [
         "products/images/abaya-036-plum-1.jpg"
-      ]
-    },
-    {
-      "id": 311,
-      "handle": "double-button-abaya-311",
-      "title": "Double-Button Abaya 311",
-      "sku": "TT-ABY-311",
-      "category": "Office",
-      "style": "Button-front",
-      "fabric": "Maila Nida",
-      "colors": [
-        {
-          "name": "White",
-          "hex": "#f3f1ec"
-        }
-      ],
-      "sizes": [
-        "58"
-      ],
-      "price_pkr": 8500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Double-Button Abaya 311 from TipTop Abaya House, in White. Maila Nida fabric. Available in size 58 (length 58, chest 26).",
-      "details": [
-        "Design: Upper Cut Dana",
-        "Style: Button-front",
-        "Fabric: Maila Nida",
-        "Colour: White",
-        "Length: 58",
-        "Chest: 26",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-037-white-1.jpg"
       ]
     },
     {
@@ -13427,307 +10440,6 @@
       ],
       "images": [
         "products/images/abaya-039-black-5.jpg"
-      ]
-    },
-    {
-      "id": 327,
-      "handle": "textured-v-neck-abaya-327",
-      "title": "Textured V-Neck Abaya 327",
-      "sku": "TT-ABY-327",
-      "category": "Office",
-      "style": "Textured",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Grey",
-          "hex": "#808085"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Textured V-Neck Abaya 327 from TipTop Abaya House, in Grey. Zoom Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Zoom Self Open",
-        "Style: Textured",
-        "Fabric: Zoom Nida",
-        "Colour: Grey",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-040-grey-1.jpg"
-      ]
-    },
-    {
-      "id": 328,
-      "handle": "textured-v-neck-abaya-328",
-      "title": "Textured V-Neck Abaya 328",
-      "sku": "TT-ABY-328",
-      "category": "Office",
-      "style": "Textured",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Teal",
-          "hex": "#1f7b80"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Textured V-Neck Abaya 328 from TipTop Abaya House, in Teal. Zoom Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Zoom Self Open",
-        "Style: Textured",
-        "Fabric: Zoom Nida",
-        "Colour: Teal",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-040-teal-1.jpg"
-      ]
-    },
-    {
-      "id": 329,
-      "handle": "textured-v-neck-abaya-329",
-      "title": "Textured V-Neck Abaya 329",
-      "sku": "TT-ABY-329",
-      "category": "Office",
-      "style": "Textured",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Mocha",
-          "hex": "#8a6a5a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Textured V-Neck Abaya 329 from TipTop Abaya House, in Mocha. Zoom Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Zoom Self Open",
-        "Style: Textured",
-        "Fabric: Zoom Nida",
-        "Colour: Mocha",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-040-mocha-1.jpg"
-      ]
-    },
-    {
-      "id": 330,
-      "handle": "textured-v-neck-abaya-330",
-      "title": "Textured V-Neck Abaya 330",
-      "sku": "TT-ABY-330",
-      "category": "Office",
-      "style": "Textured",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Grey",
-          "hex": "#808085"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Textured V-Neck Abaya 330 from TipTop Abaya House, in Grey. Zoom Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Zoom Self Open",
-        "Style: Textured",
-        "Fabric: Zoom Nida",
-        "Colour: Grey",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-040-grey-2.jpg"
-      ]
-    },
-    {
-      "id": 331,
-      "handle": "textured-v-neck-abaya-331",
-      "title": "Textured V-Neck Abaya 331",
-      "sku": "TT-ABY-331",
-      "category": "Office",
-      "style": "Textured",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Sand",
-          "hex": "#bfa07a"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Textured V-Neck Abaya 331 from TipTop Abaya House, in Sand. Zoom Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Zoom Self Open",
-        "Style: Textured",
-        "Fabric: Zoom Nida",
-        "Colour: Sand",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-040-sand-1.jpg"
-      ]
-    },
-    {
-      "id": 332,
-      "handle": "textured-v-neck-abaya-332",
-      "title": "Textured V-Neck Abaya 332",
-      "sku": "TT-ABY-332",
-      "category": "Office",
-      "style": "Textured",
-      "fabric": "Zoom Nida",
-      "colors": [
-        {
-          "name": "Mauve",
-          "hex": "#94708d"
-        }
-      ],
-      "sizes": [
-        "54"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Textured V-Neck Abaya 332 from TipTop Abaya House, in Mauve. Zoom Nida fabric. Available in size 54 (length 54, chest 24).",
-      "details": [
-        "Design: Zoom Self Open",
-        "Style: Textured",
-        "Fabric: Zoom Nida",
-        "Colour: Mauve",
-        "Length: 54",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-040-mauve-1.jpg"
-      ]
-    },
-    {
-      "id": 333,
-      "handle": "open-front-abaya-333",
-      "title": "Open-Front Abaya 333",
-      "sku": "TT-ABY-333",
-      "category": "Everyday",
-      "style": "Open-front",
-      "fabric": "Romantic Nida",
-      "colors": [
-        {
-          "name": "Lavender",
-          "hex": "#b8a7d6"
-        }
-      ],
-      "sizes": [
-        "56"
-      ],
-      "price_pkr": 2500,
-      "compare_at_price_pkr": null,
-      "stock_status": "ready_to_ship",
-      "delivery_note": "Ships in 2–3 working days",
-      "badges": [
-        "New"
-      ],
-      "description": "Open-Front Abaya 333 from TipTop Abaya House, in Lavender. Romantic Nida fabric. Available in size 56 (length 56, chest 24).",
-      "details": [
-        "Design: Romantic Open",
-        "Style: Open-front",
-        "Fabric: Romantic Nida",
-        "Colour: Lavender",
-        "Length: 56",
-        "Chest: 24",
-        "Hijab: sold separately"
-      ],
-      "care": [
-        "Hand wash or gentle machine wash in cold water",
-        "Wash dark colours separately",
-        "Iron inside out on low heat"
-      ],
-      "images": [
-        "products/images/abaya-041-lavender-1.jpg"
       ]
     },
     {
@@ -14596,6 +11308,264 @@
       ],
       "images": [
         "products/images/abaya-047-black-1.jpg"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": 354,
+      "handle": "pintex-upper-abaya-354",
+      "title": "Pintex Upper Abaya 354",
+      "sku": "TT-ABY-354",
+      "category": "Office",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Royal Blue",
+          "hex": "#384e8b"
+        }
+      ],
+      "sizes": [
+        "56"
+      ],
+      "price_pkr": 7499,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "Pintex Upper Abaya 354 from TipTop Abaya House, in Royal Blue. Pintex pleats with small embroidered motifs on the front. Available in size 56 (length 56).",
+      "details": [
+        "Design: Pintex Upper",
+        "Style: Open-front",
+        "Work: Pintex pleats with small embroidered motifs on the front",
+        "Colour: Royal Blue",
+        "Length: 56",
+        "Hijab: sold separately"
+      ],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-048-royal-blue-1.jpg"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": 355,
+      "handle": "pintex-upper-abaya-355",
+      "title": "Pintex Upper Abaya 355",
+      "sku": "TT-ABY-355",
+      "category": "Office",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Teal",
+          "hex": "#4e6159"
+        }
+      ],
+      "sizes": [
+        "56"
+      ],
+      "price_pkr": 7499,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "Pintex Upper Abaya 355 from TipTop Abaya House, in Teal. Pintex pleats with small embroidered motifs on the front. Available in size 56 (length 56).",
+      "details": [
+        "Design: Pintex Upper",
+        "Style: Open-front",
+        "Work: Pintex pleats with small embroidered motifs on the front",
+        "Colour: Teal",
+        "Length: 56",
+        "Hijab: sold separately"
+      ],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-048-teal-1.jpg"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": 356,
+      "handle": "pintex-upper-abaya-356",
+      "title": "Pintex Upper Abaya 356",
+      "sku": "TT-ABY-356",
+      "category": "Office",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "sizes": [
+        "56"
+      ],
+      "price_pkr": 7499,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "Pintex Upper Abaya 356 from TipTop Abaya House, in Black. Pintex pleats with small embroidered motifs on the front. Available in size 56 (length 56).",
+      "details": [
+        "Design: Pintex Upper",
+        "Style: Open-front",
+        "Work: Pintex pleats with small embroidered motifs on the front",
+        "Colour: Black",
+        "Length: 56",
+        "Hijab: sold separately"
+      ],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-048-black-1.jpg"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": 357,
+      "handle": "pintex-upper-abaya-357",
+      "title": "Pintex Upper Abaya 357",
+      "sku": "TT-ABY-357",
+      "category": "Office",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Lilac",
+          "hex": "#d2c0ca"
+        }
+      ],
+      "sizes": [
+        "56"
+      ],
+      "price_pkr": 7499,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "Pintex Upper Abaya 357 from TipTop Abaya House, in Lilac. Pintex pleats with small embroidered motifs on the front. Available in size 56 (length 56).",
+      "details": [
+        "Design: Pintex Upper",
+        "Style: Open-front",
+        "Work: Pintex pleats with small embroidered motifs on the front",
+        "Colour: Lilac",
+        "Length: 56",
+        "Hijab: sold separately"
+      ],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-048-lilac-1.jpg"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": 358,
+      "handle": "pintex-upper-abaya-358",
+      "title": "Pintex Upper Abaya 358",
+      "sku": "TT-ABY-358",
+      "category": "Office",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Maroon",
+          "hex": "#642b32"
+        }
+      ],
+      "sizes": [
+        "56"
+      ],
+      "price_pkr": 7499,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "Pintex Upper Abaya 358 from TipTop Abaya House, in Maroon. Pintex pleats with small embroidered motifs on the front. Available in size 56 (length 56).",
+      "details": [
+        "Design: Pintex Upper",
+        "Style: Open-front",
+        "Work: Pintex pleats with small embroidered motifs on the front",
+        "Colour: Maroon",
+        "Length: 56",
+        "Hijab: sold separately"
+      ],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-048-maroon-1.jpg"
+      ],
+      "sort_order": 1
+    },
+    {
+      "id": 359,
+      "handle": "pintex-upper-abaya-359",
+      "title": "Pintex Upper Abaya 359",
+      "sku": "TT-ABY-359",
+      "category": "Office",
+      "style": "Open-front",
+      "fabric": "",
+      "colors": [
+        {
+          "name": "Powder Blue",
+          "hex": "#b4bfd0"
+        }
+      ],
+      "sizes": [
+        "56"
+      ],
+      "price_pkr": 7499,
+      "compare_at_price_pkr": null,
+      "stock_status": "ready_to_ship",
+      "delivery_note": "Ships in 2–3 working days",
+      "badges": [
+        "New"
+      ],
+      "description": "Pintex Upper Abaya 359 from TipTop Abaya House, in Powder Blue. Pintex pleats with small embroidered motifs on the front. Available in size 56 (length 56).",
+      "details": [
+        "Design: Pintex Upper",
+        "Style: Open-front",
+        "Work: Pintex pleats with small embroidered motifs on the front",
+        "Colour: Powder Blue",
+        "Length: 56",
+        "Hijab: sold separately"
+      ],
+      "care": [
+        "Hand wash or gentle machine wash in cold water",
+        "Wash dark colours separately",
+        "Iron inside out on low heat"
+      ],
+      "images": [
+        "products/images/abaya-048-powder-blue-1.jpg"
       ],
       "sort_order": 1
     }
