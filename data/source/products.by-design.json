@@ -3130,11 +3130,11 @@
         "58"
       ],
       "price_pkr": 0,
-      "compare_at_price_pkr": null,
+      "compare_at_price_pkr": 9374,
       "stock_status": "ready_to_ship",
       "delivery_note": "Ships in 2–3 working days",
       "badges": [
-        "New"
+        "New Year Sale"
       ],
       "description": "",
       "details": [],
