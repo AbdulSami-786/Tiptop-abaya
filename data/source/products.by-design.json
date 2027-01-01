@@ -3057,6 +3057,10 @@
         {
           "name": "Mustard",
           "hex": "#8a6128"
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
         }
       ],
       "sizes": [
@@ -3080,7 +3084,8 @@
         "Iron inside out on low heat"
       ],
       "images": [
-        "products/images/abaya-047-mustard-1.jpg"
+        "products/images/abaya-047-mustard-1.jpg",
+        "products/images/abaya-047-black-1.jpg"
       ],
       "sort_order": 1
     }
